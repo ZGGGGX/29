@@ -1,0 +1,310 @@
+﻿<UserControl x:Class="Resistor.WPF.Views.Parameter.ParameterView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:hc="https://handyorg.github.io/handycontrol"
+             xmlns:prism="http://prismlibrary.com/"
+             prism:ViewModelLocator.AutoWireViewModel="True"
+             xmlns:local="clr-namespace:Resistor.WPF.Views.Parameter"
+             xmlns:i="http://schemas.microsoft.com/xaml/behaviors" 
+             mc:Ignorable="d" 
+           
+             xmlns:keyboard="clr-namespace:KeyBoard.WPF.Behavior;assembly=KeyBoard.WPF"
+             Background="#F7FBFF"  >
+ 
+
+    <hc:TransitioningContentControl>
+        <Grid>
+            <TabControl  >
+
+                    <hc:TabItem    IsSelected="True" Style="{StaticResource TabItemStyle}">
+
+                    <hc:TabItem.Header>
+                        <TextBlock Text="工位配置" FontSize="28"/>
+                    </hc:TabItem.Header>
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
+
+                        <!-- 待处理变更提示 -->
+                        <Border Grid.Row="0"  Background="LightYellow" Padding="8" 
+              >
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="✎" FontSize="16" VerticalAlignment="Center" Margin="0,0,8,0"/>
+                                <TextBlock Text="{Binding PendingChangesCount, StringFormat='有 {0} 个工位的配置变更待保存'}"/>
+                            </StackPanel>
+                        </Border>
+
+                        <!-- 工位树形视图 -->
+                        <!--<TreeView Grid.Row="2" ItemsSource="{Binding Workstations}"  
+                 ItemTemplate="{StaticResource TreeViewWorkstationTemplate}"/>-->
+                        <ItemsControl Grid.Row="2" ItemsSource="{Binding Workstations}">
+                            <ItemsControl.ItemsPanel>
+                                <ItemsPanelTemplate>
+                                    <WrapPanel />
+                                </ItemsPanelTemplate>
+                            </ItemsControl.ItemsPanel>
+                            <ItemsControl.ItemTemplate>
+                                <StaticResourceExtension ResourceKey="WorkstationTemplate"/>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                        <!-- 操作按钮 -->
+                        <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Left" Margin="8">
+                            <Button Content="放弃变更" Command="{Binding CancelPendingChangesCommand}"
+                  
+                   Style="{StaticResource WarningButtonStyle}" Margin="0,0,8,0"/>
+                            <Button Content="保存所有配置" Command="{Binding SaveAllConfigCommand}"
+                  
+                   Style="{StaticResource PrimaryButtonStyle}"/>
+                        </StackPanel>
+                    </Grid>
+                </hc:TabItem>
+                <!--<hc:TabItem Header="清洗配置"  FontSize="30">
+                    <Grid >
+                        <ContentControl x:Name="CleanConfigControl"   prism:RegionManager.RegionName="CleanConfigRegion" ></ContentControl>
+                    </Grid>
+                </hc:TabItem>-->
+                
+               
+
+                <!--打印头安全参数--><!--
+                <TabItem  IsEnabled="{Binding Is工作头安全参数Enabled,Converter={StaticResource BoolToEnabledConverter }}" Header="工作头安全参数" IsSelected="True" FontSize="20" Style="{StaticResource TabItemStyle}">
+                    <UniformGrid>
+                        <Grid>
+                            <Grid.RowDefinitions>
+                                <RowDefinition/>
+                                <RowDefinition/>
+                                <RowDefinition/>
+                                <RowDefinition/>
+                                <RowDefinition/>
+                            </Grid.RowDefinitions>
+                            <TextBlock Text="喷墨打印头" FontSize="30"></TextBlock>
+                        <StackPanel Grid.Row ="1" Orientation="Horizontal">
+                            <TextBlock Text="最大正压："></TextBlock>
+                                <cx:WxTextBox  Title="浮点数"   FontSize="13"  IsReadOnly="True" 
+    Text="{Binding _InkjetPrintHead.MaxSafePPressureAddr.CurrentValue, UpdateSourceTrigger=PropertyChanged , Mode=TwoWay}"
+    MouseDoubleClick="WxTextBox_MouseDoubleClick"                       
+    Height="32"  Width="80" Margin="0,20,10,0" VerticalAlignment="Center" Style="{DynamicResource TextBoxStyle}" />
+                                <Button Style="{StaticResource iconTextButtonStyle1}" Tag="&#xe605;" Background="#035FAE"  Content="设置" VerticalAlignment="Center"  Margin="0,20,10,0"
+                                        Command="{Binding Set喷墨Command}" CommandParameter="{Binding _InkjetPrintHead.MaxSafePPressureAddr}"/>
+                            </StackPanel>
+                        <StackPanel Grid.Row ="2" Orientation="Horizontal">
+                            <TextBlock Text="最小正压："></TextBlock>
+                                <cx:WxTextBox  Title="浮点数"   FontSize="13"  IsReadOnly="True" 
+Text="{Binding _InkjetPrintHead.MinSafePPressureAddr.CurrentValue, UpdateSourceTrigger=PropertyChanged , Mode=TwoWay}"
+MouseDoubleClick="WxTextBox_MouseDoubleClick"                       
+Height="32"  Width="80" Margin="0,20,10,0" VerticalAlignment="Center" Style="{DynamicResource TextBoxStyle}" />
+                                <Button Style="{StaticResource iconTextButtonStyle1}" Tag="&#xe605;" Background="#035FAE"  Content="设置" VerticalAlignment="Center"  Margin="0,20,10,0"
+                                    Command="{Binding Set喷墨Command}" CommandParameter="{Binding _InkjetPrintHead.MinSafePPressureAddr}"/>
+                            </StackPanel>
+                        <StackPanel Grid.Row ="3" Orientation="Horizontal">
+                            <TextBlock Text="最大负压："></TextBlock>
+                                <cx:WxTextBox  Title="浮点数"   FontSize="13"  IsReadOnly="True" 
+Text="{Binding _InkjetPrintHead.MaxSafeNPressureAddr.CurrentValue, UpdateSourceTrigger=PropertyChanged , Mode=TwoWay}"
+MouseDoubleClick="WxTextBox_MouseDoubleClick"                       
+Height="32"  Width="80" Margin="0,20,10,0" VerticalAlignment="Center" Style="{DynamicResource TextBoxStyle}" />
+                                <Button Style="{StaticResource iconTextButtonStyle1}" Tag="&#xe605;" Background="#035FAE"  Content="设置" VerticalAlignment="Center"  Margin="0,20,10,0"
+                                    Command="{Binding Set喷墨Command}" CommandParameter="{Binding _InkjetPrintHead.MaxSafeNPressureAddr}"/>
+                            </StackPanel>
+                        <StackPanel Grid.Row ="4" Orientation="Horizontal">
+                            <TextBlock Text="最小负压："></TextBlock>
+                                <cx:WxTextBox  Title="浮点数"   FontSize="13"  IsReadOnly="True" 
+Text="{Binding _InkjetPrintHead.MinSafeNPressureAddr.CurrentValue, UpdateSourceTrigger=PropertyChanged , Mode=TwoWay}"
+MouseDoubleClick="WxTextBox_MouseDoubleClick"                       
+Height="32"  Width="80" Margin="0,20,10,0" VerticalAlignment="Center" Style="{DynamicResource TextBoxStyle}" />
+                                <Button Style="{StaticResource iconTextButtonStyle1}" Tag="&#xe605;" Background="#035FAE"  Content="设置" VerticalAlignment="Center"  Margin="0,20,10,0"
+                                    Command="{Binding Set喷墨Command}" CommandParameter="{Binding _InkjetPrintHead.MinSafeNPressureAddr}"/>
+                            </StackPanel>
+
+                        </Grid>
+                        <Grid>
+                            <Grid.RowDefinitions>
+                                <RowDefinition/>
+                                <RowDefinition/>
+                                <RowDefinition/>
+                                <RowDefinition/>
+                                <RowDefinition/>
+                            </Grid.RowDefinitions>
+                            <TextBlock Text="直写打印头" FontSize="30"></TextBlock>
+                            <StackPanel Grid.Row ="1" Orientation="Horizontal">
+                                <TextBlock Text="最大正压："></TextBlock>
+                                <cx:WxTextBox  Title="浮点数"   FontSize="13"  IsReadOnly="True" 
+    Text="{Binding _DirectWritePrintHead.MaxSafePPressureAddr.CurrentValue, UpdateSourceTrigger=PropertyChanged , Mode=TwoWay}"
+    MouseDoubleClick="WxTextBox_MouseDoubleClick"                       
+    Height="32"  Width="80" Margin="0,20,10,0" VerticalAlignment="Center" Style="{DynamicResource TextBoxStyle}" />
+                                <Button Style="{StaticResource iconTextButtonStyle1}" Tag="&#xe605;" Background="#035FAE"  Content="设置" VerticalAlignment="Center"  Margin="0,20,10,0"
+                                        Command="{Binding Set直写Command}" CommandParameter="{Binding _DirectWritePrintHead.MaxSafePPressureAddr}"/>
+                            </StackPanel>
+                            <StackPanel Grid.Row ="2" Orientation="Horizontal">
+                                <TextBlock Text="最小正压："></TextBlock>
+                                <cx:WxTextBox  Title="浮点数"   FontSize="13"  IsReadOnly="True" 
+Text="{Binding _DirectWritePrintHead.MinSafePPressureAddr.CurrentValue, UpdateSourceTrigger=PropertyChanged , Mode=TwoWay}"
+MouseDoubleClick="WxTextBox_MouseDoubleClick"                       
+Height="32"  Width="80" Margin="0,20,10,0" VerticalAlignment="Center" Style="{DynamicResource TextBoxStyle}" />
+                                <Button Style="{StaticResource iconTextButtonStyle1}" Tag="&#xe605;" Background="#035FAE"  Content="设置" VerticalAlignment="Center"  Margin="0,20,10,0"
+                                    Command="{Binding Set直写Command}" CommandParameter="{Binding _DirectWritePrintHead.MinSafePPressureAddr}"/>
+                            </StackPanel>
+                            <StackPanel Grid.Row ="3" Orientation="Horizontal">
+                                <TextBlock Text="最大负压："></TextBlock>
+                                <cx:WxTextBox  Title="浮点数"   FontSize="13"  IsReadOnly="True" 
+Text="{Binding _DirectWritePrintHead.MaxSafeNPressureAddr.CurrentValue, UpdateSourceTrigger=PropertyChanged , Mode=TwoWay}"
+MouseDoubleClick="WxTextBox_MouseDoubleClick"                       
+Height="32"  Width="80" Margin="0,20,10,0" VerticalAlignment="Center" Style="{DynamicResource TextBoxStyle}" />
+                                <Button Style="{StaticResource iconTextButtonStyle1}" Tag="&#xe605;" Background="#035FAE"  Content="设置" VerticalAlignment="Center"  Margin="0,20,10,0"
+                                    Command="{Binding Set直写Command}" CommandParameter="{Binding _DirectWritePrintHead.MaxSafeNPressureAddr}"/>
+                            </StackPanel>
+                            <StackPanel Grid.Row ="4" Orientation="Horizontal">
+                                <TextBlock Text="最小负压："></TextBlock>
+                                <cx:WxTextBox  Title="浮点数"   FontSize="13"  IsReadOnly="True" 
+Text="{Binding _DirectWritePrintHead.MinSafeNPressureAddr.CurrentValue, UpdateSourceTrigger=PropertyChanged , Mode=TwoWay}"
+MouseDoubleClick="WxTextBox_MouseDoubleClick"                       
+Height="32"  Width="80" Margin="0,20,10,0" VerticalAlignment="Center" Style="{DynamicResource TextBoxStyle}" />
+                                <Button Style="{StaticResource iconTextButtonStyle1}" Tag="&#xe605;" Background="#035FAE"  Content="设置" VerticalAlignment="Center"  Margin="0,20,10,0"
+                                    Command="{Binding Set直写Command}" CommandParameter="{Binding _DirectWritePrintHead.MinSafeNPressureAddr}"/>
+                            </StackPanel>
+
+                        </Grid>
+                        <Grid>
+                            <Grid.RowDefinitions>
+                                <RowDefinition/>
+                                <RowDefinition/>
+                                <RowDefinition/>
+                                <RowDefinition/>
+                                <RowDefinition/>
+                            </Grid.RowDefinitions>
+                            <TextBlock Text="压电阀打印头" FontSize="30"></TextBlock>
+                            <StackPanel Grid.Row ="1" Orientation="Horizontal">
+                                <TextBlock Text="最大正压："></TextBlock>
+                                <cx:WxTextBox  Title="浮点数"   FontSize="13"  IsReadOnly="True" 
+    Text="{Binding _PiezoValvePrintHead.MaxSafePPressureAddr.CurrentValue, UpdateSourceTrigger=PropertyChanged , Mode=TwoWay}"
+    MouseDoubleClick="WxTextBox_MouseDoubleClick"                       
+    Height="32"  Width="80" Margin="0,20,10,0" VerticalAlignment="Center" Style="{DynamicResource TextBoxStyle}" />
+                                <Button Style="{StaticResource iconTextButtonStyle1}" Tag="&#xe605;" Background="#035FAE"  Content="设置" VerticalAlignment="Center"  Margin="0,20,10,0"
+                                        Command="{Binding Set压电阀Command}" CommandParameter="{Binding _PiezoValvePrintHead.MaxSafePPressureAddr}"/>
+                            </StackPanel>
+                            <StackPanel Grid.Row ="2" Orientation="Horizontal">
+                                <TextBlock Text="最小正压："></TextBlock>
+                                <cx:WxTextBox  Title="浮点数"   FontSize="13"  IsReadOnly="True" 
+Text="{Binding _PiezoValvePrintHead.MinSafePPressureAddr.CurrentValue, UpdateSourceTrigger=PropertyChanged , Mode=TwoWay}"
+MouseDoubleClick="WxTextBox_MouseDoubleClick"                       
+Height="32"  Width="80" Margin="0,20,10,0" VerticalAlignment="Center" Style="{DynamicResource TextBoxStyle}" />
+                                <Button Style="{StaticResource iconTextButtonStyle1}" Tag="&#xe605;" Background="#035FAE"  Content="设置" VerticalAlignment="Center"  Margin="0,20,10,0"
+                                    Command="{Binding Set压电阀Command}" CommandParameter="{Binding _PiezoValvePrintHead.MinSafePPressureAddr}"/>
+                            </StackPanel>
+                           
+
+                        </Grid>
+                        <Grid>
+                            <Grid.RowDefinitions>
+                                <RowDefinition/>
+                                <RowDefinition/>
+                                <RowDefinition/>
+                                <RowDefinition/>
+                                <RowDefinition/>
+                            </Grid.RowDefinitions>
+                            <TextBlock Text="UV固化头" FontSize="30"></TextBlock>
+                            <StackPanel IsEnabled="false" Grid.Row ="1" Orientation="Horizontal">
+                                <TextBlock Text="最大光照强度："></TextBlock>
+                                <cx:WxTextBox  Title="浮点数"   FontSize="13"  IsReadOnly="True" 
+    Text="{Binding _UVLight.MaxSafeIntenAddr.CurrentValue, UpdateSourceTrigger=PropertyChanged , Mode=TwoWay}"
+    MouseDoubleClick="WxTextBox_MouseDoubleClick"                       
+    Height="32"  Width="80" Margin="0,20,10,0" VerticalAlignment="Center" Style="{DynamicResource TextBoxStyle}" />
+                                <Button Style="{StaticResource iconTextButtonStyle1}" Tag="&#xe605;" Background="#035FAE"  Content="设置" VerticalAlignment="Center"  Margin="0,20,10,0"
+                                        Command="{Binding SetUVIntenCommand}" CommandParameter="{Binding _UVLight.MaxSafeIntenAddr}"/>
+                            </StackPanel>
+                            <StackPanel IsEnabled="false" Grid.Row ="2" Orientation="Horizontal">
+                                <TextBlock Text="最小光照强度："></TextBlock>
+                                <cx:WxTextBox  Title="浮点数"   FontSize="13"  IsReadOnly="True" 
+Text="{Binding _UVLight.MinSafeIntenAddr.CurrentValue, UpdateSourceTrigger=PropertyChanged , Mode=TwoWay}"
+MouseDoubleClick="WxTextBox_MouseDoubleClick"                       
+Height="32"  Width="80" Margin="0,20,10,0" VerticalAlignment="Center" Style="{DynamicResource TextBoxStyle}" />
+                                <Button Style="{StaticResource iconTextButtonStyle1}" Tag="&#xe605;" Background="#035FAE"  Content="设置" VerticalAlignment="Center"  Margin="0,20,10,0"
+                                    Command="{Binding SetUVIntenCommand}" CommandParameter="{Binding _UVLight.MinSafeIntenAddr}"/>
+                            </StackPanel>
+                            <StackPanel Grid.Row ="3" Orientation="Horizontal">
+                                <TextBlock Text="最大光照时间："></TextBlock>
+                                <cx:WxTextBox  Title="浮点数"   FontSize="13"  IsReadOnly="True" 
+Text="{Binding _UVLight.MaxSafeTimeAddr.CurrentValue, UpdateSourceTrigger=PropertyChanged , Mode=TwoWay}"
+MouseDoubleClick="WxTextBox_MouseDoubleClick"                       
+Height="32"  Width="80" Margin="0,20,10,0" VerticalAlignment="Center" Style="{DynamicResource TextBoxStyle}" />
+                                <Button Style="{StaticResource iconTextButtonStyle1}" Tag="&#xe605;" Background="#035FAE"  Content="设置" VerticalAlignment="Center"  Margin="0,20,10,0"
+                                    Command="{Binding SetUVTimeCommand}" CommandParameter="{Binding _UVLight.MaxSafeTimeAddr}"/>
+                            </StackPanel>
+                            <StackPanel Grid.Row ="4" Orientation="Horizontal">
+                                <TextBlock Text="最小光照时间："></TextBlock>
+                                <cx:WxTextBox  Title="浮点数"   FontSize="13"  IsReadOnly="True" 
+Text="{Binding _UVLight.MinSafeTimeAddr.CurrentValue, UpdateSourceTrigger=PropertyChanged , Mode=TwoWay}"
+MouseDoubleClick="WxTextBox_MouseDoubleClick"                       
+Height="32"  Width="80" Margin="0,20,10,0" VerticalAlignment="Center" Style="{DynamicResource TextBoxStyle}" />
+                                <Button Style="{StaticResource iconTextButtonStyle1}" Tag="&#xe605;" Background="#035FAE"  Content="设置" VerticalAlignment="Center"  Margin="0,20,10,0"
+                                    Command="{Binding SetUVTimeCommand}" CommandParameter="{Binding _UVLight.MinSafeTimeAddr}"/>
+                            </StackPanel>
+
+                        </Grid>
+                        <Grid  IsEnabled="false">
+                            <Grid.RowDefinitions>
+                                <RowDefinition/>
+                                <RowDefinition/>
+                                <RowDefinition/>
+                                <RowDefinition/>
+                                <RowDefinition/>
+                            </Grid.RowDefinitions>
+                            <TextBlock Text="NIR固化头" FontSize="30"></TextBlock>
+                            <StackPanel Grid.Row ="1" Orientation="Horizontal">
+                                <TextBlock Text="最大光照强度："></TextBlock>
+                                <cx:WxTextBox  Title="浮点数"   FontSize="13"  IsReadOnly="True" 
+    Text="{Binding _NIRLight.MaxSafeIntenAddr, UpdateSourceTrigger=PropertyChanged , Mode=TwoWay}"
+    MouseDoubleClick="WxTextBox_MouseDoubleClick"                       
+    Height="32"  Width="80" Margin="0,20,10,0" VerticalAlignment="Center" Style="{DynamicResource TextBoxStyle}" />
+                                <Button Style="{StaticResource iconTextButtonStyle1}" Tag="&#xe605;" Background="#035FAE"  Content="设置" VerticalAlignment="Center"  Margin="0,20,10,0"
+                                        Command="{Binding SetNIRIntenCommand}" CommandParameter="{Binding _NIRLight.MaxSafeIntenAddr}"/>
+                            </StackPanel>
+                            <StackPanel Grid.Row ="2" Orientation="Horizontal">
+                                <TextBlock Text="最小光照强度："></TextBlock>
+                                <cx:WxTextBox  Title="浮点数"   FontSize="13"  IsReadOnly="True" 
+Text="{Binding _NIRLight.MinSafeIntenAddr, UpdateSourceTrigger=PropertyChanged , Mode=TwoWay}"
+MouseDoubleClick="WxTextBox_MouseDoubleClick"                       
+Height="32"  Width="80" Margin="0,20,10,0" VerticalAlignment="Center" Style="{DynamicResource TextBoxStyle}" />
+                                <Button Style="{StaticResource iconTextButtonStyle1}" Tag="&#xe605;" Background="#035FAE"  Content="设置" VerticalAlignment="Center"  Margin="0,20,10,0"
+                                    Command="{Binding SetNIRIntenCommand}" CommandParameter="{Binding _NIRLight.MinSafeIntenAddr}"/>
+                            </StackPanel>
+                            <StackPanel Grid.Row ="3" Orientation="Horizontal">
+                                <TextBlock Text="最大光照时间："></TextBlock>
+                                <cx:WxTextBox  Title="浮点数"   FontSize="13"  IsReadOnly="True" 
+Text="{Binding _NIRLight.MaxSafeTimeAddr, UpdateSourceTrigger=PropertyChanged , Mode=TwoWay}"
+MouseDoubleClick="WxTextBox_MouseDoubleClick"                       
+Height="32"  Width="80" Margin="0,20,10,0" VerticalAlignment="Center" Style="{DynamicResource TextBoxStyle}" />
+                                <Button Style="{StaticResource iconTextButtonStyle1}" Tag="&#xe605;" Background="#035FAE"  Content="设置" VerticalAlignment="Center"  Margin="0,20,10,0"
+                                    Command="{Binding SetNIRTimeCommand}" CommandParameter="{Binding _NIRLight.MaxSafeTimeAddr}"/>
+                            </StackPanel>
+                            <StackPanel Grid.Row ="4" Orientation="Horizontal">
+                                <TextBlock Text="最小光照时间："></TextBlock>
+                                <cx:WxTextBox  Title="浮点数"   FontSize="13"  IsReadOnly="True" 
+Text="{Binding _NIRLight.MinSafeTimeAddr, UpdateSourceTrigger=PropertyChanged , Mode=TwoWay}"
+MouseDoubleClick="WxTextBox_MouseDoubleClick"                       
+Height="32"  Width="80" Margin="0,20,10,0" VerticalAlignment="Center" Style="{DynamicResource TextBoxStyle}" />
+                                <Button Style="{StaticResource iconTextButtonStyle1}" Tag="&#xe605;" Background="#035FAE"  Content="设置" VerticalAlignment="Center"  Margin="0,20,10,0"
+                                    Command="{Binding SetNIRTimeCommand}" CommandParameter="{Binding _NIRLight.MinSafeTimeAddr}"/>
+                            </StackPanel>
+
+                        </Grid>
+                    </UniformGrid>
+                </TabItem>-->
+
+                <!--<hc:TabItem Header="相机参数" IsSelected="True"  Style="{StaticResource TabItemStyle}">
+                    <TreeView ItemsSource="{Binding CameraInfos}" 
+                                ItemTemplate="{StaticResource CameraTemplate}"
+                           />
+                </hc:TabItem>-->
+              
+
+            </TabControl>
+        </Grid>
+
+    </hc:TransitioningContentControl>
+
+</UserControl>

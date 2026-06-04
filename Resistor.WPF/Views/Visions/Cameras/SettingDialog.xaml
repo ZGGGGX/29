@@ -1,0 +1,134 @@
+﻿<UserControl x:Class="Resistor.WPF.Views.Visions.Cameras.SettingDialog"
+                    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:prism="http://prismlibrary.com/" 
+             xmlns:i="http://schemas.microsoft.com/xaml/behaviors" 
+             xmlns:keyboard="clr-namespace:KeyBoard.WPF.Behavior;assembly=KeyBoard.WPF"
+             prism:ViewModelLocator.AutoWireViewModel="True"
+                   
+                    Height="250" Width="500">
+    <UserControl.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <!--引用你类库中的全局资源字典（路径要和你定义的一致）-->
+                <!--<ResourceDictionary Source="pack://application:,,,/Resistor.WPF;component/Resources/AllResources.xaml"/>-->
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </UserControl.Resources>
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- 描述 -->
+        <TextBlock Grid.Row="0" Text="{Binding Description}" 
+                   Margin="0,0,0,20" TextWrapping="Wrap" FontSize="20"/>
+
+        <!-- 数值设置 -->   
+        <StackPanel Grid.Row="1" Orientation="Horizontal">
+            <TextBlock Text="值:" FontSize="26" VerticalAlignment="Center" Margin="0,0,15,0"/>
+            <TextBox FontSize="18" Text="{Binding Value, Converter={StaticResource DisplayConverter}}"
+                     Style="{DynamicResource TextBoxStyle}" 
+                      Height="45"  Width="100"  VerticalAlignment="Center">
+            <i:Interaction.Behaviors>
+                    <keyboard:NumericKeyboardBehavior UCBackground="#035FAE"  />
+                </i:Interaction.Behaviors>
+            </TextBox>
+            <TextBlock Text="{Binding Unit}" VerticalAlignment="Center" Margin="5,0,0,0"/>
+        </StackPanel>
+
+        <!-- 滑块 -->
+        <StackPanel Grid.Row="2" Orientation="Horizontal" Margin="0,10,0,0">
+            <TextBlock Text="{Binding MinValue}"  VerticalAlignment="Center" Margin="0,0,5,0"/>
+            <Slider Width="410" Height="40" Margin="0,20,0,0"
+Minimum="{Binding MinValue}"
+Maximum="{Binding MaxValue}"
+VerticalAlignment="Center">
+                <Slider.Value>
+                    <Binding Path="Value"
+Converter="{StaticResource SliderValueConverter}"
+Mode="TwoWay"
+UpdateSourceTrigger="PropertyChanged"/>
+                </Slider.Value>
+                <Slider.Template>
+                    <ControlTemplate TargetType="{x:Type Slider}">
+                        <Grid>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto"/>
+                                <RowDefinition Height="Auto" MinHeight="{TemplateBinding Height}"/>
+                                <RowDefinition Height="Auto"/>
+                            </Grid.RowDefinitions>
+                            <!-- 轨道背景 -->
+                            <Track Grid.Row="1" x:Name="PART_Track">
+                                <Track.DecreaseRepeatButton>
+                                    <RepeatButton Command="Slider.DecreaseLarge">
+                                        <RepeatButton.Style>
+                                            <Style TargetType="RepeatButton">
+                                                <Setter Property="Template">
+                                                    <Setter.Value>
+                                                        <ControlTemplate TargetType="RepeatButton">
+                                                            <Border   Height="10"  Background="LightBlue" CornerRadius="2"/>
+                                                        </ControlTemplate>
+                                                    </Setter.Value>
+                                                </Setter>
+                                            </Style>
+                                        </RepeatButton.Style>
+                                    </RepeatButton>
+                                </Track.DecreaseRepeatButton>
+                                <Track.Thumb>
+                                    <Thumb>
+                                        <Thumb.Template>
+                                            <ControlTemplate TargetType="Thumb">
+                                                <!-- 放大后的圆形滑块 -->
+                                                <Ellipse Width="40" Height="40" Fill="White" Stroke="Gray" StrokeThickness="1"/>
+                                            </ControlTemplate>
+                                        </Thumb.Template>
+                                    </Thumb>
+                                </Track.Thumb>
+                                <Track.IncreaseRepeatButton>
+                                    <RepeatButton Command="Slider.IncreaseLarge">
+                                        <RepeatButton.Style>
+                                            <Style TargetType="RepeatButton">
+                                                <Setter Property="Template">
+                                                    <Setter.Value>
+                                                        <ControlTemplate TargetType="RepeatButton">
+                                                            <Border Height="10" Background="LightGray" CornerRadius="2"/>
+                                                            
+                                                        </ControlTemplate>
+                                                    </Setter.Value>
+                                                </Setter>
+                                            </Style>
+                                        </RepeatButton.Style>
+                                    </RepeatButton>
+                                </Track.IncreaseRepeatButton>
+                            </Track>
+                        </Grid>
+                    </ControlTemplate>
+                </Slider.Template>
+            </Slider>
+            <!--<Slider 
+              
+                    Minimum="{Binding MinValue}" 
+                    Maximum="{Binding MaxValue}" 
+                     Width="300"  VerticalAlignment="Center">
+                <Slider.Value>
+                    <Binding Path="Value" 
+                         Converter="{StaticResource SliderValueConverter}"
+                         Mode="TwoWay"
+                         UpdateSourceTrigger="PropertyChanged"/>
+                </Slider.Value>
+            </Slider>-->
+            <TextBlock Text="{Binding MaxValue}" VerticalAlignment="Center" Margin="5,0,0,0"/>
+        </StackPanel>
+
+        <!-- 按钮 -->
+        <StackPanel Grid.Row="4" Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Content="确定" Command="{Binding ConfirmCommand}" Width="80" Height="40"  FontSize="20" Margin="0,0,10,0" IsDefault="True"/>
+            <Button Content="取消" Command="{Binding CancelCommand}" Width="80" Height="40"  FontSize="20" IsCancel="True"/>
+        </StackPanel>
+    </Grid>
+</UserControl>

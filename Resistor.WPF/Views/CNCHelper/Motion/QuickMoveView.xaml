@@ -1,0 +1,495 @@
+﻿<UserControl x:Class="Resistor.WPF.Views.CNCHelper.Motion.QuickMoveView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:Resistor.WPF.Views.CNCHelper.Motion"
+             mc:Ignorable="d" 
+             xmlns:prism="http://prismlibrary.com/"
+             
+             prism:ViewModelLocator.AutoWireViewModel="True"
+            Background="WHite">
+
+        <UserControl.Resources>
+            <!-- 淡蓝色系画刷 -->
+            <LinearGradientBrush x:Key="BackgroundGradient" StartPoint="0,0" EndPoint="1,1">
+                <GradientStop Color="#D9ECFF" Offset="0.0"/>
+                <GradientStop Color="#E9F3FF" Offset="1.0"/>
+            </LinearGradientBrush>
+
+            <SolidColorBrush x:Key="CardBackground" Color="#F2F9FF" Opacity="0.9"/>
+            <SolidColorBrush x:Key="BorderColor" Color="#C9E0FF"/>
+            <SolidColorBrush x:Key="AccentBlue" Color="#3F8AD0"/>
+            <SolidColorBrush x:Key="TextDark" Color="#17436B"/>
+            <SolidColorBrush x:Key="TextLight" Color="#547DA5"/>
+
+            <!-- 图标字体 (使用 Windows 内置 Segoe MDL2 Assets) -->
+            <FontFamily x:Key="IconFont">Segoe MDL2 Assets</FontFamily>
+
+            <!-- 基础按钮样式 (圆角、白底、阴影、悬停效果) -->
+            <Style x:Key="BaseToolButtonStyle" TargetType="Button">
+                <Setter Property="Background" Value="White"/>
+                <Setter Property="BorderBrush" Value="{StaticResource BorderColor}"/>
+                <Setter Property="BorderThickness" Value="1"/>
+                <Setter Property="Foreground" Value="{StaticResource TextDark}"/>
+                <Setter Property="FontWeight" Value="Bold"/>
+                <Setter Property="FontSize" Value="14"/>
+                <Setter Property="Cursor" Value="Hand"/>
+                <Setter Property="Height" Value="56"/>
+                <Setter Property="Template">
+                    <Setter.Value>
+                        <ControlTemplate TargetType="Button">
+                            <Border Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}"
+                                CornerRadius="28"
+                                Padding="12,0"
+                                SnapsToDevicePixels="True">
+                                <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"
+                                              RecognizesAccessKey="True"/>
+                            </Border>
+                        </ControlTemplate>
+                    </Setter.Value>
+                </Setter>
+                <Setter Property="Effect">
+                    <Setter.Value>
+                        <DropShadowEffect BlurRadius="15" ShadowDepth="2" Color="#B0C8E0" Opacity="0.3"/>
+                    </Setter.Value>
+                </Setter>
+                <Style.Triggers>
+                    <Trigger Property="IsMouseOver" Value="True">
+                        <Setter Property="Background" Value="#E0EFFF"/>
+                        <Setter Property="BorderBrush" Value="#7FB0E0"/>
+                        <Setter Property="Effect">
+                            <Setter.Value>
+                                <DropShadowEffect BlurRadius="20" ShadowDepth="4" Color="#7FB0E0" Opacity="0.4"/>
+                            </Setter.Value>
+                        </Setter>
+                    </Trigger>
+                </Style.Triggers>
+            </Style>
+
+            <!-- 大按钮样式 (用于快速动作) -->
+            <Style x:Key="LargeActionButtonStyle" TargetType="Button" BasedOn="{StaticResource BaseToolButtonStyle}">
+                <Setter Property="Height" Value="70"/>
+                <Setter Property="MinWidth" Value="200"/>
+                <Setter Property="Padding" Value="24,0"/>
+                <Setter Property="FontSize" Value="16"/>
+            </Style>
+
+            <!-- 工具图标辅助 -->
+            <Style x:Key="IconTextStyle" TargetType="TextBlock">
+                <Setter Property="FontFamily" Value="{StaticResource IconFont}"/>
+                <Setter Property="FontSize" Value="20"/>
+                <Setter Property="Foreground" Value="{StaticResource AccentBlue}"/>
+                <Setter Property="VerticalAlignment" Value="Center"/>
+                <Setter Property="Margin" Value="0,0,8,0"/>
+            </Style>
+
+        <!-- 卡片阴影效果（原缺失的 CardShadow） -->
+        <DropShadowEffect x:Key="CardShadow" 
+                          BlurRadius="20" 
+                          ShadowDepth="3" 
+                          Color="#A0B8D0" 
+                          Opacity="0.25"/>
+        <!-- 按钮样式 -->
+        <Style x:Key="RoundedButtonStyle" TargetType="Button">
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="BorderBrush" Value="{StaticResource BorderColor}"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Foreground" Value="{StaticResource AccentBlue}"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Padding" Value="20,10"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}"
+                                CornerRadius="24"
+                                Padding="{TemplateBinding Padding}">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="#E0EFFF"/>
+                    <Setter Property="BorderBrush" Value="#7FB0E0"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+        <!-- 坐标值文本样式 -->
+        <Style x:Key="CoordinateTextStyle" TargetType="TextBlock">
+            <Setter Property="FontFamily" Value="Courier New"/>
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="Foreground" Value="{StaticResource AccentBlue}"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+        </Style>
+        <!-- 标签样式 -->
+        <Style x:Key="LabelStyle" TargetType="TextBlock">
+            <Setter Property="Foreground" Value="{StaticResource TextLight}"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+        </Style>
+    </UserControl.Resources>
+
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto"/>
+            <RowDefinition  Height="auto"/>
+            <RowDefinition Height="auto"/>
+        </Grid.RowDefinitions>
+
+        <Grid Grid.Row="1" >
+            <!-- 主卡片 -->
+            <Border Margin="8"
+                Background="{StaticResource CardBackground}"
+                CornerRadius="36"
+                BorderBrush="{StaticResource BorderColor}"
+                BorderThickness="1"
+                Padding="28,24">
+                <!--<Border.Effect>
+                    <DropShadowEffect BlurRadius="22" ShadowDepth="5" Color="#A0B8D0" Opacity="0.3"/>
+                </Border.Effect>-->
+
+                <StackPanel>
+                    <!-- 标题 -->
+                    <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                        <TextBlock Text="&#xE707;" FontFamily="{StaticResource IconFont}" FontSize="28" Foreground="{StaticResource AccentBlue}" Margin="0,0,10,0"/>
+                        <TextBlock Text="Mark点识别" FontSize="25" FontWeight="Bold" Foreground="{StaticResource TextDark}"/>
+                    </StackPanel>
+
+                    <!-- 两个Mark卡片并排 -->
+                    <Grid Margin="0,0,0,10">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="20"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+
+                        <!-- Mark 1 卡片 -->
+                        <Border Grid.Column="0"
+                            Background="White"
+                            CornerRadius="28"
+                            BorderBrush="{StaticResource BorderColor}"
+                            BorderThickness="1"
+                            Padding="20,18"
+                            Effect="{StaticResource CardShadow}">
+                            <StackPanel>
+                                <TextBlock Text="Mark 1" FontSize="20" FontWeight="Bold" Foreground="{StaticResource TextDark}" Margin="0,0,0,16"/>
+
+                                <!-- 机械坐标 -->
+                                <Grid Margin="0,0,0,12">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="80"/>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="90"/>
+                                    </Grid.ColumnDefinitions>
+                                    <TextBlock Grid.Column="0" Text="机械坐标:" Style="{StaticResource LabelStyle}"/>
+                                    <TextBlock  Margin="0,8" Grid.Column="1" Text="{Binding Mark1.MachineCoord, FallbackValue='(142.36, 87.21, 12.48)'}" Style="{StaticResource CoordinateTextStyle}"/>
+                                    <Button   Grid.Column="2" Content="记录" 
+                                              Style="{StaticResource RoundedButtonStyle}"
+                                              Command="{Binding CenterCalibrationCommand}"
+                                              CommandParameter="Mark1"
+                                              HorizontalAlignment="Right"
+                                              Padding="24,8"/>
+                                </Grid>
+
+                                <!-- 图纸坐标 -->
+                                <Grid Margin="0,0,0,16">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="80"/>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="90"/>
+                                    </Grid.ColumnDefinitions>
+                                    <TextBlock Grid.Column="0" Text="图纸坐标:" Style="{StaticResource LabelStyle}"/>
+                                    <TextBlock Margin="0,8" Grid.Column="1" Text="{Binding Mark1.DrawingCoord, FallbackValue='(10.00, 20.00, 0.00)'}" Style="{StaticResource CoordinateTextStyle}"/>
+                                    <Button   Grid.Column="2" Content="记录" 
+                                              Style="{StaticResource RoundedButtonStyle}"
+                                              Command="{Binding CenterCalibrationCommand}"
+                                              CommandParameter="Mark1"
+                                              HorizontalAlignment="Right"
+                                              Padding="24,8"/>
+                                </Grid>
+                              
+                                <!-- 中心校准按钮 -->
+                                <Button Content="中心校准" 
+                                    Style="{StaticResource RoundedButtonStyle}"
+                                    Command="{Binding CenterCalibrationCommand}"
+                                    CommandParameter="Mark1"
+                                    HorizontalAlignment="Right"
+                                    Padding="24,8"/>
+                                  
+                            </StackPanel>
+                        </Border>
+
+                        <!-- 间隔列 -->
+                        <Grid Grid.Column="1"/>
+
+                        <!-- Mark 2 卡片 -->
+                        <Border Grid.Column="2"
+                            Background="White"
+                            CornerRadius="28"
+                            BorderBrush="{StaticResource BorderColor}"
+                            BorderThickness="1"
+                            Padding="20,18"
+                            Effect="{StaticResource CardShadow}">
+                            <StackPanel>
+                                <TextBlock Text="Mark 2" FontSize="20" FontWeight="Bold" Foreground="{StaticResource TextDark}" Margin="0,0,0,16"/>
+
+                                <!-- 机械坐标 -->
+                                <Grid Margin="0,0,0,12">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="80"/>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="90"/>
+                                    </Grid.ColumnDefinitions>
+                                    <TextBlock Grid.Column="0" Text="机械坐标:" Style="{StaticResource LabelStyle}"/>
+                                    <TextBlock Margin="0,8" Grid.Column="1" Text="{Binding Mark2.MachineCoord, FallbackValue='(187.42, 93.75, 12.52)'}" Style="{StaticResource CoordinateTextStyle}"/>
+                                    <Button   Grid.Column="2" Content="记录" 
+                                              Style="{StaticResource RoundedButtonStyle}"
+                                              Command="{Binding CenterCalibrationCommand}"
+                                              CommandParameter="Mark1"
+                                              HorizontalAlignment="Right"
+                                              Padding="24,8"/>
+                                </Grid>
+
+                                <!-- 图纸坐标 -->
+                                <Grid Margin="0,0,0,16">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="80"/>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="90"/>
+                                    </Grid.ColumnDefinitions>
+                                    <TextBlock Grid.Column="0" Text="图纸坐标:" Style="{StaticResource LabelStyle}"/>
+                                    <TextBlock Margin="0,8" Grid.Column="1" Text="{Binding Mark2.DrawingCoord, FallbackValue='(60.00, 30.00, 0.00)'}" Style="{StaticResource CoordinateTextStyle}"/>
+                                    <Button   Grid.Column="2" Content="记录" 
+                                              Style="{StaticResource RoundedButtonStyle}"
+                                              Command="{Binding CenterCalibrationCommand}"
+                                              CommandParameter="Mark1"
+                                              HorizontalAlignment="Right"
+                                              Padding="24,8"/>
+                                </Grid>
+
+                                <!-- 中心校准按钮 -->
+                                <Button Content="中心校准" 
+                                    Style="{StaticResource RoundedButtonStyle}"
+                                     
+                                    Command="{Binding CenterCalibrationCommand}"
+                                    CommandParameter="Mark2"
+                                    HorizontalAlignment="Right"
+                                    Padding="24,8"/>
+                            </StackPanel>
+                        </Border>
+                    </Grid>
+
+                    <!-- 偏转矫正区域 -->
+                    <Border Background="#E5F1FF"
+                        CornerRadius="28"
+                        BorderBrush="{StaticResource BorderColor}"
+                        BorderThickness="1"
+                        Padding="24,16"
+                        Margin="0,10,0,0">
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto"/>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="Auto"/>
+                            </Grid.ColumnDefinitions>
+
+                            <TextBlock Grid.Column="0" Text="偏转矫正" FontSize="20" FontWeight="Bold" Foreground="{StaticResource TextDark}" VerticalAlignment="Center"/>
+
+                            <Button Grid.Column="2" 
+                                Content="计算偏转" 
+                                Style="{StaticResource RoundedButtonStyle}"
+                                Command="{Binding CalculateOffsetCommand}"
+                                Background="{StaticResource AccentBlue}"
+                                Foreground="White"
+                                BorderBrush="#2670B0"
+                                Padding="28,10"
+                                FontWeight="Bold"/>
+                        </Grid>
+                    </Border>
+                </StackPanel>
+            </Border>
+        </Grid>
+        <Grid  Grid.Row="0">
+            <!-- 主卡片 -->
+            <Border Margin="8"
+                Background="{StaticResource CardBackground}"
+                CornerRadius="48"
+                BorderBrush="{StaticResource BorderColor}"
+                BorderThickness="1"
+                Padding="32,28">
+                <!--<Border.Effect>
+                    <DropShadowEffect BlurRadius="25" ShadowDepth="5" Color="#A0B8D0" Opacity="0.3"/>
+                </Border.Effect>-->
+
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                    <!-- 当前工具部分 -->
+                    <StackPanel Grid.Row="0" Margin="0,0,0,28">
+                        <StackPanel Orientation="Horizontal" Margin="0,0,0,16">
+                            <TextBlock Style="{StaticResource IconTextStyle}" Text="&#xE787;" Margin="0,0,8,0"/>
+                            <TextBlock Text="当前工具" FontSize="20" FontWeight="Bold" Foreground="{StaticResource TextDark}"/>
+                        </StackPanel>
+
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="*"/>
+                            </Grid.ColumnDefinitions>
+                            <Button Grid.Column="0" Style="{StaticResource BaseToolButtonStyle}"
+                                Command="{Binding SelectToolCommand}" CommandParameter="相机"
+                                Margin="3">
+                                <StackPanel Orientation="Horizontal">
+
+                                    <TextBlock Text="相机"/>
+                                </StackPanel>
+                            </Button>
+                            <Button Grid.Column="1" Style="{StaticResource BaseToolButtonStyle}"
+                                Command="{Binding SelectToolCommand}" CommandParameter="打印头1"
+                                Margin="3">
+                                <StackPanel Orientation="Horizontal">
+
+                                    <TextBlock Text="打印头1"/>
+                                </StackPanel>
+                            </Button>
+                            <Button Grid.Column="2" Style="{StaticResource BaseToolButtonStyle}"
+                                Command="{Binding SelectToolCommand}" CommandParameter="打印头2"
+                                Margin="3">
+                                <StackPanel Orientation="Horizontal">
+
+                                    <TextBlock Text="打印头2"/>
+                                </StackPanel>
+                            </Button>
+                            <Button Grid.Column="3" Style="{StaticResource BaseToolButtonStyle}"
+                                Command="{Binding SelectToolCommand}" CommandParameter="激光"
+                                Margin="3">
+                                <StackPanel Orientation="Horizontal">
+
+                                    <TextBlock Text="激光"/>
+                                </StackPanel>
+                            </Button>
+                        </Grid>
+                    </StackPanel>
+
+                    <!-- 从当前工具移动到 -->
+                    <StackPanel Grid.Row="1" Margin="0,0,0,28">
+                        <StackPanel Orientation="Horizontal" Margin="0,0,0,16">
+                            <TextBlock Style="{StaticResource IconTextStyle}" Text="&#xE72C;" Margin="0,0,8,0"/>
+                            <TextBlock Text="从当前工具移动到" FontSize="20" FontWeight="Bold" Foreground="{StaticResource TextDark}"/>
+                        </StackPanel>
+
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="*"/>
+                            </Grid.ColumnDefinitions>
+                            <Button Grid.Column="0" Style="{StaticResource BaseToolButtonStyle}"
+                                Command="{Binding MoveToCommand}" CommandParameter="相机"
+                                Margin="3">
+                                <StackPanel Orientation="Horizontal">
+                                    <!--<TextBlock Style="{StaticResource IconTextStyle}" Text="&#xE787;"/>-->
+                                    <TextBlock Text="相机"/>
+                                </StackPanel>
+                            </Button>
+                            <Button Grid.Column="1" Style="{StaticResource BaseToolButtonStyle}"
+                                Command="{Binding MoveToCommand}" CommandParameter="打印头1"
+                                Margin="3">
+                                <StackPanel Orientation="Horizontal">
+                                    <!--<TextBlock Style="{StaticResource IconTextStyle}" Text="&#xE7F8;"/>-->
+                                    <TextBlock Text="打印头1"/>
+                                </StackPanel>
+                            </Button>
+                            <Button Grid.Column="2" Style="{StaticResource BaseToolButtonStyle}"
+                                Command="{Binding MoveToCommand}" CommandParameter="打印头2"
+                                Margin="3">
+                                <StackPanel Orientation="Horizontal">
+                                    <!--<TextBlock Style="{StaticResource IconTextStyle}" Text="&#xE7F8;"/>-->
+                                    <TextBlock Text="打印头2"/>
+                                </StackPanel>
+                            </Button>
+                            <Button Grid.Column="3" Style="{StaticResource BaseToolButtonStyle}"
+                                Command="{Binding MoveToCommand}" CommandParameter="激光"
+                                Margin="3">
+                                <StackPanel Orientation="Horizontal">
+                                    <!--<TextBlock Style="{StaticResource IconTextStyle}" Text="&#xE7C4;"/>-->
+                                    <TextBlock Text="激光"/>
+                                </StackPanel>
+                            </Button>
+                        </Grid>
+                    </StackPanel>
+
+     
+                </Grid>
+            </Border>
+        </Grid>
+
+        <Grid  Grid.Row="2">
+            <!-- 主卡片 -->
+            <Border Margin="8,8,8,0" 
+                Background="{StaticResource CardBackground}"
+                CornerRadius="48"
+                BorderBrush="{StaticResource BorderColor}"
+                BorderThickness="1"
+                Padding="32,28">
+                <!--<Border.Effect>
+                    <DropShadowEffect BlurRadius="25" ShadowDepth="5" Color="#A0B8D0" Opacity="0.3"/>
+                </Border.Effect>-->
+
+                    <!-- 快速动作 -->
+                    <StackPanel  Margin="0,10,0,0">
+                        <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                            <TextBlock Style="{StaticResource IconTextStyle}" Text="&#xE768;" Margin="0,0,8,0"/>
+                            <TextBlock Text="快速动作" FontSize="20" FontWeight="Bold" Foreground="{StaticResource TextDark}"/>
+                        </StackPanel>
+
+                        <!-- 第一行两个大按钮 -->
+                        <WrapPanel HorizontalAlignment="Center" >
+                            <Button Style="{StaticResource LargeActionButtonStyle}" Height="60"
+                                Command="{Binding QuickActionCommand}" CommandParameter="相机中心校准"
+                                Margin="5">
+                                <StackPanel Orientation="Horizontal">
+                                    <TextBlock Style="{StaticResource IconTextStyle}" Text="&#xE787;"/>
+                                    <TextBlock Text="相机中心校准"/>
+                                </StackPanel>
+                            </Button>
+                        <Button Style="{StaticResource LargeActionButtonStyle}" Height="60"
+                                Command="{Binding QuickActionCommand}" CommandParameter="移动到打印起点"
+                                Margin="5">
+                                <StackPanel Orientation="Horizontal">
+                                    <TextBlock Style="{StaticResource IconTextStyle}" Text="&#xE768;"/>
+                                    <TextBlock Text="移动到打印起点"/>
+                                </StackPanel>
+                            </Button>
+                        <Button Style="{StaticResource LargeActionButtonStyle}" Height="60"
+     Command="{Binding QuickActionCommand}" CommandParameter="激光扫描"
+     Margin="5" MinWidth="240">
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Style="{StaticResource IconTextStyle}" Text="&#xE7C4;"/>
+                                <TextBlock Text="激光扫描"/>
+                            </StackPanel>
+                        </Button>
+                    </WrapPanel>
+
+                    
+                    </StackPanel>
+               
+            </Border>
+        </Grid>
+    </Grid>
+</UserControl>

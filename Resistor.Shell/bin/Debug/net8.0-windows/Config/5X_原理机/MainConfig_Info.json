@@ -1,0 +1,56 @@
+{
+   "Name": "小型机",
+  "Type": "5X_原理机",
+"HardwareModules": [],
+"Workstations":[],
+"CameraInfos":[],
+"HeatChannelDatas":[],
+"LedLightDatas":[],
+"SensorInfos":[],
+"CleanDeviceInfos":[],
+"DoorDatas":[],
+"PlcErrAddrDatas":[],
+"CNCModeAddr": {
+    "Description": "CNC模式",
+    "HardwareId": 6,
+    "HardwareAddrCode": "1061",
+    "DataType": "Int",
+    "CurrentValue": -1
+  },
+  "StationSwitchAddr": {
+    "Description": "工位切换地址",
+    "HardwareId": 5,
+    "HardwareAddrCode": "1020",
+    "DataType": "Int",
+    "CurrentValue": 0
+  },
+"WorkHeadStartAddr": {
+    "Description": "工位切换地址",
+    "HardwareId": 5,
+    "HardwareAddrCode": "1050",
+    "DataType": "Int",
+    "CurrentValue": 0
+  },
+"UVNIRModeAddr":{
+    "Description": "直写压电阀模式参数",
+    "HardwareId": 1,
+    "HardwareAddrCode": "1040",
+    "DataType": "Int",
+    "CurrentValue": 0
+  },
+
+  "ZXYDFModeAddr": {
+    "Description": "直写压电阀模式参数",
+    "HardwareId": 1,
+    "HardwareAddrCode": "1051",
+    "DataType": "Int",
+    "CurrentValue": 2
+  },
+ "急停": {
+    "Description": "急停",
+    "HardwareId": 5,
+    "HardwareAddrCode": "50500",
+    "DataType": "Int",
+    "CurrentValue": 0
+  }
+}

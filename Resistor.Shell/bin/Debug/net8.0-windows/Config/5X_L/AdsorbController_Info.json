@@ -1,0 +1,13 @@
+[
+    {
+      "AdsorbChannelIndex": 1,
+	"AdsorbChannelName":"吸附通道1",
+      "AdsorbAddr": {
+        "Description": "吸附的地址",
+        "HardwareAddrCode": "DB11.DBX560.1",
+        "DataType": "Bool",
+        "CurrentValue": false
+      }    
+}
+ ]
+ 

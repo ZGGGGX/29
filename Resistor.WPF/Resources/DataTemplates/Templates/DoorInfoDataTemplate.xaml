@@ -1,0 +1,104 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                      xmlns:DoorInfoModel="clr-namespace:CEPCSYS.SharedKernel.DTOs;assembly=CEPCSYS.SharedKernel" >
+    <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="pack://application:,,,/Resistor.WPF;component/Resources/Styles/Core/Fonts.xaml"/>
+        <ResourceDictionary Source="pack://application:,,,/Resistor.WPF;component/Resources/Styles/Core/Converters.xaml"/>
+        <ResourceDictionary Source="pack://application:,,,/Resistor.WPF;component/Resources/Styles/Templates/GroupBoxTemplates.xaml"/>
+
+    </ResourceDictionary.MergedDictionaries>
+
+    <DataTemplate DataType="{x:Type DoorInfoModel:DoorInfo}" x:Key="FrontDoorLockTemplate">
+        <GroupBox   Style="{StaticResource SkyBlueGroupBoxStyle}" Header="门锁"  FontSize="25" FontWeight="Bold">
+            <StackPanel HorizontalAlignment="Left" Orientation="Horizontal"  VerticalAlignment="Center">
+                <!-- 上锁状态区域 -->
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="5,0,0,0">
+                    <TextBlock Text="{Binding DoorName}" 
+   FontSize="20" VerticalAlignment="Center" 
+   FontWeight="Bold" />
+                    <TextBlock Text="：" 
+ FontSize="20" VerticalAlignment="Center" 
+FontWeight="Bold" />
+             
+                </StackPanel>
+
+                <!-- 关门状态区域 -->
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="10,0">
+                    <TextBlock Text="门关闭" 
+                          Margin="5" FontSize="20" VerticalAlignment="Center" 
+                          FontWeight="Bold" />
+                    <Ellipse Width="20" Height="20" Stroke="Black" StrokeThickness="1" 
+                        VerticalAlignment="Center" Margin="5,0"
+                        Fill="{Binding 门关.CurrentValue, Converter={StaticResource BoolToColorConverter}}">
+                    </Ellipse>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="10,0">
+                    <TextBlock Text="门上锁" 
+        Margin="5" FontSize="20" VerticalAlignment="Center" 
+        FontWeight="Bold" />
+                    <Ellipse Width="20" Height="20" Stroke="Black" StrokeThickness="1" 
+      VerticalAlignment="Center" Margin="5,0"
+      Fill="{Binding 门锁.CurrentValue, Converter={StaticResource BoolToColorConverter}}">
+                    </Ellipse>
+                </StackPanel>
+
+                <!-- 解锁按钮 -->
+                <!--
+                        <Button VerticalAlignment="Center" Height="40" Width="90" 
+                   FontSize="15" Content="解锁"  Margin="10,0"
+                   Command="{Binding DataContext.UnlockCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"  
+                   CommandParameter="{Binding 解锁}">
+                        </Button>-->
+            </StackPanel>
+        </GroupBox>
+    </DataTemplate>
+    <DataTemplate DataType="{x:Type DoorInfoModel:DoorInfo}" x:Key="DoorLockTemplate">
+        <GroupBox   Style="{StaticResource SkyBlueGroupBoxStyle}" Header="门锁"  FontSize="25" FontWeight="Bold">
+            <StackPanel HorizontalAlignment="Center" Orientation="Horizontal"  VerticalAlignment="Center">
+                <!-- 上锁状态区域 -->
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="10,0,0,0">
+                    <TextBlock Text="{Binding DoorName}" 
+   FontSize="20" VerticalAlignment="Center" 
+   FontWeight="Bold" />
+                    <TextBlock Text="：" 
+ FontSize="20" VerticalAlignment="Center" 
+FontWeight="Bold" />
+                    <!--<TextBlock Text="上锁" FontFamily="{StaticResource DigitalFont}" 
+                          Margin="5" FontSize="20" VerticalAlignment="Center" 
+                          FontWeight="Bold" />
+                        <Ellipse Width="20" Height="20" Stroke="Black" StrokeThickness="1" 
+                        VerticalAlignment="Center" Margin="5,0"
+                        Fill="{Binding 上锁.CurrentValue, Converter={StaticResource IntToColorConverter}}">
+                        </Ellipse>-->
+                </StackPanel>
+
+                <!-- 关门状态区域 -->
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="10,0">
+                    <TextBlock Text="门关闭" 
+                          Margin="5" FontSize="20" VerticalAlignment="Center" 
+                          FontWeight="Bold" />
+                    <Ellipse Width="20" Height="20" Stroke="Black" StrokeThickness="1" 
+                        VerticalAlignment="Center" Margin="5,0"
+                        Fill="{Binding 门关.CurrentValue, Converter={StaticResource BoolToColorConverter}}">
+                    </Ellipse>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="10,0">
+                    <TextBlock Text="门上锁" 
+        Margin="5" FontSize="20" VerticalAlignment="Center" 
+        FontWeight="Bold" />
+                    <Ellipse Width="20" Height="20" Stroke="Black" StrokeThickness="1" 
+      VerticalAlignment="Center" Margin="5,0"
+      Fill="{Binding 门锁.CurrentValue, Converter={StaticResource BoolToColorConverter}}">
+                    </Ellipse>
+                </StackPanel>
+
+                <!-- 解锁按钮 -->
+                <Button VerticalAlignment="Center" Height="40" Width="90" 
+                   FontSize="15" Content="解锁"  Margin="10,0"
+                   Command="{Binding DataContext.UnlockCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"  
+                   CommandParameter="{Binding 解锁}">
+                </Button>
+            </StackPanel>
+        </GroupBox>
+    </DataTemplate>
+</ResourceDictionary>

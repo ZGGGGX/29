@@ -1,0 +1,7 @@
+<Project>
+  <!-- 这里定义公共变量，以后只改这一行！ -->
+  <PropertyGroup>
+    <ShellProjectName>TGV.Shell</ShellProjectName>
+    <PluginsOutputPath>$(SolutionDir)$(ShellProjectName)\bin\$(Configuration)\Plugins\</PluginsOutputPath>
+  </PropertyGroup>
+</Project>

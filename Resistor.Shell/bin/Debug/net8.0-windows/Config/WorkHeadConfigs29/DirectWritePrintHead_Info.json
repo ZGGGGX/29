@@ -1,0 +1,30 @@
+{
+  "MinSafePPressureAddr": {
+    "Description": "直写最小正压",
+    "HardwareType": 0,
+    "HardwareAddrCode": "DB_Configpara.Safe_ZXMaxPPress",
+    "DataType": "Real",
+    "CurrentValue": 0.0
+  },
+  "MaxSafePPressureAddr": {
+    "Description": "直写最大正压",
+    "HardwareType": 0,
+    "HardwareAddrCode": "DB_Configpara.Safe_ZXMaxPPress",
+    "DataType": "Real",
+    "CurrentValue": 0.0
+  },
+  "MinSafeNPressureAddr": {
+    "Description": "直写最小负压",
+    "HardwareType": 0,
+    "HardwareAddrCode": "DB_Configpara.Safe_ZXMaxPPress",
+    "DataType": "Real",
+    "CurrentValue": 0.0
+  },
+  "MaxSafeNPressureAddr": {
+    "Description": "直写最大负压",
+    "HardwareType": 0,
+    "HardwareAddrCode": "DB_Configpara.Safe_ZXMaxPPress",
+    "DataType": "Real",
+    "CurrentValue": 0.0
+  }
+}

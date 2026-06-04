@@ -1,0 +1,45 @@
+﻿
+
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Resources\AllResources.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Resources\DataTemplates\TemplateSelectors.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Resources\DataTemplates\Templates\WorkStationDataTemplate.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Resources\Styles\Controls\TextBoxStyles.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Resources\Styles\Controls\ToggleButtonStyles.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Resources\Styles\Core\Converters.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Views\Admin\InputDialogView.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Views\Admin\LoginDialogView.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Views\CleanStation\CleanStationView.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Views\CNCHelper\CNCFileManageView.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Views\CNCHelper\CNCHelperView.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Views\CNCHelper\Motion\CoordinateControlView.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Views\CNCHelper\Motion\MotionView.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Views\CNCHelper\Motion\PosCalibrationView.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Views\CNCHelper\Motion\QuickMoveView.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Views\CNCHelper\RtcpView.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Views\Core\ExternalEquipmentView.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Views\Core\IndexView.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Views\Core\ProcessView.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Views\FaultManagement\FaultManagementView.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Views\Parameter\ParameterView.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Views\Sprinkler\Aerosol\AerosolView.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Views\Sprinkler\DirectWriting\DirectWritingView.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Views\Sprinkler\ElectroFluid\ElectroFluidView.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Views\Sprinkler\Inkjet\InkjetView.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Views\Sprinkler\LaserRanger\LaserRangerMonitorView.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Views\Sprinkler\LaserRanger\LaserRangerView.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Views\Sprinkler\LaserRanger\NCEditor.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Views\Sprinkler\NIR\NIRView.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Views\Sprinkler\PiezoValve\PiezoValveView.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Views\Sprinkler\Probe\ProbeView.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Views\Sprinkler\SprinklerManagementView.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Views\Sprinkler\UnActive\UnActiveView.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Views\Sprinkler\UV\UVView.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Views\Sprinkler\WorkHeadRecipeInfo\RecipeManagementView.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Views\Sprinkler\WorkHeadRecipeInfo\RecipeSaveView.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Views\Visions\Cameras\DynamicCameraView.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Views\Visions\CollectionCameraView.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Views\Visions\ObservationCameraView.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Views\Visions\PointMeasureView.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Views\Visions\ROIMeasureView.xaml;;
+FC:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\Views\Visions\VisionMonitorWallView.xaml;;
+

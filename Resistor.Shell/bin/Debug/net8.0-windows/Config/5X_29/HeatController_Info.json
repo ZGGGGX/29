@@ -1,0 +1,67 @@
+[
+    {
+      "HardwareId": 4,
+      "HeatChannelIndex": 1,
+"HeatChannelName":"加热通道1",
+      "PVAddrs": {
+        "Description": "加热平台1的实时值相关信息",
+        "HardwareId": 4,
+        "HardwareAddrCode": "0",
+        "DataType": 6,
+        "CurrentValue": 100.0
+      },
+      "SVAddrs": {
+        "Description": "加热平台1的目标值相关信息",
+        "HardwareId": 4,
+        "HardwareAddrCode": "0",
+        "DataType": 6,
+        "CurrentValue": 100.0
+      },
+      "MaxWD": 200.0,
+      "MinWD": 0.0
+    },
+    {
+      "HardwareId": 4,
+      "HeatChannelIndex": 2,
+"HeatChannelName":"加热通道2",
+      "PVAddrs": {
+        "Description": "加热平台2的实时值相关信息",
+        "HardwareId": 4,
+        "HardwareAddrCode": "1",
+        "DataType": 6,
+        "CurrentValue": 100.0
+      },
+      "SVAddrs": {
+        "Description": "加热平台2的目标值相关信息",
+        "HardwareId": 4,
+        "HardwareAddrCode": "1",
+        "DataType": 6,
+        "CurrentValue": 100.0
+      },
+      "MaxWD": 200.0,
+      "MinWD": 0.0
+    },
+ {
+      "HardwareId": 4,
+      "HeatChannelIndex": 3,
+"HeatChannelName":"加热通道3",
+      "PVAddrs": {
+        "Description": "加热平台3的实时值相关信息",
+        "HardwareId": 4,
+        "HardwareAddrCode": "2",
+        "DataType": 6,
+        "CurrentValue": 100.0
+      },
+      "SVAddrs": {
+        "Description": "加热平台3的目标值相关信息",
+        "HardwareId": 4,
+        "HardwareAddrCode": "2",
+        "DataType": 6,
+        "CurrentValue": 100.0
+      },
+      "MaxWD": 200.0,
+      "MinWD": 0.0
+    }
+
+  ]
+ 

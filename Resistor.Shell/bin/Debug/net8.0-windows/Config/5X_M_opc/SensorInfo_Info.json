@@ -1,0 +1,22 @@
+[
+   {
+     "HardwareId": 15,
+     "SensorId":1,
+     "SensorName":"温湿度传感器ST",
+     "HumidityAddr":{
+       "Description": "湿度的地址",
+       "HardwareId": 15,
+       "HardwareAddrCode": "513",
+       "DataType": 6,
+       "CurrentValue":45.0
+     },
+     "TemperatureAddr":{
+       "Description": "温度的地址",
+       "HardwareId": 15,
+       "HardwareAddrCode": "512",
+       "DataType": 6,
+       "CurrentValue": 25.0
+     }
+   }
+]
+  

@@ -1,0 +1,209 @@
+﻿<UserControl x:Class="Resistor.WPF.Views.Resistor.Function.RRecipeView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:Resistor.WPF.Views.Resistor.Function"
+             mc:Ignorable="d" 
+              xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+             d:DesignHeight="450" d:DesignWidth="800">
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- 统计卡片 -->
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,15">
+            <Border Background="{StaticResource MaterialDesignCardBackground}" 
+                    CornerRadius="8" Padding="15,10" Margin="0,0,15,0" Width="150">
+                <StackPanel>
+                    <TextBlock Text="配方总数" FontSize="12" Foreground="Gray"/>
+                    <TextBlock Text="{Binding TotalCount}" FontSize="28" FontWeight="Bold"/>
+                </StackPanel>
+            </Border>
+            <Border Background="{StaticResource MaterialDesignCardBackground}" 
+                    CornerRadius="8" Padding="15,10" Width="150">
+                <StackPanel>
+                    <TextBlock Text="启用配方" FontSize="12" Foreground="Gray"/>
+                    <TextBlock Text="{Binding ActiveCount}" FontSize="28" FontWeight="Bold"/>
+                </StackPanel>
+            </Border>
+
+            <Button Command="{Binding RefreshCommand}" 
+                    Style="{StaticResource MaterialDesignToolButton}"
+                    VerticalAlignment="Center" Margin="15,0,0,0">
+                <materialDesign:PackIcon Kind="Refresh"/>
+            </Button>
+        </StackPanel>
+
+        <!-- 操作栏 -->
+        <Border Grid.Row="1" Style="{StaticResource MaterialDesignCard}" Padding="15" Margin="0,0,0,15">
+            <StackPanel Orientation="Horizontal">
+                <Button Command="{Binding NewCommand}" 
+                        Style="{StaticResource MaterialDesignRaisedButton}"
+                        Background="{StaticResource PrimaryHueMidBrush}"
+                        Foreground="White" Margin="0,0,10,0">
+                    <StackPanel Orientation="Horizontal">
+                        <materialDesign:PackIcon Kind="Plus" Width="20" Height="20" Margin="0,0,5,0"/>
+                        <TextBlock Text="新建配方"/>
+                    </StackPanel>
+                </Button>
+                <Button Command="{Binding EditCommand}" 
+                        Style="{StaticResource MaterialDesignOutlinedButton}"
+                        Margin="0,0,10,0" IsEnabled="{Binding SelectedRecipe}">
+                    <StackPanel Orientation="Horizontal">
+                        <materialDesign:PackIcon Kind="Pencil" Width="20" Height="20" Margin="0,0,5,0"/>
+                        <TextBlock Text="编辑"/>
+                    </StackPanel>
+                </Button>
+                <Button Command="{Binding DeleteCommand}" 
+                        Style="{StaticResource MaterialDesignOutlinedButton}"
+                        IsEnabled="{Binding SelectedRecipe}">
+                    <StackPanel Orientation="Horizontal">
+                        <materialDesign:PackIcon Kind="Delete" Width="20" Height="20" Margin="0,0,5,0"/>
+                        <TextBlock Text="删除"/>
+                    </StackPanel>
+                </Button>
+            </StackPanel>
+        </Border>
+
+        <!-- 配方列表和编辑区 -->
+        <Grid Grid.Row="2">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- 配方列表 -->
+            <Border Grid.Column="0" Style="{StaticResource MaterialDesignCard}" Padding="0" Margin="0,0,10,0">
+                <ListBox ItemsSource="{Binding Recipes}" 
+                         SelectedItem="{Binding SelectedRecipe}"
+                         Background="Transparent" BorderThickness="0">
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <Border BorderBrush="#E0E0E0" BorderThickness="0,0,0,1" Padding="15,12">
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="Auto"/>
+                                    </Grid.ColumnDefinitions>
+                                    <StackPanel>
+                                        <TextBlock Text="{Binding Name}" FontWeight="Bold" FontSize="14"/>
+                                        <TextBlock Text="{Binding WorkpieceType}" FontSize="12" 
+                                                   Foreground="Gray" Margin="0,5,0,0"/>
+                                        <StackPanel Orientation="Horizontal" Margin="0,5,0,0">
+                                            <TextBlock Text="{Binding ElectrodeCount}" FontSize="11" 
+                                                       Foreground="Gray"/>
+                                            <TextBlock Text="电极" FontSize="11" Foreground="Gray" Margin="2,0,0,0"/>
+                                            <TextBlock Text=" · " FontSize="11" Foreground="Gray"/>
+                                            <TextBlock Text="{Binding TestCurrent}" FontSize="11" Foreground="Gray"/>
+                                            <TextBlock Text="mA" FontSize="11" Foreground="Gray" Margin="2,0,0,0"/>
+                                            <TextBlock Text=" · " FontSize="11" Foreground="Gray"/>
+                                            <TextBlock Text="{Binding ToleranceRangeDisplay}" FontSize="11" 
+                                                       Foreground="Gray"/>
+                                        </StackPanel>
+                                    </StackPanel>
+                                    <Border Grid.Column="1" Background="{Binding IsActive, Converter={StaticResource BooleanToBrushConverter}}"
+                                            CornerRadius="10" Padding="8,4" VerticalAlignment="Center">
+                                        <TextBlock Text="{Binding IsActive, Converter={StaticResource BooleanToActiveTextConverter}}"
+                                                   FontSize="10" Foreground="White"/>
+                                    </Border>
+                                </Grid>
+                            </Border>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+            </Border>
+
+            <!-- 编辑区域 -->
+            <Border Grid.Column="1" Style="{StaticResource MaterialDesignCard}" Padding="15"
+                    Visibility="{Binding IsEditing, Converter={StaticResource BooleanToVisibilityConverter}}">
+                <StackPanel>
+                    <TextBlock Text="配方编辑" FontWeight="Bold" FontSize="16" Margin="0,0,0,15"/>
+
+                    <TextBox Text="{Binding EditingRecipe.Name}" 
+                             materialDesign:HintAssist.Hint="配方名称"
+                             Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                             Margin="0,0,0,15"/>
+
+                    <TextBox Text="{Binding EditingRecipe.WorkpieceType}" 
+                             materialDesign:HintAssist.Hint="工件类型"
+                             Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                             Margin="0,0,0,15"/>
+
+                    <Grid Margin="0,0,0,15">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="10"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+                        <TextBox Text="{Binding EditingRecipe.ElectrodeCount}" 
+                                 materialDesign:HintAssist.Hint="电极数量"
+                                 Style="{StaticResource MaterialDesignFloatingHintTextBox}"/>
+                        <TextBox Grid.Column="2" Text="{Binding EditingRecipe.TestCurrent}" 
+                                 materialDesign:HintAssist.Hint="测试电流(mA)"
+                                 Style="{StaticResource MaterialDesignFloatingHintTextBox}"/>
+                    </Grid>
+
+                    <Grid Margin="0,0,0,15">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="10"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+                        <TextBox Text="{Binding EditingRecipe.ToleranceUpper}" 
+                                 materialDesign:HintAssist.Hint="误差上限(%)"
+                                 Style="{StaticResource MaterialDesignFloatingHintTextBox}"/>
+                        <TextBox Grid.Column="2" Text="{Binding EditingRecipe.ToleranceLower}" 
+                                 materialDesign:HintAssist.Hint="误差下限(%)"
+                                 Style="{StaticResource MaterialDesignFloatingHintTextBox}"/>
+                    </Grid>
+
+                    <TextBox Text="{Binding EditingRecipe.Description}" 
+                             materialDesign:HintAssist.Hint="描述"
+                             Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                             TextWrapping="Wrap" Height="80"
+                             Margin="0,0,0,15"/>
+
+                    <CheckBox IsChecked="{Binding EditingRecipe.IsActive}" 
+                              Content="启用配方" Margin="0,0,0,15"/>
+
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                        <Button Command="{Binding SaveCommand}" 
+                                Style="{StaticResource MaterialDesignRaisedButton}"
+                                Background="{StaticResource PrimaryHueMidBrush}"
+                                Foreground="White" Width="80" Margin="0,0,10,0">
+                            <TextBlock Text="保存"/>
+                        </Button>
+                        <Button Command="{Binding CancelCommand}" 
+                                Style="{StaticResource MaterialDesignOutlinedButton}" Width="80">
+                            <TextBlock Text="取消"/>
+                        </Button>
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+
+            <!-- 空状态 -->
+            <Border Grid.Column="1" Style="{StaticResource MaterialDesignCard}" Padding="15"
+                    Visibility="{Binding IsEditing, Converter={StaticResource InverseBooleanToVisibilityConverter}}">
+                <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+                    <materialDesign:PackIcon Kind="FlaskEmptyOutline" Width="48" Height="48" 
+                                             Foreground="LightGray"/>
+                    <TextBlock Text="选择配方编辑或创建新配方" 
+                               Foreground="Gray" Margin="0,15,0,0"/>
+                </StackPanel>
+            </Border>
+        </Grid>
+
+        <!-- 加载指示器 -->
+        <Grid Grid.RowSpan="3" Background="#80FFFFFF" 
+              Visibility="{Binding IsLoading, Converter={StaticResource BooleanToVisibilityConverter}}">
+            <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+                <ProgressBar IsIndeterminate="True" Width="200" Height="10"/>
+                <TextBlock Text="{Binding StatusMessage}" Margin="0,10,0,0"/>
+            </StackPanel>
+        </Grid>
+    </Grid>
+</UserControl>

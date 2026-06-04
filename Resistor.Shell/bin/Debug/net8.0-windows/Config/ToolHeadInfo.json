@@ -1,0 +1,91 @@
+[
+  {
+    "Name": "T1",
+    "CoordinateSystem": "G54",
+    "ActiveToolHead": {
+      "Type": "Station",
+
+      "Calibration": {
+        "X": 71.215,
+        "Y": -169.235
+      },
+      "WorkOffset": {
+        "X": 253.2866,
+        "Y": 68.6221,
+        "Z": -166.0942
+      },
+      "Rtcp": {
+        "X": 282.1789,
+        "Y": 47.1632,
+        "Z": -448.0889
+      },
+      "Macros": {
+        "X": 540,
+        "Y": 541,
+        "Z": 542
+      }
+    }
+  },
+  {
+    "Name": "T2",
+    "CoordinateSystem": "G55",
+    "ActiveToolHead": {
+      "Type": "Station",
+
+      "Calibration": {
+        "X": 71.215,
+        "Y": -169.235
+      },
+      "WorkOffset": {
+        "X": 253.2866,
+        "Y": 68.6221,
+        "Z": -166.0942
+      },
+      "Rtcp": {
+        "X": 282.1789,
+        "Y": 47.1632,
+        "Z": -448.0889
+      },
+      "Macros": {
+        "X": 540,
+        "Y": 541,
+        "Z": 542
+      }
+    }
+  },
+  {
+    "Name": "探针",
+    "CoordinateSystem": null,
+    "ActiveToolHead": {
+      "Type": "Probe",
+
+      "Calibration": {
+        "X": 218.5544,
+        "Y": 40.3256
+      },
+      "WorkOffset": {
+        "X": 105.9472,
+        "Y": -140.9385,
+        "Z": -33.7083
+      },
+      "Rtcp": {
+        "X": 134.8395,
+        "Y": -162.3974,
+        "Z": -315.703
+      }
+    }
+  },
+  {
+    "Name": "相机",
+    "CoordinateSystem": null,
+    "ActiveToolHead": {
+      "Type": "Camera",
+
+      "WorkOffset": {
+        "X": 324.5016,
+        "Y": -100.6129,
+        "Z": 0
+      }
+    }
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "Description": "Alarm_1_16",
+    "HardwareId": 1,
+    "HardwareAddrCode": "DB_alarm.Alarm_1_16",
+    "DataType": 2,
+    "CurrentValue": 0
+  },
+  {
+    "Description": "Alarm_17_32",
+    "HardwareId": 1,
+    "HardwareAddrCode": "DB_alarm.Alarm_17_32",
+    "DataType": 2,
+    "CurrentValue": 0
+  },
+  {
+    "Description": "Alarm33_48",
+    "HardwareId": 1,
+    "HardwareAddrCode": "DB_alarm.Alarm33_48",
+    "DataType": 2,
+    "CurrentValue": 0
+  },
+  {
+    "Description": "Alarm_49_64",
+    "HardwareId": 1,
+    "HardwareAddrCode": "DB_alarm.Alarm_49_64",
+    "DataType": 2,
+    "CurrentValue": 0
+  },
+  {
+    "Description": "Alarm_65_80",
+    "HardwareId": 1,
+    "HardwareAddrCode": "DB_alarm.Alarm_65_80",
+    "DataType": 2,
+    "CurrentValue": 0
+  },
+  {
+    "Description": "Alarm_81_96",
+    "HardwareId": 1,
+    "HardwareAddrCode": "DB_alarm.Alarm_81_96",
+    "DataType": 2,
+    "CurrentValue": 0
+  },
+  {
+    "Description": "Alarm_97_112",
+    "HardwareId": 1,
+    "HardwareAddrCode": "DB_alarm.Alarm_97_112",
+    "DataType": 2,
+    "CurrentValue": 0
+  }
+]
+  

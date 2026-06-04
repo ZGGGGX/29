@@ -1,0 +1,42 @@
+C:\Users\27504\Desktop\标准V4_CEPCSYS\标准V4_CEPCSYS\CEPCSYS.BusinessService\bin\x64\Debug\net8.0-windows\CEPCSYS.BusinessService.deps.json
+C:\Users\27504\Desktop\标准V4_CEPCSYS\标准V4_CEPCSYS\CEPCSYS.BusinessService\bin\x64\Debug\net8.0-windows\CEPCSYS.BusinessService.dll
+C:\Users\27504\Desktop\标准V4_CEPCSYS\标准V4_CEPCSYS\CEPCSYS.BusinessService\bin\x64\Debug\net8.0-windows\CEPCSYS.BusinessService.pdb
+C:\Users\27504\Desktop\标准V4_CEPCSYS\标准V4_CEPCSYS\CEPCSYS.BusinessService\bin\x64\Debug\net8.0-windows\CEPCSYS.Hardware.Core.dll
+C:\Users\27504\Desktop\标准V4_CEPCSYS\标准V4_CEPCSYS\CEPCSYS.BusinessService\bin\x64\Debug\net8.0-windows\CEPCSYS.Hardware.Service.dll
+C:\Users\27504\Desktop\标准V4_CEPCSYS\标准V4_CEPCSYS\CEPCSYS.BusinessService\bin\x64\Debug\net8.0-windows\CEPCSYS.SharedKernel.dll
+C:\Users\27504\Desktop\标准V4_CEPCSYS\标准V4_CEPCSYS\CEPCSYS.BusinessService\bin\x64\Debug\net8.0-windows\TSCMCAPINET.dll
+C:\Users\27504\Desktop\标准V4_CEPCSYS\标准V4_CEPCSYS\CEPCSYS.BusinessService\bin\x64\Debug\net8.0-windows\CEPCSYS.Hardware.Core.pdb
+C:\Users\27504\Desktop\标准V4_CEPCSYS\标准V4_CEPCSYS\CEPCSYS.BusinessService\bin\x64\Debug\net8.0-windows\CEPCSYS.Hardware.Service.pdb
+C:\Users\27504\Desktop\标准V4_CEPCSYS\标准V4_CEPCSYS\CEPCSYS.BusinessService\bin\x64\Debug\net8.0-windows\CEPCSYS.SharedKernel.pdb
+C:\Users\27504\Desktop\标准V4_CEPCSYS\标准V4_CEPCSYS\CEPCSYS.BusinessService\obj\x64\Debug\net8.0-windows\CEPCSYS.BusinessService.csproj.AssemblyReference.cache
+C:\Users\27504\Desktop\标准V4_CEPCSYS\标准V4_CEPCSYS\CEPCSYS.BusinessService\obj\x64\Debug\net8.0-windows\CEPCSYS.BusinessService.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\27504\Desktop\标准V4_CEPCSYS\标准V4_CEPCSYS\CEPCSYS.BusinessService\obj\x64\Debug\net8.0-windows\CEPCSYS.BusinessService.AssemblyInfoInputs.cache
+C:\Users\27504\Desktop\标准V4_CEPCSYS\标准V4_CEPCSYS\CEPCSYS.BusinessService\obj\x64\Debug\net8.0-windows\CEPCSYS.BusinessService.AssemblyInfo.cs
+C:\Users\27504\Desktop\标准V4_CEPCSYS\标准V4_CEPCSYS\CEPCSYS.BusinessService\obj\x64\Debug\net8.0-windows\CEPCSYS.BusinessService.csproj.CoreCompileInputs.cache
+C:\Users\27504\Desktop\标准V4_CEPCSYS\标准V4_CEPCSYS\CEPCSYS.BusinessService\obj\x64\Debug\net8.0-windows\CEPCSYS..8658E4FC.Up2Date
+C:\Users\27504\Desktop\标准V4_CEPCSYS\标准V4_CEPCSYS\CEPCSYS.BusinessService\obj\x64\Debug\net8.0-windows\CEPCSYS.BusinessService.dll
+C:\Users\27504\Desktop\标准V4_CEPCSYS\标准V4_CEPCSYS\CEPCSYS.BusinessService\obj\x64\Debug\net8.0-windows\refint\CEPCSYS.BusinessService.dll
+C:\Users\27504\Desktop\标准V4_CEPCSYS\标准V4_CEPCSYS\CEPCSYS.BusinessService\obj\x64\Debug\net8.0-windows\CEPCSYS.BusinessService.pdb
+C:\Users\27504\Desktop\标准V4_CEPCSYS\标准V4_CEPCSYS\CEPCSYS.BusinessService\obj\x64\Debug\net8.0-windows\ref\CEPCSYS.BusinessService.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.BusinessService\bin\x64\Debug\net8.0-windows\CEPCSYS.BusinessService.deps.json
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.BusinessService\bin\x64\Debug\net8.0-windows\CEPCSYS.BusinessService.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.BusinessService\bin\x64\Debug\net8.0-windows\CEPCSYS.BusinessService.pdb
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.BusinessService\bin\x64\Debug\net8.0-windows\CEPCSYS.Data.Core.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.BusinessService\bin\x64\Debug\net8.0-windows\CEPCSYS.Hardware.Core.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.BusinessService\bin\x64\Debug\net8.0-windows\CEPCSYS.Hardware.Service.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.BusinessService\bin\x64\Debug\net8.0-windows\CEPCSYS.SharedKernel.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.BusinessService\bin\x64\Debug\net8.0-windows\TSCMCAPINET.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.BusinessService\bin\x64\Debug\net8.0-windows\CEPCSYS.Hardware.Core.pdb
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.BusinessService\bin\x64\Debug\net8.0-windows\CEPCSYS.Hardware.Service.pdb
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.BusinessService\bin\x64\Debug\net8.0-windows\CEPCSYS.SharedKernel.pdb
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.BusinessService\bin\x64\Debug\net8.0-windows\CEPCSYS.Data.Core.pdb
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.BusinessService\obj\x64\Debug\net8.0-windows\CEPCSYS.BusinessService.csproj.AssemblyReference.cache
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.BusinessService\obj\x64\Debug\net8.0-windows\CEPCSYS.BusinessService.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.BusinessService\obj\x64\Debug\net8.0-windows\CEPCSYS.BusinessService.AssemblyInfoInputs.cache
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.BusinessService\obj\x64\Debug\net8.0-windows\CEPCSYS.BusinessService.AssemblyInfo.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.BusinessService\obj\x64\Debug\net8.0-windows\CEPCSYS.BusinessService.csproj.CoreCompileInputs.cache
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.BusinessService\obj\x64\Debug\net8.0-windows\CEPCSYS..8658E4FC.Up2Date
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.BusinessService\obj\x64\Debug\net8.0-windows\CEPCSYS.BusinessService.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.BusinessService\obj\x64\Debug\net8.0-windows\refint\CEPCSYS.BusinessService.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.BusinessService\obj\x64\Debug\net8.0-windows\CEPCSYS.BusinessService.pdb
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.BusinessService\obj\x64\Debug\net8.0-windows\ref\CEPCSYS.BusinessService.dll

@@ -1,0 +1,64 @@
+{
+   "Name": "29所设备",
+  "Type": "5X_29",
+"HardwareModules": [],
+"Workstations":[],
+"CameraInfos":[],
+"HeatChannelDatas":[],
+"LedLightDatas":[],
+"SensorInfos":[],
+"CleanDeviceInfos":[],
+"DoorDatas":[],
+"PlcErrAddrDatas":[],
+"CNCModeAddr": {
+    "Description": "CNC模式",
+    "HardwareId": 6,
+    "HardwareAddrCode": "DB_PLC_PC.Device_Mode",
+    "DataType": 4,
+    "CurrentValue": -1
+  },
+  
+  "ZXYDFModeAddr": {
+    "Description": "直写压电阀模式参数",
+    "HardwareId": 1,
+    "HardwareAddrCode": "1051",
+    "DataType": 4,
+    "CurrentValue": 2
+  },"急停": {
+    "Description": "急停",
+    "HardwareId": 1,
+    "HardwareAddrCode": "1051",
+    "DataType": 4,
+    "CurrentValue": 2
+  }
+,"急停": {
+    "Description": "急停",
+    "HardwareId": 1,
+    "HardwareAddrCode": "1051",
+    "DataType": 4,
+    "CurrentValue": 2
+  },
+"StationSwitchAddr": {
+    "Description": "工位切换地址",
+    "HardwareId": 5,
+    "HardwareAddrCode": "33512",
+    "DataType": "Int",
+    "CurrentValue": 0
+  },
+    "WorkHeadStartAddr": {
+    "Description": "工位切换地址",
+    "HardwareId": 5,
+    "HardwareAddrCode": "1050",
+    "DataType": "Int",
+    "CurrentValue": 0
+  },
+"UVNIRModeAddr":{
+    "Description": "直写压电阀模式参数",
+    "HardwareId": 1,
+    "HardwareAddrCode": "1040",
+    "DataType": "Int",
+    "CurrentValue": 0
+  }
+
+
+}

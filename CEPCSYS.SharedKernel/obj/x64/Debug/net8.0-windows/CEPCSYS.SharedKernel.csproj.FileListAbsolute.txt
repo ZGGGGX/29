@@ -1,0 +1,12 @@
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.SharedKernel\bin\x64\Debug\net8.0-windows\CEPCSYS.SharedKernel.deps.json
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.SharedKernel\bin\x64\Debug\net8.0-windows\CEPCSYS.SharedKernel.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.SharedKernel\bin\x64\Debug\net8.0-windows\CEPCSYS.SharedKernel.pdb
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.SharedKernel\obj\x64\Debug\net8.0-windows\CEPCSYS.SharedKernel.csproj.AssemblyReference.cache
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.SharedKernel\obj\x64\Debug\net8.0-windows\CEPCSYS.SharedKernel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.SharedKernel\obj\x64\Debug\net8.0-windows\CEPCSYS.SharedKernel.AssemblyInfoInputs.cache
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.SharedKernel\obj\x64\Debug\net8.0-windows\CEPCSYS.SharedKernel.AssemblyInfo.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.SharedKernel\obj\x64\Debug\net8.0-windows\CEPCSYS.SharedKernel.csproj.CoreCompileInputs.cache
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.SharedKernel\obj\x64\Debug\net8.0-windows\CEPCSYS.SharedKernel.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.SharedKernel\obj\x64\Debug\net8.0-windows\refint\CEPCSYS.SharedKernel.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.SharedKernel\obj\x64\Debug\net8.0-windows\CEPCSYS.SharedKernel.pdb
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.SharedKernel\obj\x64\Debug\net8.0-windows\ref\CEPCSYS.SharedKernel.dll

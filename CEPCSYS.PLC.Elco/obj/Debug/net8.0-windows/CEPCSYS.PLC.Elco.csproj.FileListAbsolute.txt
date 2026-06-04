@@ -1,0 +1,108 @@
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.PLC.Elco.deps.json
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.PLC.Elco.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.PLC.Elco.pdb
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\TSCMCAPINET.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.pdb
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.pdb
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.csproj.AssemblyReference.cache
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.AssemblyInfoInputs.cache
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.AssemblyInfo.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.csproj.CoreCompileInputs.cache
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS..97F6667B.Up2Date
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\refint\CEPCSYS.PLC.Elco.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.pdb
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\ref\CEPCSYS.PLC.Elco.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.PLC.Elco.deps.json
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.PLC.Elco.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.PLC.Elco.pdb
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\TSCMCAPINET.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.pdb
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.pdb
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.csproj.AssemblyReference.cache
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.AssemblyInfoInputs.cache
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.AssemblyInfo.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.csproj.CoreCompileInputs.cache
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS..97F6667B.Up2Date
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\refint\CEPCSYS.PLC.Elco.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.pdb
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\ref\CEPCSYS.PLC.Elco.dll
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.PLC.Elco.deps.json
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.PLC.Elco.dll
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.PLC.Elco.pdb
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.dll
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.dll
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\TSCMCAPINET.dll
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.pdb
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.pdb
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.csproj.AssemblyReference.cache
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.AssemblyInfoInputs.cache
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.AssemblyInfo.cs
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.csproj.CoreCompileInputs.cache
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS..97F6667B.Up2Date
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.dll
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\refint\CEPCSYS.PLC.Elco.dll
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.pdb
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\ref\CEPCSYS.PLC.Elco.dll
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.PLC.Elco.deps.json
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.PLC.Elco.dll
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.PLC.Elco.pdb
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.dll
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.dll
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\TSCMCAPINET.dll
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.pdb
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.pdb
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.AssemblyInfo.cs
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS..97F6667B.Up2Date
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.dll
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\refint\CEPCSYS.PLC.Elco.dll
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.pdb
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\ref\CEPCSYS.PLC.Elco.dll
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.PLC.Elco.deps.json
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.PLC.Elco.dll
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.PLC.Elco.pdb
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.dll
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.dll
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\TSCMCAPINET.dll
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.pdb
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.pdb
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.AssemblyInfo.cs
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS..97F6667B.Up2Date
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.dll
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\refint\CEPCSYS.PLC.Elco.dll
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.pdb
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\ref\CEPCSYS.PLC.Elco.dll
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.PLC.Elco.deps.json
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.PLC.Elco.dll
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.PLC.Elco.pdb
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.dll
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.dll
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\TSCMCAPINET.dll
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.pdb
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.PLC.Elco\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.pdb
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.csproj.AssemblyReference.cache
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.AssemblyInfoInputs.cache
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.AssemblyInfo.cs
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.csproj.CoreCompileInputs.cache
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS..97F6667B.Up2Date
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.dll
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\refint\CEPCSYS.PLC.Elco.dll
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\CEPCSYS.PLC.Elco.pdb
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.PLC.Elco\obj\Debug\net8.0-windows\ref\CEPCSYS.PLC.Elco.dll

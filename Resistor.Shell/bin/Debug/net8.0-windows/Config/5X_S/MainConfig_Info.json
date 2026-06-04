@@ -1,0 +1,66 @@
+{
+  "Name": "小型机",
+  "Type": "5X_S",
+  "HardwareModules": [],
+  "Workstations": [],
+  "CameraInfos": [],
+  "HeatChannelDatas": [],
+  "LedLightDatas": [],
+  "SensorInfos": [],
+  "CleanDeviceInfos": [],
+  "DoorDatas": [],
+  "PlcErrAddrDatas": [],
+  "CNCModeAddr": {
+    "Description": "CNC模式",
+    "HardwareId": 6,
+    "HardwareAddrCode": "1061",
+    "DataType": "Int",
+    "CurrentValue": -1
+  },
+
+  "ZXYDFModeAddr": {
+    "Description": "直写压电阀模式参数",
+    "HardwareAddrCode": "1051",
+    "DataType": "Int",
+    "CurrentValue": 2
+  },
+  "UVNIRModeAddr": {
+    "Description": "UV NIR模式参数",
+    "HardwareAddrCode": "1040",
+    "DataType": "Int",
+    "CurrentValue": 0
+  },
+  "急停": {
+    "Description": "急停",
+    "HardwareAddrCode": "50500",
+    "DataType": "Int",
+    "CurrentValue": 0
+  },
+  "ZXPumpBackModeAddr": {
+    "Description": "直写回抽模式",
+    "HardwareAddrCode": "1035",
+    "DataType": "Int",
+    "CurrentValue": 0
+  },
+  "YDFPumpBackModeAddr": {
+    "Description": "压电阀回抽模式",
+    "HardwareAddrCode": "1036",
+    "DataType": "Int",
+    "CurrentValue": 0
+  },
+  "StationSwitchAddr": {
+    "Description": "工位切换地址",
+    "HardwareAddrCode": "33512",
+    "DataType": "Int",
+    "CurrentValue": 0
+  },
+  "WorkHeadStartAddr": {
+    "Description": "工位切换地址",
+    "HardwareAddrCode": "1050",
+    "DataType": "Int",
+    "CurrentValue": 0
+  }
+
+
+
+}

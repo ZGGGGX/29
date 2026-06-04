@@ -1,0 +1,23 @@
+{
+  "WaveParameters": {
+    "IsSelected": false,
+    "ID": 0,
+    "Wavename": null,
+    "DateTime": null,
+    "Comments": null,
+    "RiseTime1": 3,
+    "DwellTimeUp": 15,
+    "DownTime": 3,
+    "DwellTimeDown": 10,
+    "RiseTime2": 3,
+    "IdleV": 0,
+    "UpV": 60,
+    "DownV": -20
+  },
+  "PumpBackNPressure": 3.0,
+  "ID": 0,
+  "RecipeName": "333",
+  "Comments": "333",
+  "SaveTime": "2026-03-17T16:58:34.702671+08:00",
+  "FilePath": null
+}

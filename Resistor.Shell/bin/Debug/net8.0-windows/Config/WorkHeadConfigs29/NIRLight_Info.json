@@ -1,0 +1,31 @@
+{
+
+  "MaxSafeIntenAddr": {
+    "Description": "NIR最大光强",
+    "HardwareType": 0,
+    "HardwareAddrCode": "DB8.DBD36.0",
+    "DataType": "Real",
+    "CurrentValue": 0.0
+  },
+  "MinSafeIntenAddr": {
+    "Description": "NIR最小光强",
+    "HardwareType": 0,
+    "HardwareAddrCode": "DB8.DBD40.0",
+    "DataType": "Real",
+    "CurrentValue": 0.0
+  },
+  "MaxSafeTimeAddr": {
+    "Description": "NIR最大时间 ",
+    "HardwareType": 0,
+    "HardwareAddrCode": "DB8.DBD44.0",
+    "DataType": "Real",
+    "CurrentValue": 0.0
+  },
+  "MinSafeTimeAddr": {
+    "Description": "NIR最小时间 ",
+    "HardwareType": 0,
+    "HardwareAddrCode": "DB8.DBD48.0",
+    "DataType": "Real",
+    "CurrentValue": 0.0
+  }
+}

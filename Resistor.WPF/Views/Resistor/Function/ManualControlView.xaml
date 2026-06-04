@@ -1,0 +1,159 @@
+﻿  <UserControl x:Class="Resistor.WPF.Views.Resistor.Function.ManualControlView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:Resistor.WPF.Views.Resistor.Function"
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="800">
+    <ScrollViewer>
+        <Grid Margin="15">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <TextBlock Text="手动控制" FontSize="22" FontWeight="Bold" Margin="0,0,0,15"/>
+
+            <!-- 左探针组控制 -->
+            <Border Grid.Row="1" Style="{StaticResource MaterialDesignCard}" Margin="0,0,0,15" Padding="15">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+
+                    <StackPanel>
+                        <TextBlock Text="左探针组" FontWeight="Bold" Margin="0,0,0,10"/>
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="100"/>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="Auto"/>
+                            </Grid.ColumnDefinitions>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto"/>
+                                <RowDefinition Height="Auto"/>
+                            </Grid.RowDefinitions>
+
+                            <TextBlock Text="垂直轴(mm):" Grid.Row="0" Grid.Column="0" Foreground="Gray"/>
+                            <TextBox Text="{Binding LeftVerticalPos}" Grid.Row="0" Grid.Column="1" Width="100" HorizontalAlignment="Left"/>
+                            <Button Content="移动" Command="{Binding MoveLeftVerticalCommand}" Grid.Row="0" Grid.Column="2" Width="60" Margin="10,0,0,0"/>
+                            <Button Content="回零" Command="{Binding HomeLeftVerticalCommand}" Grid.Row="0" Grid.Column="3" Width="60" Margin="10,0,0,0"/>
+
+                            <TextBlock Text="旋转轴(°):" Grid.Row="1" Grid.Column="0" Foreground="Gray" Margin="0,10"/>
+                            <TextBox Text="{Binding LeftRotaryPos}" Grid.Row="1" Grid.Column="1" Width="100" HorizontalAlignment="Left" Margin="0,10"/>
+                            <Button Content="移动" Command="{Binding MoveLeftRotaryCommand}" Grid.Row="1" Grid.Column="2" Width="60" Margin="10,10,0,0"/>
+                            <Button Content="回零" Command="{Binding HomeLeftRotaryCommand}" Grid.Row="1" Grid.Column="3" Width="60" Margin="10,10,0,0"/>
+                        </Grid>
+                    </StackPanel>
+
+                    <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center" Margin="20,0,0,0">
+                        <Button Content="伸出" Command="{Binding ExtendLeftCylinderCommand}" Width="80" Height="30" Margin="0,0,10,0"/>
+                        <Button Content="收回" Command="{Binding RetractLeftCylinderCommand}" Width="80" Height="30"/>
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <!-- 右探针组控制 -->
+            <Border Grid.Row="2" Style="{StaticResource MaterialDesignCard}" Margin="0,0,0,15" Padding="15">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+
+                    <StackPanel>
+                        <TextBlock Text="右探针组" FontWeight="Bold" Margin="0,0,0,10"/>
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="100"/>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="Auto"/>
+                            </Grid.ColumnDefinitions>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto"/>
+                                <RowDefinition Height="Auto"/>
+                            </Grid.RowDefinitions>
+
+                            <TextBlock Text="垂直轴(mm):" Grid.Row="0" Grid.Column="0" Foreground="Gray"/>
+                            <TextBox Text="{Binding RightVerticalPos}" Grid.Row="0" Grid.Column="1" Width="100" HorizontalAlignment="Left"/>
+                            <Button Content="移动" Command="{Binding MoveRightVerticalCommand}" Grid.Row="0" Grid.Column="2" Width="60" Margin="10,0,0,0"/>
+                            <Button Content="回零" Command="{Binding HomeRightVerticalCommand}" Grid.Row="0" Grid.Column="3" Width="60" Margin="10,0,0,0"/>
+
+                            <TextBlock Text="旋转轴(°):" Grid.Row="1" Grid.Column="0" Foreground="Gray" Margin="0,10"/>
+                            <TextBox Text="{Binding RightRotaryPos}" Grid.Row="1" Grid.Column="1" Width="100" HorizontalAlignment="Left" Margin="0,10"/>
+                            <Button Content="移动" Command="{Binding MoveRightRotaryCommand}" Grid.Row="1" Grid.Column="2" Width="60" Margin="10,10,0,0"/>
+                            <Button Content="回零" Command="{Binding HomeRightRotaryCommand}" Grid.Row="1" Grid.Column="3" Width="60" Margin="10,10,0,0"/>
+                        </Grid>
+                    </StackPanel>
+
+                    <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center" Margin="20,0,0,0">
+                        <Button Content="伸出" Command="{Binding ExtendRightCylinderCommand}" Width="80" Height="30" Margin="0,0,10,0"/>
+                        <Button Content="收回" Command="{Binding RetractRightCylinderCommand}" Width="80" Height="30"/>
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <!-- 顶部探针控制 -->
+            <Border Grid.Row="3" Style="{StaticResource MaterialDesignCard}" Margin="0,0,0,15" Padding="15">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+
+                    <StackPanel>
+                        <TextBlock Text="顶部探针组" FontWeight="Bold" Margin="0,0,0,10"/>
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="100"/>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="Auto"/>
+                            </Grid.ColumnDefinitions>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto"/>
+                                <RowDefinition Height="Auto"/>
+                            </Grid.RowDefinitions>
+
+                            <TextBlock Text="垂直轴(mm):" Grid.Row="0" Grid.Column="0" Foreground="Gray"/>
+                            <TextBox Text="{Binding TopVerticalPos}" Grid.Row="0" Grid.Column="1" Width="100" HorizontalAlignment="Left"/>
+                            <Button Content="移动" Command="{Binding MoveTopVerticalCommand}" Grid.Row="0" Grid.Column="2" Width="60" Margin="10,0,0,0"/>
+                            <Button Content="回零" Command="{Binding HomeTopVerticalCommand}" Grid.Row="0" Grid.Column="3" Width="60" Margin="10,0,0,0"/>
+
+                            <TextBlock Text="水平轴(mm):" Grid.Row="1" Grid.Column="0" Foreground="Gray" Margin="0,10"/>
+                            <TextBox Text="{Binding TopHorizontalPos}" Grid.Row="1" Grid.Column="1" Width="100" HorizontalAlignment="Left" Margin="0,10"/>
+                            <Button Content="移动" Command="{Binding MoveTopHorizontalCommand}" Grid.Row="1" Grid.Column="2" Width="60" Margin="10,10,0,0"/>
+                            <Button Content="回零" Command="{Binding HomeTopHorizontalCommand}" Grid.Row="1" Grid.Column="3" Width="60" Margin="10,10,0,0"/>
+                        </Grid>
+                    </StackPanel>
+
+                    <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center" Margin="20,0,0,0">
+                        <Button Content="伸出" Command="{Binding ExtendTopCylinderCommand}" Width="80" Height="30" Margin="0,0,10,0"/>
+                        <Button Content="收回" Command="{Binding RetractTopCylinderCommand}" Width="80" Height="30"/>
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <!-- 紧急控制 -->
+            <Border Grid.Row="4" Style="{StaticResource MaterialDesignCard}" Padding="15">
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                    <Button Content="紧急停止" 
+                            Command="{Binding EmergencyStopCommand}"
+                            Style="{StaticResource MaterialDesignRaisedButton}"
+                            Background="{StaticResource MaterialDesignValidationErrorBrush}"
+                            Foreground="White"
+                            Width="120" Height="40"
+                            Margin="0,0,20,0"/>
+                    <Button Content="系统复位" 
+                            Command="{Binding ResetCommand}"
+                            Style="{StaticResource MaterialDesignOutlinedButton}"
+                            Width="120" Height="40"/>
+                </StackPanel>
+            </Border>
+        </Grid>
+    </ScrollViewer>
+</UserControl>

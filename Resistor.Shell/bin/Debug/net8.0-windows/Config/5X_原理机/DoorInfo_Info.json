@@ -1,0 +1,27 @@
+[
+  {
+    "DoorName": "前门",
+    "解锁": {
+      "Description": "门锁(前门解锁)",
+      "HardwareId": 5,
+      "HardwareAddrCode": "1011",
+      "DataType": 4,
+      "CurrentValue": 0
+    },
+    "门关": {
+      "Description": "门状态：关闭",
+      "HardwareId": 5,
+      "HardwareAddrCode": "1010",
+      "DataType": 4,
+      "CurrentValue": 0
+    },
+    "门锁": {
+      "Description": "门状态：上锁",
+      "HardwareId": 5,
+      "HardwareAddrCode": "1010",
+      "DataType": 4,
+      "CurrentValue": 0
+    }
+  }
+
+]

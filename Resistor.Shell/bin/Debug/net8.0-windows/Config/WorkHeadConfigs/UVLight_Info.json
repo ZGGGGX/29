@@ -1,0 +1,27 @@
+{
+
+  "MaxSafeIntenAddr": {
+    "Description": "UV最大光强",
+    "HardwareAddrCode": "DB8.DBD20.0",
+    "DataType": "Real",
+    "CurrentValue": 0.0
+  },
+  "MinSafeIntenAddr": {
+    "Description": "UV最小光强",
+    "HardwareAddrCode": "DB8.DBD24.0",
+    "DataType": "Real",
+    "CurrentValue": 0.0
+  },
+  "MaxSafeTimeAddr": {
+    "Description": "UV最大时间",
+    "HardwareAddrCode": "DB8.DBD28.0",
+    "DataType": "Real",
+    "CurrentValue": 0.0
+  },
+  "MinSafeTimeAddr": {
+    "Description": "UV最小时间",
+    "HardwareAddrCode": "DB8.DBD32.0",
+    "DataType": "Real",
+    "CurrentValue": 0.0
+  }
+}

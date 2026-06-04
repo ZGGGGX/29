@@ -1,0 +1,388 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\Lenovo\\Desktop\\历史版本\\新建第四版\\CEPCSYS - 副本\\CEPCSYS.Business.Service\\CEPCSYS.Business.Service.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\Lenovo\\Desktop\\历史版本\\新建第四版\\CEPCSYS - 副本\\CEPCSYS.Business.Core\\CEPCSYS.Business.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Lenovo\\Desktop\\历史版本\\新建第四版\\CEPCSYS - 副本\\CEPCSYS.Business.Core\\CEPCSYS.Business.Core.csproj",
+        "projectName": "CEPCSYS.Business.Core",
+        "projectPath": "C:\\Users\\Lenovo\\Desktop\\历史版本\\新建第四版\\CEPCSYS - 副本\\CEPCSYS.Business.Core\\CEPCSYS.Business.Core.csproj",
+        "packagesPath": "C:\\Users\\Lenovo\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Lenovo\\Desktop\\历史版本\\新建第四版\\CEPCSYS - 副本\\CEPCSYS.Business.Core\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Lenovo\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {
+              "C:\\Users\\Lenovo\\Desktop\\历史版本\\新建第四版\\CEPCSYS - 副本\\CEPCSYS.SharedKernel\\CEPCSYS.SharedKernel.csproj": {
+                "projectPath": "C:\\Users\\Lenovo\\Desktop\\历史版本\\新建第四版\\CEPCSYS - 副本\\CEPCSYS.SharedKernel\\CEPCSYS.SharedKernel.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.308/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Lenovo\\Desktop\\历史版本\\新建第四版\\CEPCSYS - 副本\\CEPCSYS.Business.Infrastructure\\CEPCSYS.Business.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Lenovo\\Desktop\\历史版本\\新建第四版\\CEPCSYS - 副本\\CEPCSYS.Business.Infrastructure\\CEPCSYS.Business.Infrastructure.csproj",
+        "projectName": "CEPCSYS.Business.Infrastructure",
+        "projectPath": "C:\\Users\\Lenovo\\Desktop\\历史版本\\新建第四版\\CEPCSYS - 副本\\CEPCSYS.Business.Infrastructure\\CEPCSYS.Business.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\Lenovo\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Lenovo\\Desktop\\历史版本\\新建第四版\\CEPCSYS - 副本\\CEPCSYS.Business.Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Lenovo\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {
+              "C:\\Users\\Lenovo\\Desktop\\历史版本\\新建第四版\\CEPCSYS - 副本\\CEPCSYS.Business.Core\\CEPCSYS.Business.Core.csproj": {
+                "projectPath": "C:\\Users\\Lenovo\\Desktop\\历史版本\\新建第四版\\CEPCSYS - 副本\\CEPCSYS.Business.Core\\CEPCSYS.Business.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.308/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Lenovo\\Desktop\\历史版本\\新建第四版\\CEPCSYS - 副本\\CEPCSYS.Business.Service\\CEPCSYS.Business.Service.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Lenovo\\Desktop\\历史版本\\新建第四版\\CEPCSYS - 副本\\CEPCSYS.Business.Service\\CEPCSYS.Business.Service.csproj",
+        "projectName": "CEPCSYS.Business.Service",
+        "projectPath": "C:\\Users\\Lenovo\\Desktop\\历史版本\\新建第四版\\CEPCSYS - 副本\\CEPCSYS.Business.Service\\CEPCSYS.Business.Service.csproj",
+        "packagesPath": "C:\\Users\\Lenovo\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Lenovo\\Desktop\\历史版本\\新建第四版\\CEPCSYS - 副本\\CEPCSYS.Business.Service\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Lenovo\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {
+              "C:\\Users\\Lenovo\\Desktop\\历史版本\\新建第四版\\CEPCSYS - 副本\\CEPCSYS.Business.Core\\CEPCSYS.Business.Core.csproj": {
+                "projectPath": "C:\\Users\\Lenovo\\Desktop\\历史版本\\新建第四版\\CEPCSYS - 副本\\CEPCSYS.Business.Core\\CEPCSYS.Business.Core.csproj"
+              },
+              "C:\\Users\\Lenovo\\Desktop\\历史版本\\新建第四版\\CEPCSYS - 副本\\CEPCSYS.Business.Infrastructure\\CEPCSYS.Business.Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\Lenovo\\Desktop\\历史版本\\新建第四版\\CEPCSYS - 副本\\CEPCSYS.Business.Infrastructure\\CEPCSYS.Business.Infrastructure.csproj"
+              },
+              "C:\\Users\\Lenovo\\Desktop\\历史版本\\新建第四版\\CEPCSYS - 副本\\CEPCSYS.Hardware.Core\\CEPCSYS.Hardware.Core.csproj": {
+                "projectPath": "C:\\Users\\Lenovo\\Desktop\\历史版本\\新建第四版\\CEPCSYS - 副本\\CEPCSYS.Hardware.Core\\CEPCSYS.Hardware.Core.csproj"
+              },
+              "C:\\Users\\Lenovo\\Desktop\\历史版本\\新建第四版\\CEPCSYS - 副本\\CEPCSYS.SharedKernel\\CEPCSYS.SharedKernel.csproj": {
+                "projectPath": "C:\\Users\\Lenovo\\Desktop\\历史版本\\新建第四版\\CEPCSYS - 副本\\CEPCSYS.SharedKernel\\CEPCSYS.SharedKernel.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "dependencies": {
+            "Prism.Core": {
+              "target": "Package",
+              "version": "[8.1.97, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.308/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Lenovo\\Desktop\\历史版本\\新建第四版\\CEPCSYS - 副本\\CEPCSYS.Hardware.Core\\CEPCSYS.Hardware.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Lenovo\\Desktop\\历史版本\\新建第四版\\CEPCSYS - 副本\\CEPCSYS.Hardware.Core\\CEPCSYS.Hardware.Core.csproj",
+        "projectName": "CEPCSYS.Hardware.Core",
+        "projectPath": "C:\\Users\\Lenovo\\Desktop\\历史版本\\新建第四版\\CEPCSYS - 副本\\CEPCSYS.Hardware.Core\\CEPCSYS.Hardware.Core.csproj",
+        "packagesPath": "C:\\Users\\Lenovo\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Lenovo\\Desktop\\历史版本\\新建第四版\\CEPCSYS - 副本\\CEPCSYS.Hardware.Core\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Lenovo\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "dependencies": {
+            "System.Drawing.Common": {
+              "target": "Package",
+              "version": "[10.0.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.308/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Lenovo\\Desktop\\历史版本\\新建第四版\\CEPCSYS - 副本\\CEPCSYS.SharedKernel\\CEPCSYS.SharedKernel.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Lenovo\\Desktop\\历史版本\\新建第四版\\CEPCSYS - 副本\\CEPCSYS.SharedKernel\\CEPCSYS.SharedKernel.csproj",
+        "projectName": "CEPCSYS.SharedKernel",
+        "projectPath": "C:\\Users\\Lenovo\\Desktop\\历史版本\\新建第四版\\CEPCSYS - 副本\\CEPCSYS.SharedKernel\\CEPCSYS.SharedKernel.csproj",
+        "packagesPath": "C:\\Users\\Lenovo\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Lenovo\\Desktop\\历史版本\\新建第四版\\CEPCSYS - 副本\\CEPCSYS.SharedKernel\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Lenovo\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "dependencies": {
+            "NLog": {
+              "target": "Package",
+              "version": "[5.4.0, )"
+            },
+            "Prism.Core": {
+              "target": "Package",
+              "version": "[8.1.97, )"
+            },
+            "Prism.Wpf": {
+              "target": "Package",
+              "version": "[8.1.97, )"
+            },
+            "System.Drawing.Common": {
+              "target": "Package",
+              "version": "[10.0.2, )"
+            },
+            "System.IO.Ports": {
+              "target": "Package",
+              "version": "[9.0.5, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.308/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

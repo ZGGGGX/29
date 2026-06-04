@@ -1,0 +1,59 @@
+{
+   "Name": "中型机",
+  "Type": "5X_M",
+"HardwareModules": [],
+"Workstations":[],
+"CameraInfos":[],
+"HeatChannelDatas":[],
+"LedLightDatas":[],
+"SensorInfos":[],
+"CleanDeviceInfos":[],
+"DoorDatas":[],
+"PlcErrAddrDatas":[],
+  "CNCModeAddr": {
+    "Description": "CNC模式",
+
+    "HardwareAddrCode": "DB_PLC_PC.Device_Mode",
+    "DataType": 4,
+    "CurrentValue": -1
+  },
+  "ZXYDFModeAddr": {
+    "Description": "直写压电阀模式参数",
+    "HardwareAddrCode": "1051",
+    "DataType": 4,
+    "CurrentValue": 2
+  },
+"急停": {
+    "Description": "急停",
+    "HardwareAddrCode": "1051",
+    "DataType": 4,
+    "CurrentValue": 2
+  },
+"StationSwitchAddr": {
+    "Description": "工位切换地址",
+    "HardwareAddrCode": "33512",
+    "DataType": "Int",
+    "CurrentValue": 0
+  },
+    "WorkHeadStartAddr": {
+    "Description": "工位切换地址",
+    "HardwareAddrCode": "1050",
+    "DataType": "Int",
+    "CurrentValue": 0
+  },
+"UVNIRModeAddr":{
+    "Description": "直写压电阀模式参数",
+    "HardwareAddrCode": "1040",
+    "DataType": "Int",
+    "CurrentValue": 0
+  },
+
+"NIRPowerAddr":{
+    "Description": "NIR电源参数",
+    "HardwareAddrCode": "DB11.DBX560.0",
+    "DataType": "Bool",
+    "CurrentValue": 0
+  }
+
+
+}

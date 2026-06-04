@@ -1,0 +1,266 @@
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\CEPCSYS.WPF.deps.json
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\CEPCSYS.WPF.runtimeconfig.json
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\CEPCSYS.WPF.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\CEPCSYS.WPF.pdb
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\CEPCSYS.Application.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\CEPCSYS.BusinessService.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\CEPCSYS.Data.Core.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\CEPCSYS.Data.Service.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Service.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\KeyBoard.WPF.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\TSCMCAPINET.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\CEPCSYS.Application.pdb
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.pdb
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\CEPCSYS.BusinessService.pdb
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\CEPCSYS.Data.Core.pdb
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\CEPCSYS.Data.Service.pdb
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.pdb
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Service.pdb
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\CEPCSYS.WPF.csproj.AssemblyReference.cache
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\DataTemplates\Templates\AerosolGasFluidDataTemplate.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\DataTemplates\Templates\CameraInfoDataTemplate.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\DataTemplates\Templates\DoorInfoDataTemplate.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\Styles\Controls\BorderStyles.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\Styles\Controls\ButtonStyles.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\Styles\Controls\RadioButtonStyles.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\Styles\Controls\ScrollViewerStyles.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\Styles\Controls\SliderStyles.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\Styles\Controls\TableControlStyles.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\Styles\Controls\TableItemStyles.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\Styles\Controls\TextBlockStyles.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\Styles\Core\Brushes.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\Styles\Core\Colors.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\Styles\Core\Fonts.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\Styles\Templates\DataGridTemplates.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\Styles\Templates\GroupBoxTemplates.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\Styles\Templates\ScrollViewerTemplates.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\Styles\Templates\TreeViewTemplates.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Visions\Cameras\SettingDialog.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Admin\InputDialogView.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Admin\LoginDialogView.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\CleanStation\CleanStationView.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\CNCHelper\CNCFileManageView.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\CNCHelper\CNCHelperView.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\CNCHelper\Motion\CoordinateControlView.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\CNCHelper\Motion\MotionView.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\CNCHelper\Motion\PosCalibrationView.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\CNCHelper\Motion\QuickMoveView.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\CNCHelper\RtcpView.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Core\ExternalEquipmentView.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Core\IndexView.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Core\ProcessView.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\FaultManagement\FaultManagementView.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Parameter\ParameterView.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\Aerosol\AerosolView.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\DirectWriting\DirectWritingView.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\ElectroFluid\ElectroFluidView.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\Inkjet\InkjetView.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\LaserRanger\LaserRangerMonitorView.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\LaserRanger\LaserRangerView.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\LaserRanger\NCEditor.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\NIR\NIRView.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\PiezoValve\PiezoValveView.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\Probe\ProbeView.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\SprinklerManagementView.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\UnActive\UnActiveView.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\UV\UVView.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\WorkHeadRecipeInfo\RecipeManagementView.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\WorkHeadRecipeInfo\RecipeSaveView.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Visions\Cameras\DynamicCameraView.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Visions\Cameras\SettingDialog.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Visions\CollectionCameraView.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Visions\ObservationCameraView.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Visions\PointMeasureView.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Visions\ROIMeasureView.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Visions\VisionMonitorWallView.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\CEPCSYS.WPF_MarkupCompile.cache
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\CEPCSYS.WPF_MarkupCompile.lref
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\AllResources.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\DataTemplates\TemplateSelectors.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\DataTemplates\Templates\WorkStationDataTemplate.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\Styles\Controls\TextBoxStyles.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\Styles\Controls\ToggleButtonStyles.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\Styles\Core\Converters.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Admin\InputDialogView.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Admin\LoginDialogView.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\CleanStation\CleanStationView.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\CNCHelper\CNCFileManageView.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\CNCHelper\CNCHelperView.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\CNCHelper\Motion\CoordinateControlView.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\CNCHelper\Motion\MotionView.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\CNCHelper\Motion\PosCalibrationView.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\CNCHelper\Motion\QuickMoveView.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\CNCHelper\RtcpView.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Core\ExternalEquipmentView.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Core\IndexView.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Core\ProcessView.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\FaultManagement\FaultManagementView.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Parameter\ParameterView.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\Aerosol\AerosolView.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\DirectWriting\DirectWritingView.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\ElectroFluid\ElectroFluidView.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\Inkjet\InkjetView.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\LaserRanger\LaserRangerMonitorView.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\LaserRanger\LaserRangerView.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\LaserRanger\NCEditor.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\NIR\NIRView.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\PiezoValve\PiezoValveView.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\Probe\ProbeView.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\SprinklerManagementView.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\UnActive\UnActiveView.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\UV\UVView.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\WorkHeadRecipeInfo\RecipeManagementView.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\WorkHeadRecipeInfo\RecipeSaveView.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Visions\Cameras\DynamicCameraView.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Visions\CollectionCameraView.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Visions\ObservationCameraView.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Visions\PointMeasureView.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Visions\ROIMeasureView.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Visions\VisionMonitorWallView.baml
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\CEPCSYS.WPF.g.resources
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\CEPCSYS.WPF.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\CEPCSYS.WPF.AssemblyInfoInputs.cache
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\CEPCSYS.WPF.AssemblyInfo.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\CEPCSYS.WPF.csproj.CoreCompileInputs.cache
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\CEPCSYS..4C126880.Up2Date
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\CEPCSYS.WPF.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\refint\CEPCSYS.WPF.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\CEPCSYS.WPF.pdb
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\CEPCSYS.WPF.genruntimeconfig.cache
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\ref\CEPCSYS.WPF.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\CEPCSYS.WPF.deps.json
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\CEPCSYS.WPF.runtimeconfig.json
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\CEPCSYS.WPF.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\CEPCSYS.WPF.pdb
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\CEPCSYS.Application.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\CEPCSYS.BusinessService.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\CEPCSYS.Data.Core.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\CEPCSYS.Data.Service.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Service.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\KeyBoard.WPF.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\TSCMCAPINET.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\CEPCSYS.Application.pdb
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.pdb
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\CEPCSYS.BusinessService.pdb
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\CEPCSYS.Data.Core.pdb
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\CEPCSYS.Data.Service.pdb
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.pdb
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Service.pdb
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\CEPCSYS.WPF.csproj.AssemblyReference.cache
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\DataTemplates\Templates\AerosolGasFluidDataTemplate.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\DataTemplates\Templates\CameraInfoDataTemplate.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\DataTemplates\Templates\DoorInfoDataTemplate.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\Styles\Controls\BorderStyles.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\Styles\Controls\ButtonStyles.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\Styles\Controls\RadioButtonStyles.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\Styles\Controls\ScrollViewerStyles.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\Styles\Controls\SliderStyles.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\Styles\Controls\TableControlStyles.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\Styles\Controls\TableItemStyles.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\Styles\Controls\TextBlockStyles.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\Styles\Core\Brushes.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\Styles\Core\Colors.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\Styles\Core\Fonts.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\Styles\Templates\DataGridTemplates.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\Styles\Templates\GroupBoxTemplates.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\Styles\Templates\ScrollViewerTemplates.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\Styles\Templates\TreeViewTemplates.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Visions\Cameras\SettingDialog.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Admin\InputDialogView.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Admin\LoginDialogView.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\CleanStation\CleanStationView.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\CNCHelper\CNCFileManageView.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\CNCHelper\CNCHelperView.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\CNCHelper\Motion\CoordinateControlView.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\CNCHelper\Motion\MotionView.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\CNCHelper\Motion\PosCalibrationView.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\CNCHelper\Motion\QuickMoveView.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\CNCHelper\RtcpView.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Core\ExternalEquipmentView.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Core\IndexView.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Core\ProcessView.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\FaultManagement\FaultManagementView.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Parameter\ParameterView.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\Aerosol\AerosolView.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\DirectWriting\DirectWritingView.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\ElectroFluid\ElectroFluidView.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\Inkjet\InkjetView.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\LaserRanger\LaserRangerMonitorView.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\LaserRanger\LaserRangerView.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\LaserRanger\NCEditor.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\NIR\NIRView.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\PiezoValve\PiezoValveView.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\Probe\ProbeView.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\SprinklerManagementView.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\UnActive\UnActiveView.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\UV\UVView.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\WorkHeadRecipeInfo\RecipeManagementView.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\WorkHeadRecipeInfo\RecipeSaveView.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Visions\Cameras\DynamicCameraView.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Visions\Cameras\SettingDialog.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Visions\CollectionCameraView.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Visions\ObservationCameraView.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Visions\PointMeasureView.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Visions\ROIMeasureView.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Visions\VisionMonitorWallView.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\CEPCSYS.WPF_MarkupCompile.cache
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\CEPCSYS.WPF_MarkupCompile.lref
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\AllResources.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\DataTemplates\TemplateSelectors.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\DataTemplates\Templates\WorkStationDataTemplate.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\Styles\Controls\TextBoxStyles.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\Styles\Controls\ToggleButtonStyles.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Resources\Styles\Core\Converters.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Admin\InputDialogView.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Admin\LoginDialogView.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\CleanStation\CleanStationView.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\CNCHelper\CNCFileManageView.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\CNCHelper\CNCHelperView.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\CNCHelper\Motion\CoordinateControlView.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\CNCHelper\Motion\MotionView.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\CNCHelper\Motion\PosCalibrationView.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\CNCHelper\Motion\QuickMoveView.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\CNCHelper\RtcpView.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Core\ExternalEquipmentView.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Core\IndexView.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Core\ProcessView.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\FaultManagement\FaultManagementView.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Parameter\ParameterView.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\Aerosol\AerosolView.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\DirectWriting\DirectWritingView.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\ElectroFluid\ElectroFluidView.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\Inkjet\InkjetView.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\LaserRanger\LaserRangerMonitorView.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\LaserRanger\LaserRangerView.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\LaserRanger\NCEditor.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\NIR\NIRView.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\PiezoValve\PiezoValveView.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\Probe\ProbeView.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\SprinklerManagementView.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\UnActive\UnActiveView.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\UV\UVView.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\WorkHeadRecipeInfo\RecipeManagementView.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Sprinkler\WorkHeadRecipeInfo\RecipeSaveView.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Visions\Cameras\DynamicCameraView.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Visions\CollectionCameraView.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Visions\ObservationCameraView.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Visions\PointMeasureView.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Visions\ROIMeasureView.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\Views\Visions\VisionMonitorWallView.baml
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\CEPCSYS.WPF.g.resources
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\CEPCSYS.WPF.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\CEPCSYS.WPF.AssemblyInfoInputs.cache
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\CEPCSYS.WPF.AssemblyInfo.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\CEPCSYS.WPF.csproj.CoreCompileInputs.cache
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\CEPCSYS..4C126880.Up2Date
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\CEPCSYS.WPF.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\refint\CEPCSYS.WPF.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\CEPCSYS.WPF.pdb
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\CEPCSYS.WPF.genruntimeconfig.cache
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\ref\CEPCSYS.WPF.dll

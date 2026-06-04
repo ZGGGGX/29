@@ -1,0 +1,1083 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\Resistor.Shell\\Resistor.Shell.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Application\\CEPCSYS.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Application\\CEPCSYS.Application.csproj",
+        "projectName": "CEPCSYS.Application",
+        "projectPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Application\\CEPCSYS.Application.csproj",
+        "packagesPath": "C:\\Users\\27504\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\27504\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows": {
+            "framework": "net8.0-windows7.0",
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {
+              "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.BusinessService\\CEPCSYS.BusinessService.csproj": {
+                "projectPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.BusinessService\\CEPCSYS.BusinessService.csproj"
+              },
+              "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Data.Service\\CEPCSYS.Data.Service.csproj": {
+                "projectPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Data.Service\\CEPCSYS.Data.Service.csproj"
+              },
+              "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Geometry.Service\\CEPCSYS.Geometry.Service.csproj": {
+                "projectPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Geometry.Service\\CEPCSYS.Geometry.Service.csproj"
+              },
+              "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Hardware.Service\\CEPCSYS.Hardware.Service.csproj": {
+                "projectPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Hardware.Service\\CEPCSYS.Hardware.Service.csproj"
+              },
+              "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Image.Service\\CEPCSYS.Image.Service.csproj": {
+                "projectPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Image.Service\\CEPCSYS.Image.Service.csproj"
+              },
+              "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.SharedKernel\\CEPCSYS.SharedKernel.csproj": {
+                "projectPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.SharedKernel\\CEPCSYS.SharedKernel.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.300"
+      },
+      "frameworks": {
+        "net8.0-windows": {
+          "framework": "net8.0-windows7.0",
+          "targetAlias": "net8.0-windows",
+          "dependencies": {
+            "Prism.Core": {
+              "target": "Package",
+              "version": "[8.1.97, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.BusinessService\\CEPCSYS.BusinessService.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.BusinessService\\CEPCSYS.BusinessService.csproj",
+        "projectName": "CEPCSYS.BusinessService",
+        "projectPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.BusinessService\\CEPCSYS.BusinessService.csproj",
+        "packagesPath": "C:\\Users\\27504\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.BusinessService\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\27504\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows": {
+            "framework": "net8.0-windows7.0",
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {
+              "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Geometry.Core\\CEPCSYS.Geometry.Core.csproj": {
+                "projectPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Geometry.Core\\CEPCSYS.Geometry.Core.csproj"
+              },
+              "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Hardware.Core\\CEPCSYS.Hardware.Core.csproj": {
+                "projectPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Hardware.Core\\CEPCSYS.Hardware.Core.csproj"
+              },
+              "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Hardware.Service\\CEPCSYS.Hardware.Service.csproj": {
+                "projectPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Hardware.Service\\CEPCSYS.Hardware.Service.csproj"
+              },
+              "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Image.Core\\CEPCSYS.Image.Core.csproj": {
+                "projectPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Image.Core\\CEPCSYS.Image.Core.csproj"
+              },
+              "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.SharedKernel\\CEPCSYS.SharedKernel.csproj": {
+                "projectPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.SharedKernel\\CEPCSYS.SharedKernel.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.300"
+      },
+      "frameworks": {
+        "net8.0-windows": {
+          "framework": "net8.0-windows7.0",
+          "targetAlias": "net8.0-windows",
+          "dependencies": {
+            "Prism.Core": {
+              "target": "Package",
+              "version": "[8.1.97, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Data.Core\\CEPCSYS.Data.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Data.Core\\CEPCSYS.Data.Core.csproj",
+        "projectName": "CEPCSYS.Data.Core",
+        "projectPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Data.Core\\CEPCSYS.Data.Core.csproj",
+        "packagesPath": "C:\\Users\\27504\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Data.Core\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\27504\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows": {
+            "framework": "net8.0-windows7.0",
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {
+              "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.SharedKernel\\CEPCSYS.SharedKernel.csproj": {
+                "projectPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.SharedKernel\\CEPCSYS.SharedKernel.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.300"
+      },
+      "frameworks": {
+        "net8.0-windows": {
+          "framework": "net8.0-windows7.0",
+          "targetAlias": "net8.0-windows",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WPF": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Data.Service\\CEPCSYS.Data.Service.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Data.Service\\CEPCSYS.Data.Service.csproj",
+        "projectName": "CEPCSYS.Data.Service",
+        "projectPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Data.Service\\CEPCSYS.Data.Service.csproj",
+        "packagesPath": "C:\\Users\\27504\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Data.Service\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\27504\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows": {
+            "framework": "net8.0-windows7.0",
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {
+              "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Data.Core\\CEPCSYS.Data.Core.csproj": {
+                "projectPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Data.Core\\CEPCSYS.Data.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.300"
+      },
+      "frameworks": {
+        "net8.0-windows": {
+          "framework": "net8.0-windows7.0",
+          "targetAlias": "net8.0-windows",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WPF": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Geometry.Core\\CEPCSYS.Geometry.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Geometry.Core\\CEPCSYS.Geometry.Core.csproj",
+        "projectName": "CEPCSYS.Geometry.Core",
+        "projectPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Geometry.Core\\CEPCSYS.Geometry.Core.csproj",
+        "packagesPath": "C:\\Users\\27504\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Geometry.Core\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\27504\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows": {
+            "framework": "net8.0-windows7.0",
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {
+              "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.SharedKernel\\CEPCSYS.SharedKernel.csproj": {
+                "projectPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.SharedKernel\\CEPCSYS.SharedKernel.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.300"
+      },
+      "frameworks": {
+        "net8.0-windows": {
+          "framework": "net8.0-windows7.0",
+          "targetAlias": "net8.0-windows",
+          "dependencies": {
+            "netDxf": {
+              "target": "Package",
+              "version": "[2023.11.10, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WPF": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Geometry.Service\\CEPCSYS.Geometry.Service.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Geometry.Service\\CEPCSYS.Geometry.Service.csproj",
+        "projectName": "CEPCSYS.Geometry.Service",
+        "projectPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Geometry.Service\\CEPCSYS.Geometry.Service.csproj",
+        "packagesPath": "C:\\Users\\27504\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Geometry.Service\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\27504\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows": {
+            "framework": "net8.0-windows7.0",
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {
+              "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Geometry.Core\\CEPCSYS.Geometry.Core.csproj": {
+                "projectPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Geometry.Core\\CEPCSYS.Geometry.Core.csproj"
+              },
+              "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.SharedKernel\\CEPCSYS.SharedKernel.csproj": {
+                "projectPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.SharedKernel\\CEPCSYS.SharedKernel.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.300"
+      },
+      "frameworks": {
+        "net8.0-windows": {
+          "framework": "net8.0-windows7.0",
+          "targetAlias": "net8.0-windows",
+          "dependencies": {
+            "Clipper2": {
+              "target": "Package",
+              "version": "[2.0.0, )"
+            },
+            "netDxf": {
+              "target": "Package",
+              "version": "[2023.11.10, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WPF": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Hardware.Core\\CEPCSYS.Hardware.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Hardware.Core\\CEPCSYS.Hardware.Core.csproj",
+        "projectName": "CEPCSYS.Hardware.Core",
+        "projectPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Hardware.Core\\CEPCSYS.Hardware.Core.csproj",
+        "packagesPath": "C:\\Users\\27504\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Hardware.Core\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\27504\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows": {
+            "framework": "net8.0-windows7.0",
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {
+              "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.SharedKernel\\CEPCSYS.SharedKernel.csproj": {
+                "projectPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.SharedKernel\\CEPCSYS.SharedKernel.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.300"
+      },
+      "frameworks": {
+        "net8.0-windows": {
+          "framework": "net8.0-windows7.0",
+          "targetAlias": "net8.0-windows",
+          "dependencies": {
+            "System.Drawing.Common": {
+              "target": "Package",
+              "version": "[10.0.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Hardware.Service\\CEPCSYS.Hardware.Service.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Hardware.Service\\CEPCSYS.Hardware.Service.csproj",
+        "projectName": "CEPCSYS.Hardware.Service",
+        "projectPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Hardware.Service\\CEPCSYS.Hardware.Service.csproj",
+        "packagesPath": "C:\\Users\\27504\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Hardware.Service\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\27504\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows": {
+            "framework": "net8.0-windows7.0",
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {
+              "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Data.Core\\CEPCSYS.Data.Core.csproj": {
+                "projectPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Data.Core\\CEPCSYS.Data.Core.csproj"
+              },
+              "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Hardware.Core\\CEPCSYS.Hardware.Core.csproj": {
+                "projectPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Hardware.Core\\CEPCSYS.Hardware.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.300"
+      },
+      "frameworks": {
+        "net8.0-windows": {
+          "framework": "net8.0-windows7.0",
+          "targetAlias": "net8.0-windows",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Image.Core\\CEPCSYS.Image.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Image.Core\\CEPCSYS.Image.Core.csproj",
+        "projectName": "CEPCSYS.Image.Core",
+        "projectPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Image.Core\\CEPCSYS.Image.Core.csproj",
+        "packagesPath": "C:\\Users\\27504\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Image.Core\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\27504\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows": {
+            "framework": "net8.0-windows7.0",
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.300"
+      },
+      "frameworks": {
+        "net8.0-windows": {
+          "framework": "net8.0-windows7.0",
+          "targetAlias": "net8.0-windows",
+          "dependencies": {
+            "OpenCvSharp4": {
+              "target": "Package",
+              "version": "[4.13.0.20260427, )"
+            },
+            "OpenCvSharp4.Extensions": {
+              "target": "Package",
+              "version": "[4.13.0.20260427, )"
+            },
+            "OpenCvSharp4.runtime.win": {
+              "target": "Package",
+              "version": "[4.13.0.20260302, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WPF": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Image.Service\\CEPCSYS.Image.Service.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Image.Service\\CEPCSYS.Image.Service.csproj",
+        "projectName": "CEPCSYS.Image.Service",
+        "projectPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Image.Service\\CEPCSYS.Image.Service.csproj",
+        "packagesPath": "C:\\Users\\27504\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Image.Service\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\27504\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows": {
+            "framework": "net8.0-windows7.0",
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {
+              "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Image.Core\\CEPCSYS.Image.Core.csproj": {
+                "projectPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Image.Core\\CEPCSYS.Image.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.300"
+      },
+      "frameworks": {
+        "net8.0-windows": {
+          "framework": "net8.0-windows7.0",
+          "targetAlias": "net8.0-windows",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WPF": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.SharedKernel\\CEPCSYS.SharedKernel.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.SharedKernel\\CEPCSYS.SharedKernel.csproj",
+        "projectName": "CEPCSYS.SharedKernel",
+        "projectPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.SharedKernel\\CEPCSYS.SharedKernel.csproj",
+        "packagesPath": "C:\\Users\\27504\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.SharedKernel\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\27504\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows": {
+            "framework": "net8.0-windows7.0",
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.300"
+      },
+      "frameworks": {
+        "net8.0-windows": {
+          "framework": "net8.0-windows7.0",
+          "targetAlias": "net8.0-windows",
+          "dependencies": {
+            "NLog": {
+              "target": "Package",
+              "version": "[5.4.0, )"
+            },
+            "Prism.Core": {
+              "target": "Package",
+              "version": "[8.1.97, )"
+            },
+            "Prism.Wpf": {
+              "target": "Package",
+              "version": "[8.1.97, )"
+            },
+            "System.Drawing.Common": {
+              "target": "Package",
+              "version": "[10.0.2, )"
+            },
+            "System.IO.Ports": {
+              "target": "Package",
+              "version": "[9.0.5, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\Resistor.Shell\\Resistor.Shell.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\Resistor.Shell\\Resistor.Shell.csproj",
+        "projectName": "Resistor.Shell",
+        "projectPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\Resistor.Shell\\Resistor.Shell.csproj",
+        "packagesPath": "C:\\Users\\27504\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\Resistor.Shell\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\27504\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows": {
+            "framework": "net8.0-windows7.0",
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {
+              "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\Resistor.WPF\\Resistor.WPF.csproj": {
+                "projectPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\Resistor.WPF\\Resistor.WPF.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.300"
+      },
+      "frameworks": {
+        "net8.0-windows": {
+          "framework": "net8.0-windows7.0",
+          "targetAlias": "net8.0-windows",
+          "dependencies": {
+            "Prism.Core": {
+              "target": "Package",
+              "version": "[8.1.97, )"
+            },
+            "Prism.DryIoc": {
+              "target": "Package",
+              "version": "[8.1.97, )"
+            },
+            "Prism.Wpf": {
+              "target": "Package",
+              "version": "[8.1.97, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WPF": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\Resistor.WPF\\Resistor.WPF.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\Resistor.WPF\\Resistor.WPF.csproj",
+        "projectName": "Resistor.WPF",
+        "projectPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\Resistor.WPF\\Resistor.WPF.csproj",
+        "packagesPath": "C:\\Users\\27504\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\Resistor.WPF\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\27504\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows": {
+            "framework": "net8.0-windows7.0",
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {
+              "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Application\\CEPCSYS.Application.csproj": {
+                "projectPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.Application\\CEPCSYS.Application.csproj"
+              },
+              "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.SharedKernel\\CEPCSYS.SharedKernel.csproj": {
+                "projectPath": "C:\\Users\\27504\\Desktop\\29所电阻\\29所电阻\\CEPCSYS.SharedKernel\\CEPCSYS.SharedKernel.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.300"
+      },
+      "frameworks": {
+        "net8.0-windows": {
+          "framework": "net8.0-windows7.0",
+          "targetAlias": "net8.0-windows",
+          "dependencies": {
+            "FontAwesome5": {
+              "target": "Package",
+              "version": "[2.1.11, )"
+            },
+            "HandyControl": {
+              "target": "Package",
+              "version": "[3.5.1, )"
+            },
+            "HelixToolkit.Core.Wpf": {
+              "target": "Package",
+              "version": "[2.27.0, )"
+            },
+            "InteractiveDataDisplay.Core": {
+              "target": "Package",
+              "version": "[1.0.0, )"
+            },
+            "LiveCharts.Wpf.Core": {
+              "target": "Package",
+              "version": "[0.9.8, )"
+            },
+            "MaterialDesignThemes": {
+              "target": "Package",
+              "version": "[5.2.1, )"
+            },
+            "MaterialDesignThemes.Wpf": {
+              "target": "Package",
+              "version": "[1.0.1, )"
+            },
+            "Microsoft.EntityFrameworkCore.Sqlite": {
+              "target": "Package",
+              "version": "[9.0.11, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.11, )"
+            },
+            "Microsoft.Windows.Compatibility": {
+              "target": "Package",
+              "version": "[9.0.5, )"
+            },
+            "Prism.Core": {
+              "target": "Package",
+              "version": "[8.1.97, )"
+            },
+            "Prism.DryIoc": {
+              "target": "Package",
+              "version": "[8.1.97, )"
+            },
+            "Prism.Wpf": {
+              "target": "Package",
+              "version": "[8.1.97, )"
+            },
+            "RealTimeGraphX": {
+              "target": "Package",
+              "version": "[1.0.17, )"
+            },
+            "RealTimeGraphX.NetCore.WPF": {
+              "target": "Package",
+              "version": "[1.0.1, )"
+            },
+            "System.Reactive": {
+              "target": "Package",
+              "version": "[7.0.0-preview.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WPF": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

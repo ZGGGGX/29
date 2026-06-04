@@ -1,0 +1,162 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    
+    <Style x:Key="TabControlWithLine111" TargetType="TabControl">
+        <Setter Property="Background" Value="#EAEAEF" />
+        <Setter Property="BorderThickness" Value="0" />
+
+        <!-- 新增：允许自定义Header字体属性 -->
+        <Setter Property="FontSize" Value="14" />
+        <Setter Property="FontFamily" Value="{DynamicResource DefaultFontFamily}" />
+        <Setter Property="FontWeight" Value="Normal" />
+
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="TabControl">
+                    <Grid x:Name="templateRoot" ClipToBounds="true" SnapsToDevicePixels="true">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="*" />
+                        </Grid.RowDefinitions>
+
+                        <!-- Header区域 -->
+                        <Border Grid.Row="0" 
+                            Background="#EAEAEF" 
+                            Padding="2,2,2,0">
+                            <TabPanel x:Name="headerPanel"
+                                  Panel.ZIndex="1"
+                                  Background="#EAEAEF"
+                                  IsItemsHost="True"
+                                  KeyboardNavigation.TabIndex="1" />
+                        </Border>
+
+                        <!-- 下划线 -->
+                        <Border Height="1"
+                            Grid.Row="0"
+                            HorizontalAlignment="Stretch"
+                            VerticalAlignment="Bottom"
+                            Background="Transparent"
+                            BorderBrush="{DynamicResource SecundaryTextColor}"
+                            BorderThickness="0,0,0,0.3" />
+
+                        <!-- Content区域 -->
+                        <Border x:Name="contentPanel"
+                            Grid.Row="1"
+                            Background="#EAEAEF">
+                            <ContentPresenter x:Name="PART_SelectedContentHost"
+                                          Margin="{TemplateBinding Padding}"
+                                          ContentSource="SelectedContent"
+                                          SnapsToDevicePixels="{TemplateBinding SnapsToDevicePixels}" />
+                        </Border>
+                    </Grid>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+
+        <!-- 定义ItemContainerStyle，控制TabItem的样式 -->
+        <Setter Property="ItemContainerStyle">
+            <Setter.Value>
+                <Style TargetType="TabItem" BasedOn="{StaticResource {x:Type TabItem}}">
+                    <!-- 继承TabControl的字体设置 -->
+                    <Setter Property="FontSize" Value="{Binding Path=FontSize, RelativeSource={RelativeSource AncestorType=TabControl}}" />
+                    <Setter Property="FontFamily" Value="{Binding Path=FontFamily, RelativeSource={RelativeSource AncestorType=TabControl}}" />
+                    <Setter Property="FontWeight" Value="{Binding Path=FontWeight, RelativeSource={RelativeSource AncestorType=TabControl}}" />
+
+                    <Setter Property="Background" Value="Transparent" />
+                    <Setter Property="BorderBrush" Value="Transparent" />
+                    <Setter Property="Padding" Value="12,8" />
+                    <Setter Property="Margin" Value="0,0,2,0" />
+                    <Setter Property="HorizontalContentAlignment" Value="Center" />
+                    <Setter Property="VerticalContentAlignment" Value="Center" />
+
+                    <Setter Property="Template">
+                        <Setter.Value>
+                            <ControlTemplate TargetType="TabItem">
+                                <Grid x:Name="root" SnapsToDevicePixels="true">
+                                    <Border x:Name="mainBorder"
+                                        Background="{TemplateBinding Background}"
+                                        BorderBrush="{TemplateBinding BorderBrush}"
+                                        BorderThickness="1,1,1,0"
+                                        CornerRadius="4,4,0,0">
+                                        <ContentPresenter x:Name="contentPresenter"
+                                                      HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
+                                                      VerticalAlignment="{TemplateBinding VerticalContentAlignment}"
+                                                      Margin="{TemplateBinding Padding}"
+                                                      RecognizesAccessKey="True"
+                                                      SnapsToDevicePixels="{TemplateBinding SnapsToDevicePixels}" />
+                                    </Border>
+                                </Grid>
+
+                                <ControlTemplate.Triggers>
+                                    <!-- 鼠标悬停效果 -->
+                                    <Trigger Property="IsMouseOver" Value="True">
+                                        <Setter TargetName="mainBorder" Property="Background" Value="#F0F0F5" />
+                                    </Trigger>
+
+                                    <!-- 选中状态 -->
+                                    <Trigger Property="IsSelected" Value="True">
+                                        <Setter TargetName="mainBorder" Property="Background" Value="White" />
+                                        <Setter TargetName="mainBorder" Property="BorderBrush" Value="{DynamicResource SecundaryTextColor}" />
+                                        <Setter Property="Foreground" Value="#333333" />
+                                        <Setter Property="FontWeight" Value="SemiBold" />
+                                    </Trigger>
+
+                                    <!-- 禁用状态 -->
+                                    <Trigger Property="IsEnabled" Value="False">
+                                        <Setter Property="Foreground" Value="#999999" />
+                                    </Trigger>
+                                </ControlTemplate.Triggers>
+                            </ControlTemplate>
+                        </Setter.Value>
+                    </Setter>
+                </Style>
+            </Setter.Value>
+        </Setter>
+    </Style>
+    <Style x:Key="TabControlWithLine" TargetType="TabControl" >
+        <!-- 新增：允许自定义Header字体属性 -->
+        <Setter Property="FontSize" Value="14" />
+        <Setter Property="FontFamily" Value="{DynamicResource DefaultFontFamily}" />
+        <Setter Property="FontWeight" Value="Normal" />
+        <Setter Property="Background" Value="#EAEAEF" />
+        <Setter Property="BorderThickness" Value="0" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="TabControl">
+                    <Grid x:Name="templateRoot"  ClipToBounds="true"  SnapsToDevicePixels="true">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="*" />
+                        </Grid.RowDefinitions>
+                        <TabPanel
+         x:Name="headerPanel"
+         Grid.Row="0"
+         Margin="2,2,2,0"
+         Panel.ZIndex="1"
+         Background="white"
+         IsItemsHost="True"
+         KeyboardNavigation.TabIndex="1" />
+                        <Border
+         Height="1"
+         HorizontalAlignment="Stretch"
+         VerticalAlignment="Bottom"
+         Background="Transparent"
+         BorderBrush="{DynamicResource SecundaryTextColor}"
+         BorderThickness="0,0,0,0.3" />
+
+                        <Border
+         x:Name="contentPanel"
+         Grid.Row="1"
+         Background="#EAEAEF">
+                            <ContentPresenter
+             x:Name="PART_SelectedContentHost"
+             Margin="{TemplateBinding Padding}"
+             ContentSource="SelectedContent"
+             SnapsToDevicePixels="{TemplateBinding SnapsToDevicePixels}" />
+                        </Border>
+                    </Grid>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+</ResourceDictionary>

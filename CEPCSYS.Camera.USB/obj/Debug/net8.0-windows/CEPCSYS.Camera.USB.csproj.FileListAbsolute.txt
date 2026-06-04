@@ -1,0 +1,108 @@
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.Camera.USB.deps.json
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.Camera.USB.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.Camera.USB.pdb
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\TSCMCAPINET.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.pdb
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.pdb
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.csproj.AssemblyReference.cache
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.AssemblyInfoInputs.cache
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.AssemblyInfo.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.csproj.CoreCompileInputs.cache
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS..12473AD6.Up2Date
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\refint\CEPCSYS.Camera.USB.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.pdb
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\ref\CEPCSYS.Camera.USB.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.Camera.USB.deps.json
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.Camera.USB.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.Camera.USB.pdb
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\TSCMCAPINET.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.pdb
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.pdb
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.csproj.AssemblyReference.cache
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.AssemblyInfoInputs.cache
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.AssemblyInfo.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.csproj.CoreCompileInputs.cache
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS..12473AD6.Up2Date
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\refint\CEPCSYS.Camera.USB.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.pdb
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\ref\CEPCSYS.Camera.USB.dll
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.Camera.USB.deps.json
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.Camera.USB.dll
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.Camera.USB.pdb
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.dll
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.dll
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\TSCMCAPINET.dll
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.pdb
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.pdb
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.csproj.AssemblyReference.cache
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.AssemblyInfoInputs.cache
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.AssemblyInfo.cs
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.csproj.CoreCompileInputs.cache
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS..12473AD6.Up2Date
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.dll
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\refint\CEPCSYS.Camera.USB.dll
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.pdb
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\ref\CEPCSYS.Camera.USB.dll
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.Camera.USB.deps.json
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.Camera.USB.dll
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.Camera.USB.pdb
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.dll
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.dll
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\TSCMCAPINET.dll
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.pdb
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.pdb
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.AssemblyInfo.cs
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS..12473AD6.Up2Date
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.dll
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\refint\CEPCSYS.Camera.USB.dll
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.pdb
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\ref\CEPCSYS.Camera.USB.dll
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.Camera.USB.deps.json
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.Camera.USB.dll
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.Camera.USB.pdb
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.dll
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.dll
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\TSCMCAPINET.dll
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.pdb
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.pdb
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.AssemblyInfo.cs
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS..12473AD6.Up2Date
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.dll
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\refint\CEPCSYS.Camera.USB.dll
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.pdb
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\ref\CEPCSYS.Camera.USB.dll
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.Camera.USB.deps.json
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.Camera.USB.dll
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.Camera.USB.pdb
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.dll
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.dll
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\TSCMCAPINET.dll
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.pdb
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Camera.USB\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.pdb
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.csproj.AssemblyReference.cache
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.AssemblyInfoInputs.cache
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.AssemblyInfo.cs
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.csproj.CoreCompileInputs.cache
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS..12473AD6.Up2Date
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.dll
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\refint\CEPCSYS.Camera.USB.dll
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\CEPCSYS.Camera.USB.pdb
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Camera.USB\obj\Debug\net8.0-windows\ref\CEPCSYS.Camera.USB.dll

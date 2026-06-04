@@ -1,0 +1,28 @@
+{
+  "PrintPPressure": 0.0,
+  "PumpBackNPressure": 0.0,
+  "WaveParameters": {
+    "WaveType": 0,
+    "ChannelType": 1,
+    "Frequency": 500.0,
+    "Amplitude": 2.5,
+    "Offset": 1.0,
+    "Phase": 90.0,
+    "MinVoltage": 0.0,
+    "MaxVoltage": 0.0,
+    "Gain": 100,
+    "OutputVoltage": 0.0,
+    "DutyCycle": 50.0,
+    "Symmetry": 100.0,
+    "RiseTime": 1E-06,
+    "PulseWidth": 1E-05,
+    "FallTime": 1E-06,
+    "ArbSamples": null,
+    "ArbSampleRate": 1000.0
+  },
+  "ID": 0,
+  "RecipeName": "3",
+  "Comments": "测试配方",
+  "SaveTime": "2026-04-03T11:16:09.0192495+08:00",
+  "FilePath": null
+}

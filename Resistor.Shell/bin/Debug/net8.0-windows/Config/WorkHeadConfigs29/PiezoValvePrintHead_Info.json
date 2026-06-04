@@ -1,0 +1,16 @@
+{
+  "MaxSafePPressureAddr": {
+    "Description": "压电阀最大正压",
+    "HardwareType": 0,
+    "HardwareAddrCode": "DB_Configpara.Safe_YDFMaxPPress",
+    "DataType": "Real",
+    "CurrentValue": 0.0
+  },
+  "MinSafePPressureAddr": {
+    "Description": "压电阀最小正压",
+    "HardwareType": 0,
+    "HardwareAddrCode": "DB_Configpara.Safe_YDFMaxPPress",
+    "DataType": "Real",
+    "CurrentValue": 0.0
+  }
+}

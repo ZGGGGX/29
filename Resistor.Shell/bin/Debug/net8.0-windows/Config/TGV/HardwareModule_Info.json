@@ -1,0 +1,54 @@
+[
+  {
+    "HardwareId": "CNC_001",
+    "Name": "铼钠克",
+    "Type": "CNC",
+    "AttributeType": "CNC_Lynuc",
+    "ConnectionString": "192.168.2.199",
+    "IsConnected": false
+  },
+  {
+    "HardwareId": "Inkjet_001",
+    "Name": "喷墨盒",
+    "Type": "Inkjet",
+    "AttributeType": "Inkjet_SIG",
+    "ConnectionString": "COM4",
+    "IsConnected": false
+  },
+
+
+  {
+    "HardwareId": "Heat_001",
+    "Name": "多路温控仪",
+    "Type": "Heat",
+    "AttributeType": "Heat_THKA",
+    "ConnectionString": "COM7",
+    "IsConnected": false
+  },
+  {
+    "HardwareId": "PiezoValve_001",
+    "Name": "KPS2000",
+    "Type": "PiezoValve",
+    "AttributeType": "PiezoValve_KPS2000",
+    "ConnectionString": "COM14",
+    "IsConnected": false
+  },
+
+
+  {
+    "HardwareId": "Camera_001",
+    "Name": "定位相机",
+    "Type": "Camera",
+    "AttributeType": "Camera_HK",
+    "ConnectionString": "Vir43039854",
+    "IsConnected": false
+  },
+  {
+    "HardwareId": "Camera_002",
+    "Name": "观墨相机1",
+    "Type": "Camera",
+    "AttributeType": "Camera_HK",
+    "ConnectionString": "DA7390752",
+    "IsConnected": false
+  }
+]

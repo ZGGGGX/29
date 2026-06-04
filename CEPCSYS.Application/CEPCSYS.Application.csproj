@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Platforms>AnyCPU;x64</Platforms>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Prism.Core" Version="8.1.97" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CEPCSYS.BusinessService\CEPCSYS.BusinessService.csproj" />
+    <ProjectReference Include="..\CEPCSYS.Data.Service\CEPCSYS.Data.Service.csproj" />
+    <ProjectReference Include="..\CEPCSYS.Geometry.Service\CEPCSYS.Geometry.Service.csproj" />
+    <ProjectReference Include="..\CEPCSYS.Hardware.Service\CEPCSYS.Hardware.Service.csproj" />
+    <ProjectReference Include="..\CEPCSYS.Image.Service\CEPCSYS.Image.Service.csproj" />
+    <ProjectReference Include="..\CEPCSYS.SharedKernel\CEPCSYS.SharedKernel.csproj" />
+  </ItemGroup>
+
+</Project>

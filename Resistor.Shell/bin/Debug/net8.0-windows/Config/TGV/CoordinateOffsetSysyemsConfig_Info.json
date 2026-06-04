@@ -1,0 +1,45 @@
+[
+{
+      "CoordType": "G54",
+      "OffsetMacros": [
+        { "Description": "G54 X偏移", "HardwareAddrCode": "31000", "DataType": "Real" },
+        { "Description": "G54 Y偏移", "HardwareAddrCode": "31001", "DataType": "Real" },
+        { "Description": "G54 Z偏移", "HardwareAddrCode": "31002", "DataType": "Real" },
+        { "Description": "G54 A偏移", "HardwareAddrCode": "31003", "DataType": "Real" },
+        { "Description": "G54 C偏移", "HardwareAddrCode": "31004", "DataType": "Real" }
+      ]
+    },
+    {
+      "CoordType": "G55",
+      "OffsetMacros": [
+        { "Description": "G55 X偏移", "HardwareAddrCode": "31016", "DataType": "Real" },
+        { "Description": "G55 Y偏移", "HardwareAddrCode": "31017", "DataType": "Real" },
+        { "Description": "G55 Z偏移", "HardwareAddrCode": "31018", "DataType": "Real" },
+        { "Description": "G55 A偏移", "HardwareAddrCode": "31019", "DataType": "Real" },
+        { "Description": "G55 C偏移", "HardwareAddrCode": "31020", "DataType": "Real" }
+      ]
+    },
+{
+      "CoordType": "G56",
+      "OffsetMacros": [
+        { "Description": "G56 X偏移", "HardwareAddrCode": "31032", "DataType": "Real" },
+        { "Description": "G56 Y偏移", "HardwareAddrCode": "31033", "DataType": "Real" },
+        { "Description": "G56 Z偏移", "HardwareAddrCode": "31034", "DataType": "Real" },
+        { "Description": "G56 A偏移", "HardwareAddrCode": "31035", "DataType": "Real" },
+        { "Description": "G56 C偏移", "HardwareAddrCode": "31036", "DataType": "Real" }
+      ]
+    }
+,
+{
+      "CoordType": "G57",
+      "OffsetMacros": [
+        { "Description": "G57 X偏移", "HardwareAddrCode": "31048", "DataType": "Real" },
+        { "Description": "G57 Y偏移", "HardwareAddrCode": "31049", "DataType": "Real" },
+        { "Description": "G57 Z偏移", "HardwareAddrCode": "31050", "DataType": "Real" },
+        { "Description": "G57 A偏移", "HardwareAddrCode": "31051", "DataType": "Real" },
+        { "Description": "G57 C偏移", "HardwareAddrCode": "31052", "DataType": "Real" }
+      ]
+    }
+
+]
+  

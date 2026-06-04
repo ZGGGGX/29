@@ -1,0 +1,37 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Platforms>AnyCPU;x64</Platforms>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Interfaces\Business\**" />
+    <Compile Remove="Services\Business\**" />
+    <EmbeddedResource Remove="Interfaces\Business\**" />
+    <EmbeddedResource Remove="Services\Business\**" />
+    <None Remove="Interfaces\Business\**" />
+    <None Remove="Services\Business\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Prism.Core" Version="8.1.97" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CEPCSYS.Geometry.Core\CEPCSYS.Geometry.Core.csproj" />
+    <ProjectReference Include="..\CEPCSYS.Hardware.Core\CEPCSYS.Hardware.Core.csproj" />
+    <ProjectReference Include="..\CEPCSYS.Hardware.Service\CEPCSYS.Hardware.Service.csproj" />
+    <ProjectReference Include="..\CEPCSYS.Image.Core\CEPCSYS.Image.Core.csproj" />
+    <ProjectReference Include="..\CEPCSYS.SharedKernel\CEPCSYS.SharedKernel.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="TSCMCAPINET">
+      <HintPath>..\CEPCSYS.LaserRanger.CCS\bin\Debug\net8.0-windows\TSCMCAPINET.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>

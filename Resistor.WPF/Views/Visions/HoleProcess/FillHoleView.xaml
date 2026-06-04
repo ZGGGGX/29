@@ -1,0 +1,241 @@
+﻿<UserControl x:Class="Resistor.WPF.Views.Visions.HoleProcess.FillHoleView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:prism="http://prismlibrary.com/"
+             prism:ViewModelLocator.AutoWireViewModel="True"
+             xmlns:local="clr-namespace:Resistor.WPF.Views.Visions.HoleProcess"
+             Background="Transparent">
+    <UserControl.Resources>
+        <LinearGradientBrush x:Key="BgBrush" StartPoint="0,0" EndPoint="1,1">
+            <GradientStop Color="#FFC8E2F0" Offset="0"/>
+            <GradientStop Color="#FFB0D0E6" Offset="1"/>
+        </LinearGradientBrush>
+        <LinearGradientBrush x:Key="CardBg" StartPoint="0,0" EndPoint="0,1">
+            <GradientStop Color="white" Offset="0"/>
+            <GradientStop Color="white" Offset="1"/>
+        </LinearGradientBrush>
+        <SolidColorBrush x:Key="HeaderBg" Color="#FFE1F0FA"/>
+        <SolidColorBrush x:Key="BorderColor" Color="#FFCAE2F2"/>
+        <SolidColorBrush x:Key="TextPrimary" Color="#FF1A5A7E"/>
+        <SolidColorBrush x:Key="TextSecondary" Color="#FF2C6B8F"/>
+        <SolidColorBrush x:Key="ButtonPrimary" Color="#FF2780A8"/>
+        <SolidColorBrush x:Key="ButtonSuccess" Color="#FF2A7F62"/>
+        <SolidColorBrush x:Key="ButtonWarning" Color="#FFD98C2B"/>
+        <SolidColorBrush x:Key="ButtonOutLine" Color="#FFEEF4FC"/>
+        <DropShadowEffect x:Key="CardShadow" BlurRadius="12" ShadowDepth="2" Opacity="0.12"/>
+
+        <!-- 坐标显示样式 -->
+        <Style x:Key="coordBadge" TargetType="TextBlock">
+            <Setter Property="Background" Value="#FFE3F0F8"/>
+            <Setter Property="Padding" Value="6,2"/>
+            
+            <Setter Property="FontFamily" Value="Consolas"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="TextAlignment" Value="Center"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+            <Setter Property="Height" Value="28"/>
+            <Setter Property="MinWidth" Value="70"/>
+        </Style>
+
+        <!-- 卡片样式 -->
+        <Style x:Key="CardWithHeaderStyle" TargetType="HeaderedContentControl">
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="HeaderedContentControl">
+                        <Border Background="{StaticResource CardBg}"
+                                BorderBrush="{StaticResource BorderColor}"
+                                BorderThickness="1"
+                                CornerRadius="16"
+                                Effect="{StaticResource CardShadow}">
+                            <StackPanel>
+                                <Border Background="{StaticResource HeaderBg}"
+                                        Padding="12"
+                                        CornerRadius="16,16,0,0">
+                                    <ContentPresenter ContentSource="Header"
+                                                      RecognizesAccessKey="True"/>
+                                </Border>
+                                <ContentPresenter Margin="12" ContentSource="Content"/>
+                            </StackPanel>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- 按钮样式 -->
+        <Style TargetType="Button" x:Key="PrimaryBtn">
+            <Setter Property="Background" Value="{StaticResource ButtonPrimary}"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Padding" Value="12,5"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}" CornerRadius="13">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        <Style TargetType="Button" x:Key="SuccessBtn" BasedOn="{StaticResource PrimaryBtn}">
+            <Setter Property="Background" Value="{StaticResource ButtonSuccess}"/>
+        </Style>
+        <Style TargetType="Button" x:Key="WarningBtn" BasedOn="{StaticResource PrimaryBtn}">
+            <Setter Property="Background" Value="{StaticResource ButtonWarning}"/>
+        </Style>
+        <Style TargetType="Button" x:Key="OutlineBtn">
+            <Setter Property="Background" Value="{StaticResource ButtonOutLine}"/>
+            <Setter Property="BorderBrush" Value="{StaticResource BorderColor}"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Padding" Value="12,5"/>
+        </Style>
+    </UserControl.Resources>
+
+    <Grid Background="{StaticResource BgBrush}" Margin="15">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="1.2*"/>
+            <ColumnDefinition Width="1.2*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- 左侧列：手动模式 -->
+        <StackPanel Grid.Column="0" Margin="0,0,15,0">
+            <!-- 手动单孔卡片 -->
+            <HeaderedContentControl Style="{StaticResource CardWithHeaderStyle}" Margin="0,0,0,15">
+                <HeaderedContentControl.Header>
+                    <TextBlock Text="手动单孔 · 精定位填充" FontWeight="Bold" FontSize="14" Foreground="{StaticResource TextPrimary}"/>
+                </HeaderedContentControl.Header>
+                <StackPanel>
+                    <WrapPanel Margin="0,5">
+                        <TextBlock Text="相机机械坐标" VerticalAlignment="Center" Foreground="{StaticResource TextSecondary}" Width="110"/>
+                        <TextBlock x:Name="tbCamCurX" Text="0.000" Style="{StaticResource coordBadge}" Width="60"/>
+                        <TextBlock Text="X" Margin="2,0,10,0"/>
+                        <TextBlock x:Name="tbCamCurY" Text="0.000" Style="{StaticResource coordBadge}" Width="60"/>
+                        <TextBlock Text="Y" Margin="2,0,10,0"/>
+                        <TextBlock x:Name="tbCamCurZ" Text="0.000" Style="{StaticResource coordBadge}" Width="60"/>
+                        <TextBlock Text="Z" Margin="2,0,20,0"/>
+                        <Button x:Name="btnRefreshCamPos" Content="刷新" Style="{StaticResource OutlineBtn}" Padding="8,4" Command="{Binding RefreshCameraPosCommand}"/>
+                    </WrapPanel>
+                    <WrapPanel Margin="0,5">
+                        <TextBlock Text="孔中心机械坐标" VerticalAlignment="Center" Foreground="{StaticResource TextSecondary}" Width="110"/>
+                        <TextBox x:Name="txtHoleCenterX" Text="{Binding HoleCenterX, UpdateSourceTrigger=PropertyChanged}" Width="80" Margin="0,0,5,0"/>
+                        <TextBox x:Name="txtHoleCenterY" Text="{Binding HoleCenterY, UpdateSourceTrigger=PropertyChanged}" Width="80"/>
+                        <Button x:Name="btnCenterCalib" Content="视觉对准中心" Style="{StaticResource PrimaryBtn}" Margin="10,0,0,0" Command="{Binding CenterCalibrateCommand}"/>
+                        <Button x:Name="btnRecordCenter" Content="记录当前坐标" Style="{StaticResource OutlineBtn}" Margin="5,0,0,0" Command="{Binding RecordCurrentAsHoleCommand}"/>
+                    </WrapPanel>
+                    <WrapPanel Margin="0,5">
+                        <TextBlock Text="相机倍率" VerticalAlignment="Center" Foreground="{StaticResource TextSecondary}" Width="110"/>
+                        <ComboBox ItemsSource="{Binding MagnificationOptions}" 
+              SelectedItem="{Binding SelectedMagnification}"
+              Width="100" Margin="0,0,10,0"/>
+                    </WrapPanel>
+                    <WrapPanel Margin="0,5">
+                        <TextBlock Text="填孔参数" VerticalAlignment="Center" Foreground="{StaticResource TextSecondary}" Width="110"/>
+                        <ComboBox ItemsSource="{Binding FillPatternOptions}" 
+          SelectedItem="{Binding SelectedFillPattern}"
+          Width="100" Margin="0,0,10,0">
+                            <ComboBox.ItemTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding Path=.,Converter={StaticResource EnumDescriptionConverter}}"/>
+                                </DataTemplate>
+                            </ComboBox.ItemTemplate>
+                        </ComboBox>
+                        <TextBox x:Name="txtManualHoleRadius" Text="{Binding ManualHoleRadius, UpdateSourceTrigger=PropertyChanged}" Width="80" Margin="0,0,5,0"/>
+                        <TextBlock Text="mm" Margin="5,0,10,0" VerticalAlignment="Center"/>
+                        <Button  Content="生成单孔G代码" Style="{StaticResource SuccessBtn}" Command="{Binding 生成单孔GCodeCommand}" Cursor="Hand"/>
+                    </WrapPanel>
+                    <WrapPanel Margin="0,10">
+                        <Button x:Name="btnExecManualFill" Content="执行填充该孔" Style="{StaticResource WarningBtn}" Command="{Binding ExecuteSingleFillCommand}"/>
+                    </WrapPanel>
+                   
+                </StackPanel>
+            </HeaderedContentControl>
+
+            <!-- 手动批量 · 单视野多孔 -->
+            <HeaderedContentControl Style="{StaticResource CardWithHeaderStyle}" Margin="0,0,0,15">
+                <HeaderedContentControl.Header>
+                    <TextBlock Text="手动批量 · 视野内多孔" FontWeight="Bold" FontSize="14" Foreground="{StaticResource TextPrimary}"/>
+                </HeaderedContentControl.Header>
+                <StackPanel>
+                    <Button x:Name="btnDetectMulti" Content="识别当前视野内所有孔" Style="{StaticResource PrimaryBtn}" HorizontalAlignment="Left" Command="{Binding DetectHolesInViewCommand}"/>
+                    <GroupBox Header="📋 识别的孔列表 (勾选需要填充的孔)" Margin="0,10">
+                        <ListBox x:Name="listManualHoles" Height="150" ItemsSource="{Binding ManualHoles}">
+                            <ListBox.ItemTemplate>
+                                <DataTemplate>
+                                    <CheckBox Content="{Binding DisplayText}" IsChecked="{Binding IsSelected}" Margin="5"/>
+                                </DataTemplate>
+                            </ListBox.ItemTemplate>
+                        </ListBox>
+                    </GroupBox>
+                    <WrapPanel Margin="0,5">
+                        <Button x:Name="btnSelectAllManual" Content="全选/反选" Style="{StaticResource OutlineBtn}" Command="{Binding ToggleSelectAllManualCommand}"/>
+                        <Button x:Name="btnGenBatchGcode" Content="生成批量G代码" Style="{StaticResource SuccessBtn}" Margin="10,0" Command="{Binding GenerateBatchGcodeCommand}"/>
+                        <Button x:Name="btnExecBatchFill" Content="执行批量填充" Style="{StaticResource WarningBtn}" Command="{Binding ExecuteBatchFillCommand}"/>
+                    </WrapPanel>
+                   
+                </StackPanel>
+            </HeaderedContentControl>
+
+            <!-- G代码预览 -->
+            <HeaderedContentControl Style="{StaticResource CardWithHeaderStyle}">
+                <HeaderedContentControl.Header>
+                    <TextBlock Text="手动模式 G代码预览" FontWeight="Bold" FontSize="14" Foreground="{StaticResource TextPrimary}"/>
+                </HeaderedContentControl.Header>
+                <TextBox x:Name="txtManualGcodePreview" Text="{Binding ManualGcodePreview, Mode=OneWay}" TextWrapping="Wrap" AcceptsReturn="True" Height="120" IsReadOnly="True"
+                         Background="#FFF2F8FE" FontFamily="Consolas" FontSize="11" BorderBrush="{StaticResource BorderColor}" BorderThickness="1" Padding="5"/>
+            </HeaderedContentControl>
+        </StackPanel>
+
+        <!-- 右侧列：自动CAD模式 -->
+        <StackPanel Grid.Column="1">
+            <HeaderedContentControl Style="{StaticResource CardWithHeaderStyle}" Margin="0,0,0,15">
+                <HeaderedContentControl.Header>
+                    <TextBlock Text="自动模式 · 基于CAD图纸批量填充" FontWeight="Bold" FontSize="14" Foreground="{StaticResource TextPrimary}"/>
+                </HeaderedContentControl.Header>
+                <StackPanel>
+                    <WrapPanel Margin="0,5">
+                        <TextBlock Text="标定Mark点" VerticalAlignment="Center" Foreground="{StaticResource TextSecondary}" Width="110"/>
+                        <Button x:Name="btnCalibMark" Content="视觉对准Mark点" Style="{StaticResource PrimaryBtn}" Command="{Binding CalibrateMarkCommand}"/>
+                        <TextBlock x:Name="tbMarkMechCoord" Text="{Binding MarkMechCoordDisplay, StringFormat='({0:F3}, {1:F3})'}" Style="{StaticResource coordBadge}" Width="120" Margin="10,0,0,0"/>
+                    </WrapPanel>
+                    <WrapPanel Margin="0,5">
+                        <TextBlock Text="CAD理论坐标" VerticalAlignment="Center" Foreground="{StaticResource TextSecondary}" Width="110"/>
+                        <TextBox x:Name="txtCadMarkX" Text="{Binding CadMarkX, UpdateSourceTrigger=PropertyChanged}" Width="80" Margin="0,0,5,0"/>
+                        <TextBox x:Name="txtCadMarkY" Text="{Binding CadMarkY, UpdateSourceTrigger=PropertyChanged}" Width="80" Margin="0,0,10,0"/>
+                        <Button x:Name="btnCalcCadOffset" Content="计算偏移量" Style="{StaticResource PrimaryBtn}" Command="{Binding CalculateCadOffsetCommand}"/>
+                    </WrapPanel>
+                    <WrapPanel Margin="0,5">
+                        <TextBlock Text="偏移量(Ox,Oy)" VerticalAlignment="Center" Foreground="{StaticResource TextSecondary}" Width="110"/>
+                        <TextBlock x:Name="tbCadOffsetX" Text="{Binding CadOffsetX, StringFormat=F3}" Style="{StaticResource coordBadge}" Width="70" Margin="0,0,5,0"/>
+                        <TextBlock x:Name="tbCadOffsetY" Text="{Binding CadOffsetY, StringFormat=F3}" Style="{StaticResource coordBadge}" Width="70"/>
+                        <Button x:Name="btnSetG54" Content="设置G54" Style="{StaticResource SuccessBtn}" Margin="10,0,0,0" Command="{Binding SetG54Command}"/>
+                    </WrapPanel>
+                    
+                    <WrapPanel Margin="0,5">
+                        <TextBlock Text="CAD图纸G代码" VerticalAlignment="Top" Foreground="{StaticResource TextSecondary}" Width="110"/>
+                        <TextBox x:Name="txtCadGcodeInput" Text="{Binding CadGcodeInput, UpdateSourceTrigger=PropertyChanged}" TextWrapping="Wrap" AcceptsReturn="True" Height="120"
+                                 Background="#FFF2F8FE" FontFamily="Consolas" FontSize="11" BorderBrush="{StaticResource BorderColor}" BorderThickness="1" Padding="5" Margin="0,0,0,5"/>
+                    </WrapPanel>
+                    <WrapPanel Margin="0,5">
+                        <Button x:Name="btnExecCadGcode" Content="执行CAD图纸填充" Style="{StaticResource WarningBtn}" Command="{Binding ExecuteCadGcodeCommand}"/>
+                    </WrapPanel>
+                    
+                </StackPanel>
+            </HeaderedContentControl>
+
+            <HeaderedContentControl Style="{StaticResource CardWithHeaderStyle}">
+                <HeaderedContentControl.Header>
+                    <TextBlock Text="原理说明" FontWeight="Bold" FontSize="14" Foreground="{StaticResource TextPrimary}"/>
+                </HeaderedContentControl.Header>
+                <StackPanel>
+                    <TextBlock TextWrapping="Wrap" FontSize="12" Foreground="{StaticResource TextSecondary}" Margin="5">
+                        🔹 手动单孔/批量：直接使用绝对机械坐标，无需G54。\n🔹 
+自动CAD模式：通过Mark点偏移建立G54，实现图纸坐标→机械坐标转换。
+                    </TextBlock>
+                </StackPanel>
+            </HeaderedContentControl>
+        </StackPanel>
+    </Grid>
+</UserControl>

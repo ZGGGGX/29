@@ -1,0 +1,48 @@
+ [
+  {
+    "CameraId": "DA7037014",
+    "CameraName": "定位相机",
+    "CameraBrand": "HK",
+"Functions":["CanTakePhoto","CanRecord","CanSetGain","CanSetExposure","CanSetCrossLine","CanSetLight"],
+    "HardwareId": 7
+  },
+  {
+    "CameraId": "DA7022490",
+    "CameraName": "观测相机1",
+    "CameraBrand": "HK",
+	"Functions": ["CanSetGain","CanSetExposure"],
+
+    "HardwareId": 9
+  },
+  {
+    "CameraId": "DA7022507",
+    "CameraName": "观测相机2",
+    "CameraBrand": "HK",
+"Functions": ["CanSetGain","CanSetExposure"],
+
+    "HardwareId": 10
+  },
+  {
+    "CameraId": "DA7022660",
+    "CameraName": "采集相机",
+    "CameraBrand": "HK",
+"Functions":["CanTakePhoto","CanRecord","CanSetGain","CanSetExposure","CanSetCrossLine","CanSetLight","CanZoom","CanDealImage"],
+
+    "HardwareId": 8
+  },
+  {
+    "CameraId": "4K Camera",
+    "CameraName": "USB相机1",
+    "CameraBrand": "USB",
+"Functions":"[]",
+
+    "HardwareId": 11
+  },
+  {
+    "CameraId": "4K Camera1",
+    "CameraName": "USB相机2",
+    "CameraBrand": "USB",
+"Functions":"[]",
+    "HardwareId": 12
+  }
+]

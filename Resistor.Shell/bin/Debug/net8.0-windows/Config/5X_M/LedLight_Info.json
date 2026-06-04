@@ -1,0 +1,20 @@
+[
+  {
+ "HardwareId": "LedLight_001",
+ "LightAddr": {
+       "Description": "定位相机光源",
+    "HardwareAddrCode": "1",
+    "DataType": "4",
+    "CurrentValue": 0
+      }
+},
+  {
+ "HardwareId": "LedLight_002",
+"LightAddr": {
+       "Description": "采集相机光源",
+    "HardwareAddrCode": "1",
+    "DataType": "4",
+    "CurrentValue": 0
+      }
+}
+]  

@@ -1,0 +1,1163 @@
+[
+  {
+    "RegisterPosition": "DB25.DBW0.0",
+    "BitPosition": 0,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位1气缸既不再伸出也不再缩回报警",
+    "Solution": "检查气路是否正确，或者气缸传感器是否正常"
+  },
+  {
+    "RegisterPosition": "DB25.DBW0.0",
+    "BitPosition": 1,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位2气缸既不再伸出也不再缩回报警",
+    "Solution": "检查气路是否正确，或者气缸传感器是否正常"
+  },
+  {
+    "RegisterPosition": "DB25.DBW0.0",
+    "BitPosition": 2,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位3气缸既不再伸出也不再缩回报警",
+    "Solution": "检查气路是否正确，或者气缸传感器是否正常"
+  },
+  {
+    "RegisterPosition": "DB25.DBW0.0",
+    "BitPosition": 3,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位4气缸既不再伸出也不再缩回报警",
+    "Solution": "检查气路是否正确，或者气缸传感器是否正常"
+  },
+  {
+    "RegisterPosition": "DB25.DBW0.0",
+    "BitPosition": 4,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位5气缸既不再伸出也不再缩回报警",
+    "Solution": "检查气路是否正确，或者气缸传感器是否正常"
+  },
+  {
+    "RegisterPosition": "DB25.DBW0.0",
+    "BitPosition": 5,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "同时下降两个以上气缸报警",
+    "Solution": "设备运行只允许下降一个气缸"
+  },
+  {
+    "RegisterPosition": "DB25.DBW0.0",
+    "BitPosition": 6,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位1气缸伸出缩回传感器同时亮报警",
+    "Solution": "检查气路是否正确，或者气缸传感器是否正常"
+  },
+  {
+    "RegisterPosition": "DB25.DBW0.0",
+    "BitPosition": 7,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位2气缸伸出缩回传感器同时亮报警",
+    "Solution": "检查气路是否正确，或者气缸传感器是否正常"
+  },
+  {
+    "RegisterPosition": "DB25.DBW0.0",
+    "BitPosition": 8,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位3气缸伸出缩回传感器同时亮报警",
+    "Solution": "检查气路是否正确，或者气缸传感器是否正常"
+  },
+  {
+    "RegisterPosition": "DB25.DBW0.0",
+    "BitPosition": 9,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位4气缸伸出缩回传感器同时亮报警",
+    "Solution": "检查气路是否正确，或者气缸传感器是否正常"
+  },
+  {
+    "RegisterPosition": "DB25.DBW0.0",
+    "BitPosition": 10,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位5气缸伸出缩回传感器同时亮报警",
+    "Solution": "检查气路是否正确，或者气缸传感器是否正常"
+  },
+  {
+    "RegisterPosition": "DB25.DBW0.0",
+    "BitPosition": 11,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "正压气压低报警",
+    "Solution": "检查气路是否正常"
+  },
+  {
+    "RegisterPosition": "DB25.DBW0.0",
+    "BitPosition": 12,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "负压气压低报警",
+    "Solution": "检查气路是否正常"
+  },
+  {
+    "RegisterPosition": "DB25.DBW0.0",
+    "BitPosition": 13,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "清洗压力报警",
+    "Solution": "检查清洗台是否受到撞击"
+  },
+  {
+    "RegisterPosition": "DB25.DBW0.0",
+    "BitPosition": 14,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB25.DBW0.0",
+    "BitPosition": 15,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_17_32",
+    "BitPosition": 0,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "后安全门未关好报警",
+    "Solution": "检查后门状态是否正常，或者可以门屏蔽"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_17_32",
+    "BitPosition": 1,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "侧安全门未关好报警",
+    "Solution": "检查侧门状态是否正常，或者可以门屏蔽"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_17_32",
+    "BitPosition": 2,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "侧安全门未锁报警",
+    "Solution": "检查侧状态是否正常，或者可以门屏蔽"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_17_32",
+    "BitPosition": 3,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "前安全门未关报警",
+    "Solution": "检查前门状态是否正常，或者可以门屏蔽"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_17_32",
+    "BitPosition": 4,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "前安全门未锁报警",
+    "Solution": "检查前门状态是否正常，或者可以门屏蔽"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_17_32",
+    "BitPosition": 5,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_17_32",
+    "BitPosition": 6,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_17_32",
+    "BitPosition": 7,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_17_32",
+    "BitPosition": 8,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_17_32",
+    "BitPosition": 9,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_17_32",
+    "BitPosition": 10,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_17_32",
+    "BitPosition": 11,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_17_32",
+    "BitPosition": 12,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_17_32",
+    "BitPosition": 13,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_17_32",
+    "BitPosition": 14,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_17_32",
+    "BitPosition": 15,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_33_48",
+    "BitPosition": 0,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "直写布带存在卡住情况",
+    "Solution": "设备暂停将直写布带重新整理后使用设备"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_33_48",
+    "BitPosition": 1,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "压电布带存在卡住情况",
+    "Solution": "设备暂停将压电布带重新整理后使用设备"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_33_48",
+    "BitPosition": 2,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_33_48",
+    "BitPosition": 3,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_33_48",
+    "BitPosition": 4,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_33_48",
+    "BitPosition": 5,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_33_48",
+    "BitPosition": 6,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_33_48",
+    "BitPosition": 7,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_33_48",
+    "BitPosition": 8,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_33_48",
+    "BitPosition": 9,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_33_48",
+    "BitPosition": 10,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_33_48",
+    "BitPosition": 11,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_33_48",
+    "BitPosition": 12,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_33_48",
+    "BitPosition": 13,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_33_48",
+    "BitPosition": 14,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_33_48",
+    "BitPosition": 15,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_49_64",
+    "BitPosition": 0,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位1直写设置压力不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的压力值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_49_64",
+    "BitPosition": 1,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位2直写设置压力不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的压力值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_49_64",
+    "BitPosition": 2,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位3直写设置压力不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的压力值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_49_64",
+    "BitPosition": 3,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位4直写设置压力不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的压力值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_49_64",
+    "BitPosition": 4,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位5直写设置压力不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的压力值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_49_64",
+    "BitPosition": 5,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位1压电设置压力不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的压力值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_49_64",
+    "BitPosition": 6,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位2压电设置压力不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的压力值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_49_64",
+    "BitPosition": 7,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位3压电设置压力不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的压力值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_49_64",
+    "BitPosition": 8,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位4压电设置压力不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的压力值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_49_64",
+    "BitPosition": 9,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位5压电设置压力不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的压力值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_49_64",
+    "BitPosition": 10,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位1喷墨设置压力不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的压力值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_49_64",
+    "BitPosition": 11,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位2喷墨设置压力不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的压力值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_49_64",
+    "BitPosition": 12,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位3喷墨设置压力不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的压力值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_49_64",
+    "BitPosition": 13,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位4喷墨设置压力不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的压力值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_49_64",
+    "BitPosition": 14,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位5喷墨设置压力不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的压力值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_49_64",
+    "BitPosition": 15,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位1电喷印设置压力不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的压力值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_65_80",
+    "BitPosition": 0,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位2电喷印设置压力不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的压力值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_65_80",
+    "BitPosition": 1,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位3电喷印设置压力不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的压力值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_65_80",
+    "BitPosition": 2,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位4电喷印设置压力不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的压力值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_65_80",
+    "BitPosition": 3,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位5电喷印设置压力不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的压力值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_65_80",
+    "BitPosition": 4,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位1UV设置光强不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的光强值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_65_80",
+    "BitPosition": 5,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位2UV设置光强不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的光强值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_65_80",
+    "BitPosition": 6,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位3UV设置光强不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的光强值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_65_80",
+    "BitPosition": 7,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位4UV设置光强不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的光强值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_65_80",
+    "BitPosition": 8,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位5UV设置光强不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的光强值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_65_80",
+    "BitPosition": 9,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位1UV设置时间不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的时间值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_65_80",
+    "BitPosition": 10,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位2UV设置时间不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的时间值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_65_80",
+    "BitPosition": 11,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位3UV设置时间不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的时间值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_65_80",
+    "BitPosition": 12,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位4UV设置时间不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的时间值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_65_80",
+    "BitPosition": 13,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位5UV设置时间不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的时间值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_65_80",
+    "BitPosition": 14,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位1NIR设置光强不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的光强值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_65_80",
+    "BitPosition": 15,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位2NIR设置光强不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的光强值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_81_96",
+    "BitPosition": 0,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位3NIR设置光强不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的光强值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_81_96",
+    "BitPosition": 1,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位4NIR设置光强不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的光强值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_81_96",
+    "BitPosition": 2,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位5NIR设置光强不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的光强值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_81_96",
+    "BitPosition": 3,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位1NIR设置时间不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的时间值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_81_96",
+    "BitPosition": 4,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位2NIR设置时间不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的时间值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_81_96",
+    "BitPosition": 5,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位3NIR设置时间不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的时间值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_81_96",
+    "BitPosition": 6,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位4NIR设置时间不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的时间值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_81_96",
+    "BitPosition": 7,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "工位5NIR设置时间不在范围内",
+    "Solution": "查看安全相关参数后，修改正确的时间值"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_81_96",
+    "BitPosition": 8,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_81_96",
+    "BitPosition": 9,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_81_96",
+    "BitPosition": 10,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_81_96",
+    "BitPosition": 11,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_81_96",
+    "BitPosition": 12,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_81_96",
+    "BitPosition": 13,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_81_96",
+    "BitPosition": 14,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_81_96",
+    "BitPosition": 15,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_97_112",
+    "BitPosition": 0,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_97_112",
+    "BitPosition": 1,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_97_112",
+    "BitPosition": 2,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_97_112",
+    "BitPosition": 3,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_97_112",
+    "BitPosition": 4,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_97_112",
+    "BitPosition": 5,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_97_112",
+    "BitPosition": 6,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_97_112",
+    "BitPosition": 7,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_97_112",
+    "BitPosition": 8,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_97_112",
+    "BitPosition": 9,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_97_112",
+    "BitPosition": 10,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_97_112",
+    "BitPosition": 11,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_97_112",
+    "BitPosition": 12,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_97_112",
+    "BitPosition": 13,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_97_112",
+    "BitPosition": 14,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+  {
+    "RegisterPosition": "DB_alarm.Alarm_97_112",
+    "BitPosition": 15,
+    "ErrorCode": "101",
+    "ErrorType": "西门子错误",
+    "Message": "备用",
+    "Solution": "备用"
+  },
+
+
+  "PlcErrorMsg",
+  :,
+  [
+    {
+      "RegisterPosition": "Alarm_1_16",
+      "BitPosition": 0,
+      "ErrorCode": 101,
+      "ErrorType": "西门子错误",
+      "Message": "工位1气缸不伸出也不缩回",
+      "Solution": "检查气路是否正确，或者气缸传感器是否正常"
+    },
+    {
+      "RegisterPosition": "Alarm_1_16",
+      "BitPosition": 1,
+      "ErrorCode": 101,
+      "ErrorType": "西门子错误",
+      "Message": "工位1气缸不伸出也不缩回",
+      "Solution": "检查气路是否正确，或者气缸传感器是否正常"
+    },
+    {
+      "RegisterPosition": "Alarm_1_16",
+      "BitPosition": 2,
+      "ErrorCode": 101,
+      "ErrorType": "西门子错误",
+      "Message": "工位1气缸不伸出也不缩回",
+      "Solution": "检查气路是否正确，或者气缸传感器是否正常"
+    },
+    {
+      "RegisterPosition": "Alarm_1_16",
+      "BitPosition": 3,
+      "ErrorCode": 101,
+      "ErrorType": "西门子错误",
+      "Message": "工位1气缸不伸出也不缩回",
+      "Solution": "检查气路是否正确，或者气缸传感器是否正常"
+    },
+    {
+      "RegisterPosition": "Alarm_1_16",
+      "BitPosition": 4,
+      "ErrorCode": 101,
+      "ErrorType": "西门子错误",
+      "Message": "工位1气缸不伸出也不缩回",
+      "Solution": "检查气路是否正确，或者气缸传感器是否正常"
+    },
+    {
+      "RegisterPosition": "Alarm_1_16",
+      "BitPosition": 5,
+      "ErrorCode": 101,
+      "ErrorType": "西门子错误",
+      "Message": "工位1气缸不伸出也不缩回",
+      "Solution": "检查气路是否正确，或者气缸传感器是否正常"
+    },
+    {
+      "RegisterPosition": "Alarm_1_16",
+      "BitPosition": 6,
+      "ErrorCode": 101,
+      "ErrorType": "西门子错误",
+      "Message": "工位1气缸不伸出也不缩回",
+      "Solution": "检查气路是否正确，或者气缸传感器是否正常"
+    },
+    {
+      "RegisterPosition": "Alarm_1_16",
+      "BitPosition": 7,
+      "ErrorCode": 101,
+      "ErrorType": "西门子错误",
+      "Message": "工位1气缸不伸出也不缩回",
+      "Solution": "检查气路是否正确，或者气缸传感器是否正常"
+    },
+
+    {
+      "RegisterPosition": "Alarm_1_16",
+      "BitPosition": 8,
+      "ErrorCode": 101,
+      "ErrorType": "西门子错误",
+      "Message": "工位1气缸不伸出也不缩回",
+      "Solution": "检查气路是否正确，或者气缸传感器是否正常"
+    },
+    {
+      "RegisterPosition": "Alarm_1_16",
+      "BitPosition": 9,
+      "ErrorCode": 101,
+      "ErrorType": "西门子错误",
+      "Message": "工位1气缸不伸出也不缩回",
+      "Solution": "检查气路是否正确，或者气缸传感器是否正常"
+    },
+    {
+      "RegisterPosition": "Alarm_1_16",
+      "BitPosition": 10,
+      "ErrorCode": 101,
+      "ErrorType": "西门子错误",
+      "Message": "工位1气缸不伸出也不缩回",
+      "Solution": "检查气路是否正确，或者气缸传感器是否正常"
+    },
+    {
+      "RegisterPosition": "Alarm_1_16",
+      "BitPosition": 11,
+      "ErrorCode": 101,
+      "ErrorType": "西门子错误",
+      "Message": "工位1气缸不伸出也不缩回",
+      "Solution": "检查气路是否正确，或者气缸传感器是否正常"
+    },
+    {
+      "RegisterPosition": "Alarm_1_16",
+      "BitPosition": 12,
+      "ErrorCode": 101,
+      "ErrorType": "西门子错误",
+      "Message": "工位1气缸不伸出也不缩回",
+      "Solution": "检查气路是否正确，或者气缸传感器是否正常"
+    },
+    {
+      "RegisterPosition": "Alarm_1_16",
+      "BitPosition": 13,
+      "ErrorCode": 101,
+      "ErrorType": "西门子错误",
+      "Message": "工位1气缸不伸出也不缩回",
+      "Solution": "检查气路是否正确，或者气缸传感器是否正常"
+    },
+    {
+      "RegisterPosition": "Alarm_1_16",
+      "BitPosition": 14,
+      "ErrorCode": 101,
+      "ErrorType": "西门子错误",
+      "Message": "工位1气缸不伸出也不缩回",
+      "Solution": "检查气路是否正确，或者气缸传感器是否正常"
+    },
+    {
+      "RegisterPosition": "Alarm_1_16",
+      "BitPosition": 15,
+      "ErrorCode": 101,
+      "ErrorType": "西门子错误",
+      "Message": "工位1气缸不伸出也不缩回",
+      "Solution": "检查气路是否正确，或者气缸传感器是否正常"
+    },
+    {
+      "RegisterPosition": "Alarm_17_32",
+      "BitPosition": 0,
+      "ErrorCode": 101,
+      "ErrorType": "西门子错误",
+      "Message": "后安全门未关好报警",
+      "Solution": "检查后门状态是否正常，或者可以门屏蔽"
+    },
+    {
+      "RegisterPosition": "Alarm_17_32",
+      "BitPosition": 1,
+      "ErrorCode": 101,
+      "ErrorType": "西门子错误",
+      "Message": "侧安全门未关好报警",
+      "Solution": "检查侧门状态是否正常，或者可以门屏蔽"
+    },
+    {
+      "RegisterPosition": "Alarm_17_32",
+      "BitPosition": 2,
+      "ErrorCode": 101,
+      "ErrorType": "西门子错误",
+      "Message": "后安全门未关好报警",
+      "Solution": "检查后门状态是否正常，或者可以门屏蔽"
+    },
+    {
+      "RegisterPosition": "Alarm_17_32",
+      "BitPosition": 3,
+      "ErrorCode": 101,
+      "ErrorType": "西门子错误",
+      "Message": "侧安全门未关好报警",
+      "Solution": "检查侧门状态是否正常，或者可以门屏蔽"
+    },
+    {
+      "RegisterPosition": "Alarm_17_32",
+      "BitPosition": 4,
+      "ErrorCode": 101,
+      "ErrorType": "西门子错误",
+      "Message": "后安全门未关好报警",
+      "Solution": "检查后门状态是否正常，或者可以门屏蔽"
+    },
+    {
+      "RegisterPosition": "Alarm_17_32",
+      "BitPosition": 5,
+      "ErrorCode": 101,
+      "ErrorType": "西门子错误",
+      "Message": "侧安全门未关好报警",
+      "Solution": "检查侧门状态是否正常，或者可以门屏蔽"
+    },
+    {
+      "RegisterPosition": "Alarm_17_32",
+      "BitPosition": 6,
+      "ErrorCode": 101,
+      "ErrorType": "西门子错误",
+      "Message": "后安全门未关好报警",
+      "Solution": "检查后门状态是否正常，或者可以门屏蔽"
+    },
+    {
+      "RegisterPosition": "Alarm_17_32",
+      "BitPosition": 7,
+      "ErrorCode": 101,
+      "ErrorType": "西门子错误",
+      "Message": "侧安全门未关好报警",
+      "Solution": "检查侧门状态是否正常，或者可以门屏蔽"
+    },
+    {
+      "RegisterPosition": "Alarm_17_32",
+      "BitPosition": 8,
+      "ErrorCode": 101,
+      "ErrorType": "西门子错误",
+      "Message": "后安全门未关好报警",
+      "Solution": "检查后门状态是否正常，或者可以门屏蔽"
+    },
+    {
+      "RegisterPosition": "Alarm_17_32",
+      "BitPosition": 9,
+      "ErrorCode": 101,
+      "ErrorType": "西门子错误",
+      "Message": "侧安全门未关好报警",
+      "Solution": "检查侧门状态是否正常，或者可以门屏蔽"
+    },
+    {
+      "RegisterPosition": "Alarm_17_32",
+      "BitPosition": 10,
+      "ErrorCode": 101,
+      "ErrorType": "西门子错误",
+      "Message": "后安全门未关好报警",
+      "Solution": "检查后门状态是否正常，或者可以门屏蔽"
+    },
+    {
+      "RegisterPosition": "Alarm_17_32",
+      "BitPosition": 11,
+      "ErrorCode": 101,
+      "ErrorType": "西门子错误",
+      "Message": "侧安全门未关好报警",
+      "Solution": "检查侧门状态是否正常，或者可以门屏蔽"
+    },
+    {
+      "RegisterPosition": "Alarm_17_32",
+      "BitPosition": 12,
+      "ErrorCode": 101,
+      "ErrorType": "西门子错误",
+      "Message": "后安全门未关好报警",
+      "Solution": "检查后门状态是否正常，或者可以门屏蔽"
+    },
+    {
+      "RegisterPosition": "Alarm_17_32",
+      "BitPosition": 13,
+      "ErrorCode": 101,
+      "ErrorType": "西门子错误",
+      "Message": "侧安全门未关好报警",
+      "Solution": "检查侧门状态是否正常，或者可以门屏蔽"
+    },
+    {
+      "RegisterPosition": "Alarm_17_32",
+      "BitPosition": 14,
+      "ErrorCode": 101,
+      "ErrorType": "西门子错误",
+      "Message": "后安全门未关好报警",
+      "Solution": "检查后门状态是否正常，或者可以门屏蔽"
+    },
+    {
+      "RegisterPosition": "Alarm_17_32",
+      "BitPosition": 15,
+      "ErrorCode": 101,
+      "ErrorType": "西门子错误",
+      "Message": "侧安全门未关好报警",
+      "Solution": "检查侧门状态是否正常，或者可以门屏蔽"
+    }
+
+
+  ]
+]

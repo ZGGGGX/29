@@ -1,0 +1,28 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+
+    <!-- 淡蓝色系资源 -->
+    <SolidColorBrush x:Key="BackgroundGradientStart" Color="#D9EBF7"/>
+    <SolidColorBrush x:Key="BackgroundGradientEnd" Color="#E7F2FD"/>
+    <SolidColorBrush x:Key="CardBackground" Color="#F0F8FF"/>
+    <SolidColorBrush x:Key="CardBackgroundHover" Color="#F5FAFF"/>
+    <SolidColorBrush x:Key="PrimaryBlue" Color="#3C7BB0"/>
+    <SolidColorBrush x:Key="DarkBlue" Color="#1A4972"/>
+    <SolidColorBrush x:Key="LightBlue1" Color="#B7D9F0"/>
+    <SolidColorBrush x:Key="LightBlue2" Color="#DEEDFC"/>
+    <SolidColorBrush x:Key="LightBlue3" Color="#E3F0FF"/>
+    <SolidColorBrush x:Key="LightBlue4" Color="#E9F2FC"/>
+    <SolidColorBrush x:Key="BorderBlue" Color="#90C0E8"/>
+    <SolidColorBrush x:Key="BorderLightBlue" Color="#C6DEFA"/>
+    <SolidColorBrush x:Key="TextBlue" Color="#1F5680"/>
+    <SolidColorBrush x:Key="TextLightBlue" Color="#5082B0"/>
+    
+    <!--POS标定页面-->
+
+    <!--<SolidColorBrush x:Key="CardBackground" Color="#F5FAFF" Opacity="0.85"/>-->
+    <!--<SolidColorBrush x:Key="BorderColor" Color="#C5DCFF"/>-->
+    <SolidColorBrush x:Key="AccentBlue" Color="#3F8AD0"/>
+    <SolidColorBrush x:Key="TextDark" Color="#1D466A"/>
+    <SolidColorBrush x:Key="TextLight" Color="#5880A8"/>
+</ResourceDictionary>

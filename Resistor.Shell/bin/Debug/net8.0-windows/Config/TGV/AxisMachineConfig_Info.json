@@ -1,0 +1,7 @@
+[
+  { "Axis": "X", "MachineCoordMacro": 30128, "SoftLimitMin": -200, "SoftLimitMax": 800 },
+  { "Axis": "Y", "MachineCoordMacro": 30178, "SoftLimitMin": -200, "SoftLimitMax": 600 },
+  { "Axis": "Z", "MachineCoordMacro": 30228, "SoftLimitMin": -100, "SoftLimitMax": 500 },
+  { "Axis": "A", "MachineCoordMacro": 30278, "SoftLimitMin": -360, "SoftLimitMax": 360 },
+  { "Axis": "C", "MachineCoordMacro": 30328, "SoftLimitMin": -360, "SoftLimitMax": 360 }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "Description": "定位相机光源",
+    "HardwareId": 13,
+    "HardwareAddrCode": "1",
+    "DataType": 4,
+    "CurrentValue": 0
+  },
+  {
+    "Description": "采集相机光源",
+    "HardwareId": 14,
+    "HardwareAddrCode": "1",
+    "DataType": 4,
+    "CurrentValue": 0
+  }
+]  

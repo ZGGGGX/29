@@ -1,0 +1,231 @@
+﻿<UserControl x:Class="Resistor.WPF.Views.CNCHelper.Motion.PosCalibrationView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:Resistor.WPF.Views.CNCHelper.Motion"
+             mc:Ignorable="d" 
+             Background="#FFE3F0F8"
+             
+             >
+    <UserControl.Resources>
+        <!-- 淡蓝色系画刷 -->
+        <LinearGradientBrush x:Key="BackgroundGradient" StartPoint="0,0" EndPoint="1,1">
+            <GradientStop Color="#E1F0FF" Offset="0.0"/>
+            <GradientStop Color="#F0F8FF" Offset="1.0"/>
+        </LinearGradientBrush>
+
+        <SolidColorBrush x:Key="CardBackground" Color="#F5FAFF" Opacity="0.85"/>
+        <SolidColorBrush x:Key="BorderColor" Color="#C5DCFF"/>
+        <SolidColorBrush x:Key="AccentBlue" Color="#3F8AD0"/>
+        <SolidColorBrush x:Key="TextDark" Color="#1D466A"/>
+        <SolidColorBrush x:Key="TextLight" Color="#5880A8"/>
+
+        <Style x:Key="StepNumberStyle" TargetType="Border">
+            <Setter Property="Width" Value="32"/>
+            <Setter Property="Height" Value="32"/>
+            <Setter Property="CornerRadius" Value="16"/>
+            <Setter Property="Background" Value="#FFFFFFCC"/>
+            <Setter Property="BorderBrush" Value="{StaticResource BorderColor}"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="HorizontalAlignment" Value="Left"/>
+        </Style>
+
+        <Style x:Key="ManualTagStyle" TargetType="Border">
+            <Setter Property="Background" Value="#FFF5D0"/>
+            <Setter Property="BorderBrush" Value="#FFDF99"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="CornerRadius" Value="20"/>
+            <Setter Property="Padding" Value="8,2,8,2"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+        </Style>
+
+        <Style x:Key="RecordButtonStyle" TargetType="Button">
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="BorderBrush" Value="{StaticResource BorderColor}"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Foreground" Value="{StaticResource AccentBlue}"/>
+            <Setter Property="Padding" Value="16,6"/>
+            <Setter Property="FontWeight" Value="bold"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}"
+                                CornerRadius="20"
+                                Padding="{TemplateBinding Padding}">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="#E6F0FF"/>
+                    <Setter Property="BorderBrush" Value="#7FB0E0"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+        
+          <Style x:Key="ClearButtonStyle" TargetType="Button">
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="Foreground" Value="#FFB1624B"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </UserControl.Resources>
+
+    <Grid Margin="10">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- 标题栏 -->
+        <Border Grid.Row="0" Background="#FFD4E7F2" CornerRadius="10" Margin="0,0,0,10" Padding="10">
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="多工位工具标定向导 · 工位号 = 刀具号" FontSize="22" FontWeight="Bold" Foreground="#FF1A5A7E"/>
+                <TextBlock Text="探针/激光：扫描标准块 → 计算中心 → 刀具坐标 + 相机坐标 → 自动RTCP" Margin="30,0,0,0" VerticalAlignment="Center" Foreground="#FF2C6B8F"/>
+            </StackPanel>
+        </Border>
+
+        <!-- 左侧标定区 -->
+        <Border Grid.Column="0" Grid.Row="1" Background="white" CornerRadius="16" Margin="0,0,10,0" Padding="10">
+            <ScrollViewer VerticalScrollBarVisibility="Auto">
+                <StackPanel>
+                    <!-- 工位与工具选择 -->
+                    <GroupBox Header="1. 选择工位及工具类型" Margin="0,5">
+                        <StackPanel Margin="10">
+                            <WrapPanel Margin="0,0,0,10">
+                                <Label Content="工位号 (T#)" Width="132"/>
+                                <!-- 工位号下拉：绑定到Stations集合，显示StationId -->
+                                <ComboBox Width="80" 
+                                      ItemsSource="{Binding Stations}" 
+                                      DisplayMemberPath="StationId"
+                                      SelectedItem="{Binding SelectedTool}"/>
+                                <Label Content="刀具类型" Margin="20,0,0,0"/>
+                                <!-- 刀具类型下拉：绑定到选中工位的ToolType -->
+                                <ComboBox Width="150" 
+          ItemsSource="{Binding ToolTypeItems}"
+          DisplayMemberPath="Description"
+          SelectedValuePath="Value"
+          SelectedValue="{Binding SelectedTool.ToolType, UpdateSourceTrigger=PropertyChanged}"/>
+                            </WrapPanel>
+                            <!-- 半径输入区：仅当NeedRadius为true时显示 -->
+                            <Border Background="#FFEEF4FA" CornerRadius="12" Padding="8" 
+                                Visibility="{Binding SelectedTool.NeedRadius, Converter={StaticResource BoolToVisibilityConverter}}">
+                                <WrapPanel>
+                                    <Label Content="标准块半径 (mm)" VerticalAlignment="Center"/>
+                                    <TextBox Text="{Binding SelectedTool.StandardBlockRadius, UpdateSourceTrigger=PropertyChanged}" 
+                                         Width="100" Margin="10,0"/>
+                                    <TextBlock Text="※ 探针/激光扫描标准块需要半径值" VerticalAlignment="Center" Foreground="#FF666666" FontSize="12"/>
+                                </WrapPanel>
+                            </Border>
+                            <!-- 打印头提示 -->
+                            <Border Background="#FFEEF4FA" CornerRadius="12" Padding="8" 
+                                Visibility="{Binding SelectedTool.NeedRadius, Converter={StaticResource BoolToVisibilityConverter}, ConverterParameter=true}">
+                                <TextBlock Text="🔹 打印头标定无需半径，可直接获取接触点或视觉定位。" FontSize="12"/>
+                            </Border>
+                        </StackPanel>
+                    </GroupBox>
+
+                    <!-- 标定执行 -->
+                    <GroupBox Header="2. 执行标定 &amp; 计算补偿" Margin="0,10">
+                        <StackPanel Margin="10">
+                            <WrapPanel Margin="0,0,0,10">
+                                <Button Content="执行标定程序 (十字/扫描/探测)" Width="200" Height="30" 
+                                    Background="#FF2780A8" Foreground="White" 
+                                    Command="{Binding 执行标定程序Command}"/>
+
+                                <Button Content="移动刀具至标定中心点" Width="200" Height="30" 
+    Background="#FF2780A8" Foreground="White" 
+    Command="{Binding 执行标定程序Command}"/>
+                            </WrapPanel>
+
+                            <!-- 标定中心点显示 -->
+                            <Border Background="#FFFFF0CC" CornerRadius="12" Padding="8" Margin="0,5">
+                                <Grid>
+                                    <Grid.ColumnDefinitions>    
+                                        <ColumnDefinition Width="Auto"/>
+                                        <ColumnDefinition Width="*"/>
+                                    </Grid.ColumnDefinitions>
+                                    <TextBlock Text="🎯 标定中心点:" FontWeight="Bold" Margin="0,0,10,0"/>
+                                    <TextBlock Grid.Column="1" Text="{Binding SelectedTool.CalibCenterDisplay}"/>
+                                </Grid>
+                            </Border>
+
+                            <!-- 刀具坐标区域 -->
+                            <Border Background="#FFEEF4FA" CornerRadius="12" Padding="8" Margin="0,5">
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="Auto"/>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="Auto"/>
+                                        <ColumnDefinition Width="Auto"/>
+                                    </Grid.ColumnDefinitions>
+                                    <TextBlock Text="📌 刀具记录点:" FontWeight="Bold" Margin="0,0,10,0"/>
+                                    <TextBlock Grid.Column="1" Text="{Binding SelectedTool.ToolFinalDisplay}"/>
+                                    <Button Grid.Column="2" Content="刷新读取" Width="80" Command="{Binding 获取刀具PosCommand}"/>
+                                    <Button Grid.Column="3" Content="记录" Width="80" Command="{Binding 记录刀具PosCommand}"/>
+                                </Grid>
+                            </Border>
+
+                            <!-- 相机坐标区域 -->
+                            <Border Background="#FFEEF4FA" CornerRadius="12" Padding="8" Margin="0,5">
+                                <Grid>
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="Auto"/>
+                                        <RowDefinition Height="Auto"/>
+                                    </Grid.RowDefinitions>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="Auto"/>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="Auto"/>
+                                        <ColumnDefinition Width="Auto"/>
+                                    </Grid.ColumnDefinitions>
+                                    <TextBlock Grid.Row="0" Grid.ColumnSpan="4" Text="请把相机移动至标定中心点并记录位置" Margin="0,0,0,5"/>
+                                    <TextBlock Grid.Row="1" Text="📷 相机记录点:" FontWeight="Bold" Margin="0,0,10,0"/>
+                                    <TextBlock Grid.Row="1" Grid.Column="1" Text="{Binding SelectedTool.CameraCenterDisplay}"/>
+                                    <Button Grid.Row="1" Grid.Column="2" Content="刷新读取" Width="80" Command="{Binding 获取相机PosCommand}"/>
+                                    <Button Grid.Row="1" Grid.Column="3" Content="记录" Width="80" Command="{Binding 记录相机PosCommand}"/>
+                                </Grid>
+                            </Border>
+
+                            <WrapPanel Margin="0,10">
+                                <Button Content="计算补偿值 (差值)" Width="150" Height="30" 
+                                    Background="#FF2A7F62" Foreground="White" 
+                                    Command="{Binding 计算补偿值Command}"/>
+                            </WrapPanel>
+                        </StackPanel>
+                    </GroupBox>
+
+
+                    <!-- 日志区 -->
+                    <GroupBox Header="操作日志" Margin="0,10">
+                        <ListBox x:Name="listLog" Height="200" Background="#FF10242E" Foreground="#FFCDEEFE" FontFamily="Consolas" FontSize="12"/>
+                    </GroupBox>
+                    <GroupBox Header="标定原理说明" Margin="0,10">
+                        <StackPanel Margin="5">
+                            <TextBlock TextWrapping="Wrap">• 每个工位独立标定，工位号即刀具号。</TextBlock>
+                            <TextBlock TextWrapping="Wrap" Margin="0,5,0,0">• 探针/激光：执行扫描程序 → 获得标准块中心点 → 记录刀具当前位置 → 相机移至中心并记录 → 补偿值 = 刀具坐标 - 相机中心坐标</TextBlock>
+                            <TextBlock TextWrapping="Wrap" Margin="0,5,0,0">• 打印头：直接接触或视觉定位，无需半径，同样做差值。</TextBlock>
+                            <TextBlock TextWrapping="Wrap" Margin="0,5,0,0">• 补偿值存入RTCP表，换刀后自动调用，实现一键对刀。</TextBlock>
+                        </StackPanel>
+                    </GroupBox>
+
+                </StackPanel>
+            </ScrollViewer>
+
+        </Border>
+
+    </Grid>
+</UserControl>

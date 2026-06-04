@@ -1,0 +1,20 @@
+﻿CEPCSYS.WPF
+1.0.0.0
+
+library
+C#
+.cs
+C:\Users\27504\Desktop\TGV项目\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.WPF\obj\Debug\net8.0-windows\
+CEPCSYS.WPF
+none
+false
+TRACE;DEBUG;NET;NET8_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
+
+611515961434
+
+128223454401
+287579909154
+Resources\AllResources.xaml;Resources\DataTemplates\TemplateSelectors.xaml;Resources\DataTemplates\Templates\AerosolGasFluidDataTemplate.xaml;Resources\DataTemplates\Templates\CameraInfoDataTemplate.xaml;Resources\DataTemplates\Templates\DoorInfoDataTemplate.xaml;Resources\DataTemplates\Templates\WorkStationDataTemplate.xaml;Resources\Styles\Controls\BorderStyles.xaml;Resources\Styles\Controls\ButtonStyles.xaml;Resources\Styles\Controls\RadioButtonStyles.xaml;Resources\Styles\Controls\ScrollViewerStyles.xaml;Resources\Styles\Controls\SliderStyles.xaml;Resources\Styles\Controls\TableControlStyles.xaml;Resources\Styles\Controls\TableItemStyles.xaml;Resources\Styles\Controls\TextBlockStyles.xaml;Resources\Styles\Controls\TextBoxStyles.xaml;Resources\Styles\Controls\ToggleButtonStyles.xaml;Resources\Styles\Core\Brushes.xaml;Resources\Styles\Core\Colors.xaml;Resources\Styles\Core\Converters.xaml;Resources\Styles\Core\Fonts.xaml;Resources\Styles\Templates\DataGridTemplates.xaml;Resources\Styles\Templates\GroupBoxTemplates.xaml;Resources\Styles\Templates\ScrollViewerTemplates.xaml;Resources\Styles\Templates\TreeViewTemplates.xaml;Views\Admin\InputDialogView.xaml;Views\Admin\LoginDialogView.xaml;Views\CleanStation\CleanStationView.xaml;Views\CNCHelper\CNCFileManageView.xaml;Views\CNCHelper\CNCHelperView.xaml;Views\CNCHelper\Motion\CoordinateControlView.xaml;Views\CNCHelper\Motion\MotionView.xaml;Views\CNCHelper\Motion\PosCalibrationView.xaml;Views\CNCHelper\Motion\QuickMoveView.xaml;Views\CNCHelper\RtcpView.xaml;Views\Core\ExternalEquipmentView.xaml;Views\Core\IndexView.xaml;Views\Core\ProcessView.xaml;Views\FaultManagement\FaultManagementView.xaml;Views\Parameter\ParameterView.xaml;Views\Sprinkler\Aerosol\AerosolView.xaml;Views\Sprinkler\DirectWriting\DirectWritingView.xaml;Views\Sprinkler\ElectroFluid\ElectroFluidView.xaml;Views\Sprinkler\Inkjet\InkjetView.xaml;Views\Sprinkler\LaserRanger\LaserRangerMonitorView.xaml;Views\Sprinkler\LaserRanger\LaserRangerView.xaml;Views\Sprinkler\LaserRanger\NCEditor.xaml;Views\Sprinkler\NIR\NIRView.xaml;Views\Sprinkler\PiezoValve\PiezoValveView.xaml;Views\Sprinkler\Probe\ProbeView.xaml;Views\Sprinkler\SprinklerManagementView.xaml;Views\Sprinkler\UnActive\UnActiveView.xaml;Views\Sprinkler\UV\UVView.xaml;Views\Sprinkler\WorkHeadRecipeInfo\RecipeManagementView.xaml;Views\Sprinkler\WorkHeadRecipeInfo\RecipeSaveView.xaml;Views\Visions\Cameras\DynamicCameraView.xaml;Views\Visions\Cameras\SettingDialog.xaml;Views\Visions\CollectionCameraView.xaml;Views\Visions\ObservationCameraView.xaml;Views\Visions\PointMeasureView.xaml;Views\Visions\ROIMeasureView.xaml;Views\Visions\VisionMonitorWallView.xaml;
+
+False
+

@@ -1,0 +1,168 @@
+ [
+    {
+      "HeadName": "直写打印头",
+      "新卷布厚度": {
+        "Description": "新卷布厚度",
+         
+        "HardwareAddrCode": "DB10.DBD0.0",
+        "DataType": 6,
+        "CurrentValue": 72.8
+      },
+      "步单层厚度": {
+        "Description": "步单层厚度",
+         
+        "HardwareAddrCode": "DB10.DBD4.0",
+        "DataType": 6,
+        "CurrentValue": 0.1
+      },
+      "设定步长": {
+        "Description": "步长",
+         
+        "HardwareAddrCode": "DB10.DBD8.0",
+        "DataType": 6,
+        "CurrentValue": 30.0
+      },
+      "设定清洗时间": {
+        "Description": "清洗时间",
+         
+        "HardwareAddrCode": "DB10.DBD12.0",
+        "DataType": 5,
+        "CurrentValue": 5
+      },
+      "清洗启动": {
+        "Description": "清洗启动",
+         
+        "HardwareAddrCode": "DB10.DBX16.0",
+        "DataType": 0,
+        "CurrentValue": false
+      },
+      "实时位置": {
+        "Description": "实时位置",
+         
+        "HardwareAddrCode": "DB12.DBD24.0",
+        "DataType": 6,
+        "CurrentValue": 0.0
+      },
+      "实时速度": {
+        "Description": "实时速度",
+         
+        "HardwareAddrCode": "DB12.DBD28.0",
+        "DataType": 6,
+        "CurrentValue": 0.0
+      },
+      "准备就绪": {
+        "Description": "准备就绪",
+         
+        "HardwareAddrCode": "DB12.DBX32.0",
+        "DataType": 0,
+        "CurrentValue": false
+      },
+      "故障": {
+        "Description": "故障",
+         
+        "HardwareAddrCode": "DB12.DBX32.1",
+        "DataType": 0,
+        "CurrentValue": false
+      },
+      "运行中": {
+        "Description": "运行中",
+         
+        "HardwareAddrCode": "DB12.DBX32.2",
+        "DataType": 0,
+        "CurrentValue": false
+      }
+    },
+    {
+      "HeadName": "压电阀打印头",
+      "新卷布厚度": {
+        "Description": "新卷布厚度",
+         
+        "HardwareAddrCode": "DB10.DBD18.0",
+        "DataType": 6,
+        "CurrentValue": 72.8
+      },
+      "步单层厚度": {
+        "Description": "步单层厚度",
+         
+        "HardwareAddrCode": "DB10.DBD22.0",
+        "DataType": 6,
+        "CurrentValue": 0.1
+      },
+      "设定步长": {
+        "Description": "步长",
+         
+        "HardwareAddrCode": "DB10.DBD26.0",
+        "DataType": 6,
+        "CurrentValue": 30.0
+      },
+      "设定清洗时间": {
+        "Description": "清洗时间",
+         
+        "HardwareAddrCode": "DB10.DBD30.0",
+        "DataType": 5,
+        "CurrentValue": 5
+      },
+      "清洗启动": {
+        "Description": "清洗启动",
+         
+        "HardwareAddrCode": "DB10.DBX34.0",
+        "DataType": 0,
+        "CurrentValue": false
+      },
+      "实时位置": {
+        "Description": "实时位置",
+         
+        "HardwareAddrCode": "DB12.DBD34.0",
+        "DataType": 6,
+        "CurrentValue": 0.0
+      },
+      "实时速度": {
+        "Description": "实时速度",
+         
+        "HardwareAddrCode": "DB12.DBD38.0",
+        "DataType": 6,
+        "CurrentValue": 0.0
+      },
+      "准备就绪": {
+        "Description": "准备就绪",
+         
+        "HardwareAddrCode": "DB12.DBX42.0",
+        "DataType": 0,
+        "CurrentValue": false
+      },
+      "故障": {
+        "Description": "故障",
+         
+        "HardwareAddrCode": "DB12.DBX42.1",
+        "DataType": 0,
+        "CurrentValue": false
+      },
+      "运行中": {
+        "Description": "运行中",
+         
+        "HardwareAddrCode": "DB12.DBX42.2",
+        "DataType": 0,
+        "CurrentValue": false
+      }
+    },
+    {
+      "HeadName": "喷墨打印头",
+      "新卷布厚度": null,
+      "步单层厚度": null,
+      "设定步长": null,
+      "设定清洗时间": null,
+      "清洗启动": {
+        "Description": "清洗启动",
+         
+        "HardwareAddrCode": "DB12.DBX42.2",
+        "DataType": 0,
+        "CurrentValue": false
+      },
+      "实时位置": null,
+      "实时速度": null,
+      "准备就绪": null,
+      "故障": null,
+      "运行中": null
+    }
+  ]
+ 

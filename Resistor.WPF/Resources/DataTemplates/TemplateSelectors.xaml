@@ -1,0 +1,28 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" 
+                    xmlns:selectors="clr-namespace:Resistor.WPF.Resources.DataTemplates.Selectors">
+
+    <!-- 第一步：先合并包含目标模板的字典（关键！必须在 TemplateSelector 之前） -->
+    <ResourceDictionary.MergedDictionaries>
+        <!-- 引用包含 ZXYDFCleanInfoMonitor、PMCleanInfoMonitor 的字典 -->
+        <ResourceDictionary Source="pack://application:,,,/Resistor.WPF;component/Resources/DataTemplates/Templates/CleanInfoDataTemplate.xaml"/>
+        <ResourceDictionary Source="pack://application:,,,/Resistor.WPF;component/Resources/DataTemplates/Templates/DoorInfoDataTemplate.xaml"/>
+
+    </ResourceDictionary.MergedDictionaries>
+
+    <selectors:CleanManageTemplateSelector x:Key="CleanManageSelector"/>
+
+    <selectors:CleanMonitorTemplateSelector x:Key="CleanMonitorSelector"
+                                                  ZXYDFTemplate="{StaticResource  ZXYDFCleanInfoMonitor}"
+                                            PMTemplate="{StaticResource  PMCleanInfoMonitor}"/>
+    <!--<selectors:StationSwitchBtnTemplateSelector x:Key="StationSwitchBtnSelector"
+                                               YLJTemplate="{StaticResource  Station111Template}"
+                                         NormalTemplate="{StaticResource  StationUpDownTemplate}"/>-->
+    <selectors:CleanManageTemplateSelector x:Key="CleanDeviceManageSelector" 
+              ZXYDFTemplate="{StaticResource ZXYDFClean}" 
+              PMTemplate="{StaticResource PMClean}"/>
+
+    <selectors:DoorTemplateSelector x:Key="DoorSelector" 
+            FrontLockTemplate="{StaticResource FrontDoorLockTemplate}"
+            LockTemplate="{StaticResource DoorLockTemplate}"/>
+</ResourceDictionary>

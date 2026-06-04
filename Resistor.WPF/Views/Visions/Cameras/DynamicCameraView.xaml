@@ -1,0 +1,212 @@
+﻿<UserControl x:Class="Resistor.WPF.Views.Visions.Cameras.DynamicCameraView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:Resistor.WPF.Views.Visions.Cameras"
+             xmlns:prism="http://prismlibrary.com/" 
+             xmlns:i="http://schemas.microsoft.com/xaml/behaviors"
+             mc:Ignorable="d" 
+             Background="White"
+             d:DesignHeight="450" d:DesignWidth="800"
+              xmlns:toggleBtn="clr-namespace:Resistor.WPF.Resources.Extensions" 
+              xmlns:resources="clr-namespace:Resistor.WPF.Resources"
+            >
+    <!--<i:Interaction.Triggers>
+        <i:EventTrigger EventName="MouseDoubleClick">
+            <prism:InvokeCommandAction Command="{Binding ToggleFullScreenCommand}"/>
+        </i:EventTrigger>
+    </i:Interaction.Triggers>-->
+    <UserControl.Resources>
+
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <!--<ResourceDictionary Source="pack://application:,,,/Resistor.WPF;component/Resources/AllResources.xaml"/>-->
+                <!--<x:Static Member="resources:SharedResources.Instance"/>-->
+            </ResourceDictionary.MergedDictionaries>
+
+
+            <!-- 缩放转换器 -->
+            <TransformGroup x:Key="ImageTransformGroup">
+                <ScaleTransform x:Name="ImgScaleTransform" ScaleX="1" ScaleY="1"/>
+                <TranslateTransform x:Name="ImgTranslateTransform" X="0" Y="0"/>
+            </TransformGroup>
+        </ResourceDictionary>
+    </UserControl.Resources>
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto"/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+
+        <!--名称、序列号、连接、断开、采集-->
+        <Grid Grid.Row="0">
+            <WrapPanel  >
+                <TextBlock Text="{Binding CurCamera.CameraName}" FontSize="25"  Margin="15,5,0,0" Width="120"></TextBlock>
+                <Rectangle Width="1" Height="40" VerticalAlignment="Center" Fill="#D9DBDF" />
+                <Button Content="连接相机"   Margin="5,0,5,0" 
+            Style="{StaticResource iconTextButtonStyle1}" Tag="&#xe602;"
+            Command="{Binding ConnectCommand}"   Width="130"/>
+
+                <Rectangle Width="1" Height="40" VerticalAlignment="Center" Fill="#D9DBDF" />
+                <Button Content="关闭相机"   Margin="5,0,5,0" 
+            Style="{StaticResource iconTextButtonStyle1}" Tag="&#xe687;"
+            Command="{Binding DisconnectCommand}"   Width="130"/>
+
+                <Rectangle Width="1" Height="40" VerticalAlignment="Center" Fill="#D9DBDF" />
+                <Button Content="开始采集"  Margin="5,0,5,0" Tag="&#xe602;" Style="{StaticResource iconTextButtonStyle1}" 
+                            Command="{Binding StartGrabCommand}"  Width="130"/>
+                <Rectangle Width="1" Height="40" VerticalAlignment="Center" Fill="#D9DBDF" />
+                <Button Content="停止采集"   Margin="5,0,5,0" 
+                            Style="{StaticResource iconTextButtonStyle1}" Tag="&#xe687;"
+                            Command="{Binding StopGrabCommand}"   Width="130"/>
+                <Rectangle Width="1" Height="40" VerticalAlignment="Center" Fill="#D9DBDF" />
+                <ToggleButton  Visibility="{Binding Is全屏SwitchVisiable ,Converter={StaticResource BoolToVisibilityConverter}}" Height="35"  Width="110"  Style="{StaticResource TextToggleButton}"   
+  Command="{Binding DataContext.ToggleFullScreenCommand, RelativeSource={RelativeSource AncestorType=UserControl}}" 
+  IsChecked="{Binding DataContext.IsFullScreenSwitch,Mode=TwoWay}"
+ toggleBtn:ToggleButtonExtensions.CheckedText="全屏开"
+toggleBtn:ToggleButtonExtensions.UncheckedText="全屏关"/>
+                
+                <!-- 状态显示 --> 
+                <TextBlock Text="{Binding StatusText}"  FontSize="23" 
+            VerticalAlignment="Center" 
+            Margin="20,0"
+            Foreground="#FF0000"/>
+                
+            </WrapPanel>
+        </Grid>
+
+        
+        <!--动态区域 -->
+
+        <Grid Grid.Row="1" >
+            <!--<Grid.ColumnDefinitions>
+                <ColumnDefinition Width="200"/>
+                <ColumnDefinition Width="auto"/>
+            </Grid.ColumnDefinitions>-->
+
+            <!-- 右侧：图像显示区域（支持缩放） -->
+            <Grid Name="MainDisplayGrid" >
+
+
+                <Image x:Name="PlaceholderImage"
+                               
+                               Stretch="Uniform"
+                               Visibility="{Binding CurCamera.IsConnected, Converter={StaticResource InverseBooleanToVisibilityConverter}}">
+                    <Image.Source>
+                        <MultiBinding Converter="{StaticResource CameraImageMultiConverter}">
+                            <Binding Path="CurrentFrame" />
+                            <Binding Path="CurCamera.CameraName" />
+                        </MultiBinding>
+                    </Image.Source>
+                </Image>
+                <!-- 图像显示容器 -->
+                <Border Name="DisplayAreaBorder" 
+                        BorderThickness="0.5" 
+                        BorderBrush="#D9DBDF"
+                        ClipToBounds="True"
+                        >
+
+                    <!-- 1. 相机未连接时显示的占位图片（每个相机不同） -->
+                 
+                    <!-- 可缩放的画布 -->
+                    <!--<Canvas Name="ImageCanvas" Width="1200" Height="800" >
+                        --><!-- 缩放和拖动的图像 --><!--
+                        <Image x:Name="DisplayImage" 
+                               HorizontalAlignment="Stretch" VerticalAlignment="Stretch"
+                               Source="{Binding CurrentFrame}"
+                               RenderTransformOrigin="0.5,0.5"
+                               RenderTransform="{StaticResource ImageTransformGroup}"
+                               MouseLeftButtonDown="DisplayImage_MouseLeftButtonDown"
+                               MouseMove="DisplayImage_MouseMove"
+                               MouseLeftButtonUp="DisplayImage_MouseLeftButtonUp">
+                            <Image.Effect>
+                                <DropShadowEffect ShadowDepth="0" BlurRadius="10" Opacity="0.3"/>
+                            </Image.Effect>
+                        </Image>
+                    </Canvas>-->
+                    <Viewbox Stretch="Uniform">
+                    <Canvas Name="ImageCanvas" 
+                Width="{Binding CurrentFrame.PixelWidth}" 
+                Height="{Binding CurrentFrame.PixelHeight}">
+                        <Image x:Name="DisplayImage" 
+                   Width="{Binding CurrentFrame.PixelWidth}"
+                   Height="{Binding CurrentFrame.PixelHeight}"
+                   Source="{Binding CurrentFrame}"
+                   RenderTransformOrigin="0.5,0.5"
+                   RenderTransform="{StaticResource ImageTransformGroup}">
+                        </Image>
+                            
+                        </Canvas>
+                    </Viewbox>
+                </Border>
+
+                <!-- 十字线叠加层 -->
+                <Canvas Visibility="{Binding Is十字线Visible, Converter={StaticResource BoolToVisibilityConverter}}">
+                    <!-- 水平线 -->
+                    <Line Name="HorizontalLine" 
+                          X1="0" 
+                          Y1="{Binding ActualHeight, ElementName=DisplayAreaBorder, Converter={StaticResource HalfConverter}}"
+                          X2="1100" 
+                          Y2="{Binding ActualHeight, ElementName=DisplayAreaBorder, Converter={StaticResource HalfConverter}}"
+                          Stroke="Red" StrokeThickness="1"/>
+
+                    <!-- 垂直线 -->
+                    <Line Name="VerticalLine" 
+                          X1="731" 
+                          Y1="0"  
+                          X2="731" 
+                          Y2="{Binding ActualHeight, ElementName=DisplayAreaBorder}"
+                          Stroke="Red" StrokeThickness="1"/>
+                </Canvas>
+            </Grid>
+            <!-- 浮动工具栏（浮在图像上方） -->
+            <Border 
+                    CornerRadius="5"
+                    Margin="5"
+                    VerticalAlignment="Top"
+                    HorizontalAlignment="Left"
+                    Opacity="0.9"
+                    Panel.ZIndex="1000">
+                <Border.Effect>
+                    <DropShadowEffect ShadowDepth="2" BlurRadius="10" Opacity="0.3"/>
+                </Border.Effect>
+
+                <StackPanel Orientation="Vertical" Margin="10">
+                    <!-- 工具栏标题 -->
+                    <!--<TextBlock Text="动态工具栏" 
+                               FontSize="16" 
+                               FontWeight="Bold"
+                               Margin="0,0,0,5"
+                               Foreground="#333"/>-->
+
+                    <!-- 动态命令按钮 -->
+                    <ItemsControl ItemsSource="{Binding DynamicCommands}">
+                        <ItemsControl.ItemsPanel>
+                            <ItemsPanelTemplate>
+                                <WrapPanel
+                                           HorizontalAlignment="Left"
+                                           VerticalAlignment="Top"/>
+                            </ItemsPanelTemplate>
+                        </ItemsControl.ItemsPanel>
+
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <ContentControl Content="{Binding}">
+                                    <ContentControl.ContentTemplate>
+                                        <DataTemplate>
+                                            <ContentPresenter 
+                                                Content="{Binding Converter={StaticResource ButtonTypeToControlConverter}}"/>
+                                        </DataTemplate>
+                                    </ContentControl.ContentTemplate>
+                                </ContentControl>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                </StackPanel>
+            </Border>
+        </Grid>
+   
+        
+    </Grid>
+    </UserControl>

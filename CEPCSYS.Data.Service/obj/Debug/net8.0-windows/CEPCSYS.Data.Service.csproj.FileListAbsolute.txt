@@ -1,0 +1,119 @@
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.Data.Service.deps.json
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.Data.Service.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.Data.Service.pdb
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.Data.Core.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.Data.Core.pdb
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.pdb
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.csproj.AssemblyReference.cache
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.AssemblyInfoInputs.cache
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.AssemblyInfo.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.csproj.CoreCompileInputs.cache
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS..6EEBA151.Up2Date
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\refint\CEPCSYS.Data.Service.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.pdb
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\ref\CEPCSYS.Data.Service.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.Data.Service.deps.json
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.Data.Service.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.Data.Service.pdb
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.Data.Core.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.Data.Core.pdb
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.pdb
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.csproj.AssemblyReference.cache
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.AssemblyInfoInputs.cache
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.AssemblyInfo.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.csproj.CoreCompileInputs.cache
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS..6EEBA151.Up2Date
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\refint\CEPCSYS.Data.Service.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.pdb
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\ref\CEPCSYS.Data.Service.dll
+C:\Users\27504\Desktop\TGV项目\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.Data.Service.deps.json
+C:\Users\27504\Desktop\TGV项目\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.Data.Service.dll
+C:\Users\27504\Desktop\TGV项目\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.Data.Service.pdb
+C:\Users\27504\Desktop\TGV项目\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.Data.Core.dll
+C:\Users\27504\Desktop\TGV项目\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.dll
+C:\Users\27504\Desktop\TGV项目\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.Data.Core.pdb
+C:\Users\27504\Desktop\TGV项目\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.pdb
+C:\Users\27504\Desktop\TGV项目\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.csproj.AssemblyReference.cache
+C:\Users\27504\Desktop\TGV项目\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\27504\Desktop\TGV项目\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.AssemblyInfoInputs.cache
+C:\Users\27504\Desktop\TGV项目\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.AssemblyInfo.cs
+C:\Users\27504\Desktop\TGV项目\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.csproj.CoreCompileInputs.cache
+C:\Users\27504\Desktop\TGV项目\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS..6EEBA151.Up2Date
+C:\Users\27504\Desktop\TGV项目\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.dll
+C:\Users\27504\Desktop\TGV项目\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\refint\CEPCSYS.Data.Service.dll
+C:\Users\27504\Desktop\TGV项目\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.pdb
+C:\Users\27504\Desktop\TGV项目\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\ref\CEPCSYS.Data.Service.dll
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.Data.Service.deps.json
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.Data.Service.dll
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.Data.Service.pdb
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.Data.Core.dll
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.dll
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.Data.Core.pdb
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.pdb
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.csproj.AssemblyReference.cache
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.AssemblyInfoInputs.cache
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.AssemblyInfo.cs
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.csproj.CoreCompileInputs.cache
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS..6EEBA151.Up2Date
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.dll
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\refint\CEPCSYS.Data.Service.dll
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.pdb
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\ref\CEPCSYS.Data.Service.dll
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.Data.Service.deps.json
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.Data.Service.dll
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.Data.Service.pdb
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.Data.Core.dll
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.dll
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.Data.Core.pdb
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.pdb
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.AssemblyInfo.cs
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS..6EEBA151.Up2Date
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.dll
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\refint\CEPCSYS.Data.Service.dll
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.pdb
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\ref\CEPCSYS.Data.Service.dll
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.Data.Service.deps.json
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.Data.Service.dll
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.Data.Service.pdb
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.Data.Core.dll
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.dll
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.Data.Core.pdb
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.pdb
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.AssemblyInfo.cs
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS..6EEBA151.Up2Date
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.dll
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\refint\CEPCSYS.Data.Service.dll
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.pdb
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\ref\CEPCSYS.Data.Service.dll
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.Data.Service.deps.json
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.Data.Service.dll
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.Data.Service.pdb
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.Data.Core.dll
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.dll
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.Data.Core.pdb
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Data.Service\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.pdb
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.csproj.AssemblyReference.cache
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.AssemblyInfoInputs.cache
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.AssemblyInfo.cs
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.csproj.CoreCompileInputs.cache
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS..6EEBA151.Up2Date
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.dll
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\refint\CEPCSYS.Data.Service.dll
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\CEPCSYS.Data.Service.pdb
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Data.Service\obj\Debug\net8.0-windows\ref\CEPCSYS.Data.Service.dll

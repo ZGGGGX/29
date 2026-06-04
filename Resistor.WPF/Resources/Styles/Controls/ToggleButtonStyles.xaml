@@ -1,0 +1,198 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" 
+                    xmlns:toggleBtn="clr-namespace:Resistor.WPF.Resources.Extensions">
+    <ResourceDictionary.MergedDictionaries>
+
+        <ResourceDictionary Source="pack://application:,,,/Resistor.WPF;component/Resources/Styles/Core/Fonts.xaml"/>
+        <ResourceDictionary Source="pack://application:,,,/Resistor.WPF;component/Resources/Styles/Core/Converters.xaml"/>
+    </ResourceDictionary.MergedDictionaries>
+    <Style x:Key="toggleButton" TargetType="ToggleButton">
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="ToggleButton">
+                    <Grid>
+                        <Border x:Name="Border" Background="#C2D1FC" CornerRadius="13" Width="50" Height="26" VerticalAlignment="Center" HorizontalAlignment="Center"/>
+                        <Ellipse x:Name="Ellipse" Fill="#fbfbfb" Height="24" Width="24" Margin="25 0 0 0" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+                    </Grid>
+
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsChecked" Value="False">
+                            <Trigger.EnterActions>
+                                <BeginStoryboard>
+                                    <Storyboard>
+                                        <ColorAnimation Storyboard.TargetName="Border" Storyboard.TargetProperty="(Border.Background).(SolidColorBrush.Color)"
+                                              To="#C2D1FC" Duration="0:0:0.2"/>
+                                        <ThicknessAnimation Storyboard.TargetName="Ellipse" Storyboard.TargetProperty="Margin"
+                                                  To="1 0 0 0" Duration="0:0:0.2"/>
+                                    </Storyboard>
+                                </BeginStoryboard>
+                            </Trigger.EnterActions>
+
+                            <Trigger.ExitActions>
+                                <BeginStoryboard>
+                                    <Storyboard>
+                                        <ColorAnimation Storyboard.TargetName="Border" Storyboard.TargetProperty="(Border.Background).(SolidColorBrush.Color)"
+                                              To="Green" Duration="0:0:0.2"/>
+                                        <ThicknessAnimation Storyboard.TargetName="Ellipse" Storyboard.TargetProperty="Margin"
+                                                  To="25 0 0 0" Duration="0:0:0.2"/>
+                                    </Storyboard>
+                                </BeginStoryboard>
+                            </Trigger.ExitActions>
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+    <!--相机 动态 文本togglebutton-->
+    <Style x:Key="TextToggleButton" TargetType="ToggleButton">
+        <Setter Property="CommandParameter" Value="{Binding IsChecked, RelativeSource={RelativeSource Self}}"/>
+        <Setter Property="Template">
+
+            <Setter.Value>
+                <ControlTemplate TargetType="ToggleButton">
+                    <!-- 整体容器 -->
+                    <Grid>
+                        <!-- 背景轨道 -->
+                        <Border x:Name="Border" 
+                          Background="#C2D1FC" 
+                          CornerRadius="{TemplateBinding Height, Converter={StaticResource ToggleBtnHalfConverter}}"
+                          HorizontalAlignment="Stretch"
+                          VerticalAlignment="Stretch">
+
+                            <!-- 固定的中心文本 -->
+                            <TextBlock x:Name="CenterText"
+                                 Foreground="White"
+                                 FontWeight="Bold"
+                                 HorizontalAlignment="Center"
+                                 VerticalAlignment="Center"
+                                 FontSize="{TemplateBinding Height, Converter={StaticResource FontSizeConverter}}">
+                          <!-- 初始文本绑定 -->
+                                <TextBlock.Text>
+                                    <MultiBinding Converter="{StaticResource ToggleTextBindingConverter}">
+                                        <Binding RelativeSource="{RelativeSource TemplatedParent}" 
+                                           Path="IsChecked"/>
+                                        <Binding RelativeSource="{RelativeSource TemplatedParent}" 
+                                           Path="(toggleBtn:ToggleButtonExtensions.UncheckedText)"
+                                           FallbackValue="关"/>
+                                        <Binding RelativeSource="{RelativeSource TemplatedParent}" 
+                                           Path="(toggleBtn:ToggleButtonExtensions.CheckedText)"
+                                           FallbackValue="开"/>
+                                    </MultiBinding>
+                                </TextBlock.Text>
+                            </TextBlock>
+                        </Border>
+
+                        <!-- 滑动圆点 -->
+                        <Ellipse x:Name="Ellipse" 
+                           Fill="#FFFFFF" 
+                           HorizontalAlignment="Left" 
+                           VerticalAlignment="Center"
+                           Opacity="0.9">
+                            <!-- 圆点大小为高度的80% -->
+                            <Ellipse.Height>
+                                <Binding RelativeSource="{RelativeSource TemplatedParent}" 
+                                   Path="Height"
+                                   Converter="{StaticResource PercentConverter}"
+                                   ConverterParameter="0.8"/>
+                            </Ellipse.Height>
+                            <Ellipse.Width>
+                                <Binding RelativeSource="{RelativeSource TemplatedParent}" 
+                                   Path="Height"
+                                   Converter="{StaticResource PercentConverter}"
+                                   ConverterParameter="0.8"/>
+                            </Ellipse.Width>
+
+                            <Ellipse.Effect>
+                                <DropShadowEffect ShadowDepth="1" Opacity="0.3"/>
+                            </Ellipse.Effect>
+                        </Ellipse>
+                    </Grid>
+
+                    <ControlTemplate.Triggers>
+                        <!-- ========== 关闭状态 (False) ========== -->
+                        <Trigger Property="IsChecked" Value="False">
+                            <Setter TargetName="Border" Property="Background" Value="#C2D1FC"/>
+                            <Setter TargetName="Ellipse" Property="HorizontalAlignment" Value="Left"/>
+
+
+                            <!-- 动态计算左侧边距 -->
+                            <Setter TargetName="Ellipse" Property="Margin">
+                                <Setter.Value>
+                                    <MultiBinding Converter="{StaticResource DynamicMarginConverter}">
+                                        <Binding RelativeSource="{RelativeSource TemplatedParent}" Path="Height"/>
+                                        <Binding Source="Left"/>
+                                    </MultiBinding>
+                                </Setter.Value>
+                            </Setter>
+
+                            <!-- 文本通过 Setter 设置 -->
+                            <Setter TargetName="CenterText" Property="Text">
+                                <Setter.Value>
+                                    <Binding RelativeSource="{RelativeSource TemplatedParent}" 
+                                       Path="(toggleBtn:ToggleButtonExtensions.UncheckedText)"
+                                       FallbackValue="关"/>
+                                </Setter.Value>
+                            </Setter>
+
+                            <!-- 进入关闭状态时的动画 -->
+                            <Trigger.EnterActions>
+                                <BeginStoryboard>
+                                    <Storyboard>
+                                        <ColorAnimation Storyboard.TargetName="Border" 
+                                         Storyboard.TargetProperty="(Border.Background).(SolidColorBrush.Color)"
+                                         To="#C2D1FC" Duration="0:0:0.2"/>
+                                    </Storyboard>
+                                </BeginStoryboard>
+                            </Trigger.EnterActions>
+                        </Trigger>
+
+                        <!-- ========== 开启状态 (True) ========== -->
+                        <Trigger Property="IsChecked" Value="True">
+                            <Setter TargetName="Border" Property="Background" Value="#4CAF50"/>
+                            <Setter TargetName="Ellipse" Property="HorizontalAlignment" Value="Right"/>
+
+                            <!-- 动态计算右侧边距 -->
+                            <Setter TargetName="Ellipse" Property="Margin">
+                                <Setter.Value>
+                                    <MultiBinding Converter="{StaticResource DynamicMarginConverter}">
+                                        <Binding RelativeSource="{RelativeSource TemplatedParent}" Path="Height"/>
+                                        <Binding Source="Right"/>
+                                    </MultiBinding>
+                                </Setter.Value>
+                            </Setter>
+
+                            <!-- 文本通过 Setter 设置 -->
+                            <Setter TargetName="CenterText" Property="Text">
+                                <Setter.Value>
+                                    <Binding RelativeSource="{RelativeSource TemplatedParent}" 
+                                       Path="(toggleBtn:ToggleButtonExtensions.CheckedText)"
+                                       FallbackValue="开"/>
+                                </Setter.Value>
+                            </Setter>
+
+                            <!-- 进入开启状态时的动画 -->
+                            <Trigger.EnterActions>
+                                <BeginStoryboard>
+                                    <Storyboard>
+                                        <ColorAnimation Storyboard.TargetName="Border" 
+                                         Storyboard.TargetProperty="(Border.Background).(SolidColorBrush.Color)"
+                                         To="#4CAF50" Duration="0:0:0.2"/>
+                                    </Storyboard>
+                                </BeginStoryboard>
+                            </Trigger.EnterActions>
+                        </Trigger>
+
+                        <!-- 鼠标效果 -->
+                        <Trigger Property="IsMouseOver" Value="True">
+                            <Setter TargetName="Ellipse" Property="Fill" Value="#F8F8F8"/>
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+    
+</ResourceDictionary>

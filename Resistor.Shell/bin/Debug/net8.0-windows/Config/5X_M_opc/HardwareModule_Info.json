@@ -1,0 +1,83 @@
+[
+  {
+    "HardwareId": "PLC_001",
+    "Name": "西门子",
+    "Type": "PLC",
+    "AttributeType": "PLC_OPC",
+    "ConnectionString": "opc.tcp://192.168.0.30:4840",
+    "IsConnected": false
+  },
+  {
+    "HardwareId": "CNC_001",
+    "Name": "铼钠克",
+    "Type": "CNC",
+    "AttributeType": "CNC_Lynuc",
+    "ConnectionString": "192.168.0.199",
+    "IsConnected": false
+  },
+  {
+    "HardwareId": "Inkjet_001",
+    "Name": "喷墨盒",
+    "Type": "Inkjet",
+    "AttributeType": "Inkjet_SIG",
+    "ConnectionString": "COM9",
+    "IsConnected": false
+  },
+  {
+    "HardwareId": "Heat_001",
+    "Name": "多路温控仪",
+    "Type": "Heat",
+    "AttributeType": "Heat_THKA",
+    "ConnectionString": "COM5",
+    "IsConnected": false
+  },
+  {
+    "HardwareId": "PiezoValve_001",
+    "Name": "KPS2000",
+    "Type": "PiezoValve",
+    "AttributeType": "PiezoValve_KPS2000",
+    "ConnectionString": "COM6",
+    "IsConnected": false
+  },
+
+  {
+    "HardwareId": "UVLight_001",
+    "Name": "UV灯",
+    "Type": "UVLight",
+    "AttributeType": "UVLight_UVATA",
+    "ConnectionString": "COM7",
+    "IsConnected": false
+  },
+  {
+    "HardwareId": "LedLight_001",
+    "Name": "5V光源--定位",
+    "Type": "Light",
+    "AttributeType": "LedLight_TSD",
+    "ConnectionString": "COM3",
+    "IsConnected": false
+  },
+  {
+    "HardwareId": "LedLight_002",
+    "Name": "24V光源--旁轴",
+    "Type": "Light",
+    "AttributeType": "LedLight_TSD",
+    "ConnectionString": "COM9",
+    "IsConnected": false
+  },
+  {
+    "HardwareId": "Camera_001",
+    "Name": "定位相机",
+    "Type": "Camera",
+    "AttributeType": "Camera_HK",
+    "ConnectionString": "DA7022460",
+    "IsConnected": false
+  },
+  {
+    "HardwareId": "Camera_002",
+    "Name": "观墨相机1",
+    "Type": "Camera",
+    "AttributeType": "Camera_HK",
+    "ConnectionString": "DA7022237",
+    "IsConnected": false
+  }
+]

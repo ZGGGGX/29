@@ -1,0 +1,127 @@
+[
+   {
+     "HardwareId": 1,
+     "Name": "西门子",
+     "Type": "PLC",
+     "Protocol": "PLC_OPC",
+     "ConnectionString": "opc.tcp://192.168.0.30:4840",
+     "adapter": null,
+     "IsConnected": false
+   },
+   {
+     "HardwareId": 4,
+     "Name": "多路温控仪",
+     "Type": "Heat",
+     "Protocol": "Heat_THKA",
+     "ConnectionString": "COM1",
+     "adapter": null,
+     "IsConnected": false
+   },
+   {
+     "HardwareId": 5,
+     "Name": "KPS2000",
+     "Type": "PiezoValve",
+     "Protocol": "PiezoValve_KPS2000",
+     "ConnectionString": "COM14",
+     "adapter": null,
+     "IsConnected": false
+   },
+   {
+     "HardwareId": 6,
+     "Name": "铼钠克",
+     "Type": "CNC",
+     "Protocol": "CNC_Lynuc",
+     "ConnectionString": "192.168.0.199",
+     "adapter": null,
+     "IsConnected": false
+   },
+   {
+     "HardwareId": 7,
+     "Name": "定位相机",
+     "Type": "Camera",
+     "Protocol": "Camera_HK",
+     "ConnectionString": "DA7037014",
+     "adapter": null,
+     "IsConnected": false
+   },
+   {
+     "HardwareId": 8,
+     "Name": "采集相机",
+     "Type": "Camera",
+     "Protocol": "Camera_HK",
+     "ConnectionString": "DA7022660",
+     "adapter": null,
+     "IsConnected": false
+   },
+   {
+     "HardwareId": 9,
+     "Name": "观测相机1",
+     "Type": "Camera",
+     "Protocol": "Camera_HK",
+     "ConnectionString": "DA7022490",
+     "adapter": null,
+     "IsConnected": false
+   },
+   {
+     "HardwareId": 10,
+     "Name": "观测相机2",
+     "Type": "Camera",
+     "Protocol": "Camera_HK",
+     "ConnectionString": "DA7022507",
+     "adapter": null,
+     "IsConnected": false
+   },
+   {
+     "HardwareId": 11,
+     "Name": "USB相机1",
+     "Type": "Camera",
+     "Protocol": "Camera_USB",
+     "ConnectionString": "4K Camera",
+     "adapter": null,
+     "IsConnected": false
+   },
+   {
+     "HardwareId": 12,
+     "Name": "USB相机2",
+     "Type": "Camera",
+     "Protocol": "Camera_USB",
+     "ConnectionString": "4K Camera1",
+     "adapter": null,
+     "IsConnected": false
+   },
+   {
+     "HardwareId": 13,
+     "Name": "5V光源--定位相机",
+     "Type": "Light",
+     "Protocol": "Light_Led",
+     "ConnectionString": "COM3",
+     "adapter": null,
+     "IsConnected": false
+   },
+   {
+     "HardwareId": 14,
+     "Name": "24V光源--采集相机",
+     "Type": "Light",
+     "Protocol": "Light_Led",
+     "ConnectionString": "COM2",
+     "adapter": null,
+     "IsConnected": false
+   },
+   {
+     "HardwareId": 15,
+     "Name": "温湿度传感器",
+     "Type": "Sensor",
+     "Protocol": "Sensor_ST",
+     "ConnectionString": "COM15",
+     "adapter": null,
+     "IsConnected": false
+   },    {
+      "HardwareId": 16,
+      "Name": "激光测距",
+      "Type": "LaserRanger",
+      "Protocol": "LaserRanger_CCS",
+      "ConnectionString": "192.168.0.10",
+      "adapter": null,
+      "IsConnected": false
+    }
+  ]

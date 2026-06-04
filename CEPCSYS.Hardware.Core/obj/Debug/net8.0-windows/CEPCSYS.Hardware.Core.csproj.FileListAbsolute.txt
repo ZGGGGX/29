@@ -1,0 +1,112 @@
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.deps.json
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.pdb
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\TSCMCAPINET.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.pdb
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.csproj.AssemblyReference.cache
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.AssemblyInfoInputs.cache
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.AssemblyInfo.cs
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.csproj.CoreCompileInputs.cache
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS..456450ED.Up2Date
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\refint\CEPCSYS.Hardware.Core.dll
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.pdb
+C:\Users\27504\Desktop\0417最终V模板_CEPCSYS (2)\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\ref\CEPCSYS.Hardware.Core.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.deps.json
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.pdb
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\TSCMCAPINET.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.pdb
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.csproj.AssemblyReference.cache
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.AssemblyInfoInputs.cache
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.AssemblyInfo.cs
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.csproj.CoreCompileInputs.cache
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS..456450ED.Up2Date
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\refint\CEPCSYS.Hardware.Core.dll
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.pdb
+C:\Users\27504\Desktop\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\ref\CEPCSYS.Hardware.Core.dll
+C:\Users\27504\Desktop\TGV项目\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.deps.json
+C:\Users\27504\Desktop\TGV项目\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.dll
+C:\Users\27504\Desktop\TGV项目\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.pdb
+C:\Users\27504\Desktop\TGV项目\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.dll
+C:\Users\27504\Desktop\TGV项目\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\TSCMCAPINET.dll
+C:\Users\27504\Desktop\TGV项目\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.pdb
+C:\Users\27504\Desktop\TGV项目\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.csproj.AssemblyReference.cache
+C:\Users\27504\Desktop\TGV项目\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\27504\Desktop\TGV项目\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.AssemblyInfoInputs.cache
+C:\Users\27504\Desktop\TGV项目\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.AssemblyInfo.cs
+C:\Users\27504\Desktop\TGV项目\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.csproj.CoreCompileInputs.cache
+C:\Users\27504\Desktop\TGV项目\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS..456450ED.Up2Date
+C:\Users\27504\Desktop\TGV项目\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.dll
+C:\Users\27504\Desktop\TGV项目\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\refint\CEPCSYS.Hardware.Core.dll
+C:\Users\27504\Desktop\TGV项目\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.pdb
+C:\Users\27504\Desktop\TGV项目\最终 有色院 0421V模板_CEPCSYS\V模板_CEPCSYS\V模板_CEPCSYS\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\ref\CEPCSYS.Hardware.Core.dll
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.deps.json
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.dll
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.pdb
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.dll
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\TSCMCAPINET.dll
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.pdb
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.csproj.AssemblyReference.cache
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.AssemblyInfoInputs.cache
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.AssemblyInfo.cs
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.csproj.CoreCompileInputs.cache
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS..456450ED.Up2Date
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.dll
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\refint\CEPCSYS.Hardware.Core.dll
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.pdb
+C:\Users\27504\Desktop\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\ref\CEPCSYS.Hardware.Core.dll
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.deps.json
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.dll
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.pdb
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.dll
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\TSCMCAPINET.dll
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.pdb
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.AssemblyInfo.cs
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS..456450ED.Up2Date
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.dll
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\refint\CEPCSYS.Hardware.Core.dll
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.pdb
+C:\Users\Lenovo\Desktop\TGV项目\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\ref\CEPCSYS.Hardware.Core.dll
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.deps.json
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.dll
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.pdb
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.dll
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\TSCMCAPINET.dll
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.pdb
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.AssemblyInfo.cs
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS..456450ED.Up2Date
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.dll
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\refint\CEPCSYS.Hardware.Core.dll
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.pdb
+C:\Users\Lenovo\Desktop\TGV项目0525\TGV项目\模板_CEPCSYS\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\ref\CEPCSYS.Hardware.Core.dll
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.deps.json
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.dll
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\CEPCSYS.Hardware.Core.pdb
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.dll
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\TSCMCAPINET.dll
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Hardware.Core\bin\Debug\net8.0-windows\CEPCSYS.SharedKernel.pdb
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.csproj.AssemblyReference.cache
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.AssemblyInfoInputs.cache
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.AssemblyInfo.cs
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.csproj.CoreCompileInputs.cache
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS..456450ED.Up2Date
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.dll
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\refint\CEPCSYS.Hardware.Core.dll
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\CEPCSYS.Hardware.Core.pdb
+C:\Users\27504\Desktop\TGV0529\TGV\CEPCSYS.Hardware.Core\obj\Debug\net8.0-windows\ref\CEPCSYS.Hardware.Core.dll

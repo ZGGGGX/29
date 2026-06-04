@@ -1,0 +1,77 @@
+﻿<UserControl x:Class="Resistor.WPF.Views.Core.ProcessView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:Resistor.WPF.Views.Core"
+                    xmlns:hc="https://handyorg.github.io/handycontrol"
+       xmlns:prism="http://prismlibrary.com/"
+       prism:ViewModelLocator.AutoWireViewModel="True"
+         Height="480"   Width="900"    >
+    <prism:Dialog.WindowStyle>
+        <Style TargetType="Window">
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="SizeToContent" Value="WidthAndHeight" />
+            <Setter Property="ResizeMode" Value="NoResize" />
+            <Setter Property="WindowStyle" Value="None"/>
+            <Setter Property="prism:Dialog.WindowStartupLocation" Value="CenterScreen" />
+        </Style>
+    </prism:Dialog.WindowStyle>
+    <Grid Background="Transparent">
+        <Grid.RowDefinitions>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+
+        <Border  Grid.RowSpan="3" Grid.ColumnSpan="3">
+            <Border.Background>
+                <LinearGradientBrush StartPoint="1,0" EndPoint="1,1">
+                    <!--Button按钮边框渐变-->
+                    <GradientStop Color="#15376F" Offset="0"/>
+                    <GradientStop Color="#2774B8" Offset="0.3"/>
+                    <GradientStop Color="#15376F" Offset="0.9"/>
+                </LinearGradientBrush>
+            </Border.Background>
+        </Border>
+        <Image Source="..\..\Resources\Assets\Images\ProcessShow.png" Grid.Column="2"  Panel.ZIndex="1" Grid.Row="1" Grid.RowSpan="2"/>
+        <!--<ProgressBar Style="{StaticResource ProgressBarFlat}" Value="{Binding Progress}" Height="5"  Margin="10,0,10,5" Foreground="GreenYellow"    VerticalAlignment="Bottom"  Panel.ZIndex="1" Grid.Row="3" Grid.ColumnSpan="3"/>-->
+        <StackPanel Grid.RowSpan="3" Grid.ColumnSpan="2">
+            <TextBlock Text="1.1.1"  FontSize="150" FontWeight="Regular" Foreground="#4797DF"  Margin="30,50,0,0"/>
+            <StackPanel Orientation="Horizontal" >
+                <TextBlock  FontSize="35" Foreground="#F0F4F7" FontWeight="Heavy" Margin="60,10,0,0" Text="曲面共形电路打印控制平台"/>
+                <TextBlock  FontSize="15" Foreground="#F0F4F7" FontWeight="Heavy" Margin="0,10,0,0" Text="©"/>
+            </StackPanel>
+            <StackPanel>
+                <hc:Divider Margin="25"/>
+                <TextBlock  Text="{Binding LogInfo}" FontSize="20" Width="450" HorizontalAlignment="Left"  VerticalAlignment="Bottom" TextWrapping="Wrap"   Foreground="#F0F4F7" FontWeight="Heavy" Margin="10,50,0,0"/>
+
+            </StackPanel>
+
+        </StackPanel>
+
+        <Path Grid.Column="1" Fill="White"  HorizontalAlignment="Left" Height="482" Margin="236,0,0,0" Stroke="White" Stretch="Fill" VerticalAlignment="Center" Width="366" Grid.ColumnSpan="3" Grid.Row="0" Grid.RowSpan="3">
+            <Path.Data>
+                <PathGeometry Figures="M601,-1 L536.5,478.5 899.18846,477.99948 899.68531,-2.5015658 z"/>
+            </Path.Data>
+
+        </Path>
+        <Path Grid.Column="2" Fill="#F9C03E"  HorizontalAlignment="Left" Height="141" Stroke="Transparent" Stretch="Fill" VerticalAlignment="Top" Width="60" Margin="101,-1,0,0">
+            <Path.Data>
+                <PathGeometry Figures="M778.66667,2 L741.16669,158.16667 802.82209,158.83405 838.36659,2.4994715 z"/>
+            </Path.Data>
+        </Path>
+        <Path Grid.Column="2" Fill="#2876B9"  HorizontalAlignment="Left" Height="160" Stroke="Transparent" Stretch="Fill" VerticalAlignment="Center" Width="71" Margin="166,0,0,0">
+            <Path.Data>
+                <PathGeometry Figures="M778.66667,2 L741.16669,158.16667 802.82209,158.83405 838.36659,2.4994715 z"/>
+            </Path.Data>
+        </Path>
+
+    </Grid>
+
+</UserControl>

@@ -1,0 +1,126 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+
+		<TargetFramework>net8.0-windows</TargetFramework>
+		<OutputType>Library</OutputType>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<UseWPF>true</UseWPF>
+		<BaseOutputPath></BaseOutputPath>
+		<RunPostBuildEvent>OnOutputUpdated</RunPostBuildEvent>
+		<Platforms>AnyCPU;x64</Platforms>
+		<PlatformTarget>AnyCPU</PlatformTarget>
+
+	</PropertyGroup>
+
+	<ItemGroup>
+	  <Compile Remove="ViewModels\PathHelper\**" />
+	  <EmbeddedResource Remove="ViewModels\PathHelper\**" />
+	  <None Remove="ViewModels\PathHelper\**" />
+	  <Page Remove="ViewModels\PathHelper\**" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<None Remove="Resources\Assets\Fonts\DS-DIGI.TTF" />
+		<None Remove="Resources\Assets\Fonts\iconfont.ttf" />
+		<None Remove="Resources\Assets\Fonts\MonitorIconfont.ttf" />
+		<None Remove="Resources\Assets\Images\Cameras\Unknown.png" />
+		<None Remove="Resources\Assets\Images\Cameras\定位相机.png" />
+		<None Remove="Resources\Assets\Images\Cameras\旁轴相机1.png" />
+		<None Remove="Resources\Assets\Images\Cameras\旁轴相机2.png" />
+		<None Remove="Resources\Assets\Images\Cameras\旁轴相机3.png" />
+		<None Remove="Resources\Assets\Images\CL.png" />
+		<None Remove="Resources\Assets\Images\ProbeExample.png" />
+		<None Remove="Resources\Assets\Images\RTlogo.png" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<Page Remove="Resources\DataTemplates\CleanInfoDataTemplate.xaml" />
+	</ItemGroup>
+
+
+
+	<ItemGroup>
+		<PackageReference Include="FontAwesome5" Version="2.1.11" />
+		<PackageReference Include="HandyControl" Version="3.5.1" />
+		<PackageReference Include="HelixToolkit.Core.Wpf" Version="2.27.0" />
+		<PackageReference Include="InteractiveDataDisplay.Core" Version="1.0.0" />
+		<PackageReference Include="LiveCharts.Wpf.Core" Version="0.9.8" />
+		<PackageReference Include="MaterialDesignThemes" Version="5.2.1" />
+		<PackageReference Include="MaterialDesignThemes.Wpf" Version="1.0.1" />
+		<PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="9.0.11" />
+		<PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="9.0.11">
+			<PrivateAssets>all</PrivateAssets>
+			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+		</PackageReference>
+		<PackageReference Include="Microsoft.Windows.Compatibility" Version="9.0.5" />
+		<PackageReference Include="Prism.Core" Version="8.1.97" />
+		<PackageReference Include="Prism.DryIoc" Version="8.1.97" />
+		<PackageReference Include="Prism.Wpf" Version="8.1.97" />
+		<PackageReference Include="RealTimeGraphX" Version="1.0.17" />
+		<PackageReference Include="RealTimeGraphX.NetCore.WPF" Version="1.0.1" />
+		<PackageReference Include="System.Reactive" Version="7.0.0-preview.1" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\CEPCSYS.Application\CEPCSYS.Application.csproj" />
+		<ProjectReference Include="..\CEPCSYS.SharedKernel\CEPCSYS.SharedKernel.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+
+		<Reference Include="KeyBoard.WPF">
+			<HintPath>..\Resistor.WPF\KeyBoard.WPF.dll</HintPath>
+		</Reference>
+
+		<Reference Include="TSCMCAPINET">
+			<HintPath>..\CEPCSYS.LaserRanger.CCS\bin\Debug\net8.0-windows\TSCMCAPINET.dll</HintPath>
+		</Reference>
+	</ItemGroup>
+
+	<ItemGroup>
+		<Resource Include="Resources\Assets\Fonts\DS-DIGI.TTF" />
+		<Resource Include="Resources\Assets\Fonts\iconfont.ttf">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</Resource>
+		<Resource Include="Resources\Assets\Fonts\MonitorIconfont.ttf" />
+		<Resource Include="Resources\Assets\Images\Cameras\Unknown.png">
+		  <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+		</Resource>
+		<Resource Include="Resources\Assets\Images\Cameras\定位相机.png">
+		  <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+		</Resource>
+		<Resource Include="Resources\Assets\Images\Cameras\旁轴相机1.png">
+		  <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+		</Resource>
+		<Resource Include="Resources\Assets\Images\Cameras\旁轴相机2.png">
+		  <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+		</Resource>
+		<Resource Include="Resources\Assets\Images\Cameras\旁轴相机3.png">
+		  <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+		</Resource>
+		<Resource Include="Resources\Assets\Images\CL.png" />
+		<Resource Include="Resources\Assets\Images\ProbeExample.png">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Resource>
+		<Resource Include="Resources\Assets\Images\RTlogo.png" />
+		<Resource Include="Resources\DataTemplates\Templates\CleanInfoDataTemplate.xaml">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</Resource>
+	</ItemGroup>
+
+	<ItemGroup>
+		<None Update="KeyBoard.WPF.dll">
+			<CopyToOutputDirectory>Never</CopyToOutputDirectory>
+		</None>
+	</ItemGroup>
+
+	<ItemGroup>
+		<Page Update="Resources\DataTemplates\Templates\WorkStationDataTemplate.xaml">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</Page>
+	</ItemGroup>
+
+
+</Project>

@@ -1,0 +1,429 @@
+﻿<UserControl x:Class="Resistor.WPF.Views.Sprinkler.DirectWriting.DirectWritingView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:Resistor.WPF.Views.Sprinkler.DirectWriting"
+             xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+             prism:ViewModelLocator.AutoWireViewModel="True" 
+            xmlns:hc="https://handyorg.github.io/handycontrol" 
+             xmlns:fa="clr-namespace:FontAwesome5;assembly=FontAwesome5.Net"
+             xmlns:i="http://schemas.microsoft.com/xaml/behaviors"
+           xmlns:toggleBtn="clr-namespace:Resistor.WPF.Resources.Extensions" 
+             xmlns:textBoxRule="clr-namespace:Resistor.WPF.Resources.Extensions" 
+           xmlns:resources="clr-namespace:Resistor.WPF.Resources"
+             mc:Ignorable="d" 
+             xmlns:prism="http://prismlibrary.com/"
+           xmlns:keyboard="clr-namespace:KeyBoard.WPF.Behavior;assembly=KeyBoard.WPF"
+             Background="White"
+             >
+    <UserControl.Resources>
+        <ResourceDictionary>
+            <!-- 第一步：合并全局资源字典（必须放在最前面，确保子资源能引用到） -->
+            <ResourceDictionary.MergedDictionaries>
+                <!--引用你类库中的全局资源字典（路径要和你定义的一致）-->
+                <!--<x:Static Member="resources:SharedResources.Instance"/>-->
+                <!--<ResourceDictionary Source="pack://application:,,,/Resistor.WPF;component/Resources/AllResources.xaml"/>-->
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </UserControl.Resources>
+
+    <Grid  >
+        <!-- 定义列 -->
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="1.5*" />
+            <ColumnDefinition Width="2*" />
+        </Grid.ColumnDefinitions>
+
+      
+
+      
+        <Grid Grid.Column="0">
+
+            <Grid >
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="auto"/>
+                    <RowDefinition Height="auto"/>
+                    <RowDefinition Height="auto" />
+                </Grid.RowDefinitions>
+           
+            <Grid Grid.Row="0">
+                <!--<Grid.Background>
+                    <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                        <GradientStop Color="#D9EBF7" Offset="0"/>
+                        <GradientStop Color="#E7F2FD" Offset="1"/>
+                    </LinearGradientBrush>
+                </Grid.Background>-->
+
+                <!-- 主卡片容器 -->
+                    <Border Background="#F0F8FF" 
+                BorderThickness="1" 
+                CornerRadius="40" 
+                Padding="15,15"
+                Margin="15"
+                 BorderBrush="#D9EBF7"
+                >
+
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                                <RowDefinition Height="Auto"/>
+                            </Grid.RowDefinitions>
+
+                        <!-- 标题区域 -->
+                        <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,10">
+                            <fa:FontAwesome Icon="Solid_Wind" FontSize="33" Foreground="{StaticResource PrimaryBlue}" Margin="0,0,12,0"/>
+                            <TextBlock Text="气压管理" FontSize="30" FontWeight="Bold" Foreground="{StaticResource DarkBlue}">
+                                <!--<TextBlock.Effect>
+                                    <DropShadowEffect Color="#87B9EB" BlurRadius="4" Opacity="0.3" ShadowDepth="2"/>
+                                </TextBlock.Effect>-->
+                            </TextBlock>
+                        </StackPanel>
+
+                        <!-- 配方设置区域 (保存 & 管理) -->
+                        <Border Grid.Row="1" 
+                       Style="{StaticResource CardStyle}"
+                       
+                        BorderThickness="1" 
+                       
+                        Padding="15,8"
+                        Margin="0,0,0,10">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+
+                                <!-- 配方标签 -->
+                                <StackPanel Grid.Column="0" Orientation="Horizontal" VerticalAlignment="Center">
+                                    <fa:FontAwesome Icon="Solid_ClipboardList" FontSize="20" Foreground="#2E71A8" Margin="0,0,8,0"/>
+                                    <TextBlock Text="配方设置" FontSize="18" FontWeight="Bold" Foreground="{StaticResource TextBlue}"/>
+                                </StackPanel>
+
+                                <!-- 按钮组 -->
+                                <StackPanel Grid.Column="1" Orientation="Horizontal" HorizontalAlignment="Right" >
+                                           
+                                    <Button Style="{StaticResource SkyBlueButtonStyle}"
+                                             Command="{Binding SaveRecipeCommand}" >
+                                        <StackPanel Orientation="Horizontal">
+                                            <fa:FontAwesome Icon="Solid_Save" FontSize="16" Foreground="#1D5B8C" Margin="0,0,8,0"/>
+                                            <TextBlock Text="保存"/>
+                                        </StackPanel>
+                                    </Button>
+
+                                        <Button Style="{StaticResource SkyBlueButtonStyle}" 
+                                                Command="{Binding ManageRecipeCommand}" >
+                                        <StackPanel Orientation="Horizontal">
+                                            <fa:FontAwesome Icon="Solid_Cog" FontSize="16" Foreground="#326E9E" Margin="0,0,8,0"/>
+                                            <TextBlock Text="管理" />
+                                        </StackPanel>
+                                    </Button>
+                                </StackPanel>
+                            </Grid>
+                        </Border>
+
+                        <!-- 双列卡片: 打印正压 ｜ 时间 -->
+                        <Grid Grid.Row="2" Margin="0,0,0,10">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="25"/>
+                                <ColumnDefinition Width="*"/>
+                            </Grid.ColumnDefinitions>
+
+                            <!-- 打印正压卡片 -->
+                            <Border Grid.Column="0" Style="{StaticResource CardStyle}">
+                                <StackPanel Margin="10">
+                                    <!-- 卡片头部 -->
+                           
+                                   
+                                    <StackPanel Orientation="Horizontal" Margin="0,0,0,15">
+                                        <Border  CornerRadius="25" Width="40" Height="40" Margin="0,0,10,0">
+                                            <fa:FontAwesome Icon="Solid_Wind" FontSize="24" Foreground="#3478B0" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                        </Border>
+                                        
+                                        <TextBlock Text="打印正压" FontSize="20" FontWeight="Bold" Foreground="#194E78" VerticalAlignment="Center"/>
+                                    </StackPanel>
+                                        <Border HorizontalAlignment="Left" Background="#F0F8FF" Width="180" CornerRadius="25" Margin="0,0,0,10">
+                                        <StackPanel  Orientation="Horizontal"  Margin="10,0,0,0">
+
+                                                <TextBlock  Text="{Binding CurPPValue , StringFormat={}{0:F2}}"  Margin="10,0,0,0"
+                                                             Foreground="#BE5E40" FontFamily="{StaticResource DigitalFont}" 
+                                                            FontSize="35" Width=" 100"></TextBlock>
+                                            <TextBlock Text="Kpa" FontSize="15" Margin="2,10,0,0"></TextBlock>
+                                        </StackPanel>
+                                    </Border>
+
+                                    <!--压强设置-->
+                                    <Grid>
+                                        <Grid.ColumnDefinitions>
+                                            
+                                            <ColumnDefinition Width="auto"/>
+                                            <ColumnDefinition Width="Auto"/>
+                                        </Grid.ColumnDefinitions>
+                                     
+                                        <!-- 数字输入框 -->
+                                        <Border Grid.Column="0" Style="{StaticResource NumberInputStyle}">
+                                            <StackPanel Orientation="Horizontal">
+                                                    <TextBox Text="{Binding InputPPValue}"
+                                                             Width="60" TextAlignment="Left" BorderThickness="0"  Background="Transparent"
+                                                             FontSize="16" FontWeight="Bold" Foreground="#103A5C"  Margin="5,2">
+
+                                                        <i:Interaction.Behaviors>
+                                                            <keyboard:NumericKeyboardBehavior UCBackground="#035FAE"  />
+                                                        </i:Interaction.Behaviors>
+                                                    </TextBox>
+                                                    <Border Background="#E3F0FA" 
+                                                CornerRadius="30" 
+                                                BorderBrush="#BBD6F2" 
+                                                BorderThickness="1" 
+                                                Padding="8,2"
+                                                Margin="2,0">
+                                                        <TextBlock Text="Kpa" Margin="0,3,0,0" Foreground="#1E5582" FontSize="14"/>
+                                                </Border>
+                                            </StackPanel>
+                                        </Border>
+                                        <Button  Grid.Column="1" Style="{StaticResource WhiteBGButtonStyle}" 
+                                                 Command="{Binding SetPPressureCommand}" >
+                                            <StackPanel Orientation="Horizontal">
+                                                <fa:FontAwesome Icon="Solid_Edit" Margin="0,3,3,0" FontSize="16" Foreground="#326E9E" />
+                                                <TextBlock Text="设置" />
+                                            </StackPanel>
+                                        </Button>
+                                    </Grid>
+
+                                </StackPanel>
+                            </Border>
+
+                            <!-- 回抽负压卡片 -->
+                            <Border Grid.Column="2" Style="{StaticResource CardStyle}">
+                                    <StackPanel Margin="10">
+                                        <!-- 卡片头部 -->
+
+
+                                        <StackPanel Orientation="Horizontal" Margin="0,0,0,15">
+                                            <Border  CornerRadius="25" Width="40" Height="40" Margin="0,0,10,0">
+                                                <fa:FontAwesome Icon="Solid_Wind" FontSize="24" Foreground="#3478B0" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                            </Border>
+
+                                            <TextBlock Text="回抽负压" FontSize="20" FontWeight="Bold" Foreground="#194E78" VerticalAlignment="Center"/>
+                                        </StackPanel>
+                                        <Border HorizontalAlignment="Left" Background="#F0F8FF" Width="180" CornerRadius="30" Margin="0,0,0,10">
+                                            <StackPanel  Orientation="Horizontal"  Margin="10,0,0,0">
+
+                                                <TextBlock  Text="{Binding CurNPValue , StringFormat={}{0:F2}}"  Margin="10,0,0,0"
+                                                             Foreground="#BE5E40" FontFamily="{StaticResource DigitalFont}" 
+                                                            FontSize="35" Width=" 100"></TextBlock>
+                                                <TextBlock Text="Kpa" FontSize="15" Margin="2,10,0,0"></TextBlock>
+                                            </StackPanel>
+                                        </Border>
+
+                                        <!--压强设置-->
+                                        <Grid>
+                                            <Grid.ColumnDefinitions>
+
+                                                <ColumnDefinition Width="auto"/>
+                                                <ColumnDefinition Width="Auto"/>
+                                            </Grid.ColumnDefinitions>
+
+                                            <!-- 数字输入框 -->
+                                            <Border Grid.Column="0" Style="{StaticResource NumberInputStyle}">
+                                                <StackPanel Orientation="Horizontal">
+                                                    <TextBox Text="{Binding InputNPValue}"
+                                                             Width="60" TextAlignment="Left" BorderThickness="0"  Background="Transparent"
+                                                             FontSize="16" FontWeight="Bold" Foreground="#103A5C"  Margin="5,2">
+
+                                                        <i:Interaction.Behaviors>
+                                                            <keyboard:NumericKeyboardBehavior UCBackground="#035FAE"  />
+                                                        </i:Interaction.Behaviors>
+                                                    </TextBox>
+                                                    <Border Background="#E3F0FA" 
+                                                CornerRadius="30" 
+                                                BorderBrush="#BBD6F2" 
+                                                BorderThickness="1" 
+                                                Padding="8,2"
+                                                Margin="2,0">
+                                                        <TextBlock Text="Kpa" Margin="0,3,0,0" Foreground="#1E5582" FontSize="14"/>
+                                                    </Border>
+                                                </StackPanel>
+                                            </Border>
+                                            <Button  Grid.Column="1" Style="{StaticResource WhiteBGButtonStyle}" 
+                                                 Command="{Binding SetNPressureCommand}" >
+                                                <StackPanel Orientation="Horizontal">
+                                                    <fa:FontAwesome Icon="Solid_Edit" Margin="0,3,3,0" FontSize="16" Foreground="#326E9E" />
+                                                    <TextBlock Text="设置" />
+                                                </StackPanel>
+                                            </Button>
+                                        </Grid>
+
+                                    </StackPanel>
+                                </Border>
+                        </Grid>
+
+                     
+                        <!-- 气压控制 -->
+
+                            <Border Grid.Row="3" 
+                       Style="{StaticResource CardStyle}"
+                       
+                        BorderThickness="1" 
+                       
+                        Padding="15,8"
+                        Margin="0,0,0,10">
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="Auto"/>
+                                        <ColumnDefinition Width="*"/>
+                                    </Grid.ColumnDefinitions>
+
+                                    <!-- 配方标签 -->
+                                    <StackPanel Grid.Column="0" Orientation="Horizontal" VerticalAlignment="Center">
+                                        <fa:FontAwesome Icon="Solid_ClipboardList" FontSize="20" Foreground="#2E71A8" Margin="0,0,8,0"/>
+                                        <TextBlock Text="气压控制" FontSize="18" FontWeight="Bold" Foreground="{StaticResource TextBlue}"/>
+                                    </StackPanel>
+
+                                    <StackPanel Grid.Column="1" Orientation="Horizontal" HorizontalAlignment="Right">
+
+
+                                        <!-- 按钮组 -->
+
+
+
+
+
+                                        <RadioButton  Style="{StaticResource SkyBlueRadioButtonStyle}"  
+                                               GroupName="直写气压" 
+                                   IsChecked="{Binding SelectedModeIndex,Converter={StaticResource IntToBooleanConverter}, ConverterParameter=1}"
+                                   Command="{Binding ModeSelectedCommand}" 
+                                   CommandParameter="{Binding SelectedModeIndex}">
+                                            <StackPanel Orientation="Horizontal">
+                                                <fa:FontAwesome Icon="Solid_Clock" FontSize="18" Foreground="#367BB5" Margin="0,0,8,0"/>
+                                                <TextBlock Text="回抽开启"/>
+                                            </StackPanel>
+                                        </RadioButton>
+                                        <RadioButton  Style="{StaticResource SkyBlueRadioButtonStyle}"
+              GroupName="直写气压" 
+IsChecked="{Binding SelectedModeIndex,Converter={StaticResource IntToBooleanConverter}, ConverterParameter=0}"
+Command="{Binding ModeSelectedCommand}" 
+CommandParameter="{Binding SelectedModeIndex}">
+                                            <StackPanel Orientation="Horizontal">
+                                                <fa:FontAwesome Icon="Solid_StopCircle" FontSize="18" Foreground="#367BB5" Margin="0,0,8,0"/>
+                                                <TextBlock Text="回抽关闭"/>
+                                            </StackPanel>
+                                        </RadioButton>
+                                    </StackPanel>
+
+                                </Grid>
+                            </Border>
+
+                          
+                            <!-- 分割线 -->
+                            <Border Grid.Row="4" Height="1" Margin="0,0,0,0">
+                                <Border.Background>
+                                    <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+                                        <GradientStop Color="#C1DCF8" Offset="0"/>
+                                        <GradientStop Color="Transparent" Offset="1"/>
+                                    </LinearGradientBrush>
+                                </Border.Background>
+                            </Border>
+
+                    </Grid>
+                </Border>
+            </Grid>
+
+
+                <Border  Grid.Row="1" Background="#F0F8FF" 
+                BorderThickness="1" 
+                CornerRadius="40" 
+                Padding="15,15"
+                Margin="15,0,15,15"
+                 BorderBrush="#D9EBF7" 
+                >
+
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                           
+                        </Grid.RowDefinitions>
+                        <!-- 标题区域 -->
+                        <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,30">
+                            <fa:FontAwesome Icon="Solid_Wind" FontSize="33" Foreground="{StaticResource PrimaryBlue}" Margin="0,0,12,0"/>
+                            <TextBlock Text="打印头操作" FontSize="30" FontWeight="Bold" Foreground="{StaticResource DarkBlue}">
+                              
+                            </TextBlock>
+                        </StackPanel>
+
+                        <!-- 控制卡片：开启 / 关闭 / 倒计时 -->
+
+                                <Border Grid.Row="1" 
+                       Style="{StaticResource CardStyle}"
+                       
+                        BorderThickness="1" 
+                       
+                        Padding="15,8"
+                        Margin="0,0,0,10">
+                                    <Grid>
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="Auto"/>
+                                            <ColumnDefinition Width="*"/>
+                                        </Grid.ColumnDefinitions>
+
+                                        <!-- 配方标签 -->
+                                        <StackPanel Grid.Column="0" Orientation="Horizontal" VerticalAlignment="Center">
+                                            <fa:FontAwesome Icon="Solid_Gamepad" FontSize="20" Foreground="#2E71A8" Margin="0,0,8,0"/>
+                                            <TextBlock Text="操作按钮" FontSize="18" FontWeight="Bold" Foreground="{StaticResource TextBlue}"/>
+                                        </StackPanel>
+
+                                        <!-- 按钮组 -->
+                                        <StackPanel Grid.Column="1" Orientation="Horizontal" HorizontalAlignment="Right" >
+                                    <ToggleButton   Grid.Column="2"  Height="40"  Width="150"  Style="{StaticResource TextToggleButton}"   
+  Command="{Binding DataContext.SwitchSelectedCommand, RelativeSource={RelativeSource AncestorType=UserControl}}" 
+  IsChecked="{Binding IsOnSwitch,Mode=TwoWay}"
+ toggleBtn:ToggleButtonExtensions.CheckedText="打印头开"
+toggleBtn:ToggleButtonExtensions.UncheckedText="打印头关"/>
+                                </StackPanel>
+                                    </Grid>
+                                </Border>
+                                <!--<Button Grid.Column="0" Style="{StaticResource SkyBlueButtonStyle}" Command="{Binding StartCommand}">
+                                        <StackPanel Orientation="Horizontal">
+                                            <fa:FontAwesome Icon="Solid_PlayCircle" FontSize="18" Foreground="#367BB5" Margin="0,0,8,0"/>
+                                            <TextBlock Text="开启"/>
+                                        </StackPanel>
+                                    </Button>
+
+                                    <Button Grid.Column="2" Style="{StaticResource SkyBlueButtonStyle}" Command="{Binding StopCommand}">
+                                        <StackPanel Orientation="Horizontal">
+                                            <fa:FontAwesome Icon="Solid_StopCircle" FontSize="18" Foreground="#367BB5" Margin="0,0,8,0"/>
+                                            <TextBlock Text="关闭"/>
+                                        </StackPanel>
+                                    </Button>
+
+                                    <Button Grid.Column="4" Style="{StaticResource SkyBlueButtonStyle}" Command="{Binding CountdownCommand}">
+                                        <StackPanel Orientation="Horizontal">
+                                            <fa:FontAwesome Icon="Solid_Clock" FontSize="18" Foreground="#367BB5" Margin="0,0,8,0"/>
+                                            <TextBlock Text="倒计时"/>
+                                        </StackPanel>
+                                    </Button>-->
+                                
+
+
+
+
+                    
+
+                    </Grid>
+
+                </Border>
+
+            </Grid>
+
+        </Grid>
+        <Grid Grid.Column="1">
+            <!--<ContentControl Content="{Binding CameraViewContent}" />-->
+            <ContentControl   Content="{Binding CurCameraVM}"/>
+        </Grid>
+    </Grid>
+</UserControl>

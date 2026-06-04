@@ -1,0 +1,12 @@
+[
+    {
+      "AdsorbChannelIndex": 1,
+	"AdsorbChannelName":"吸附通道1",
+      "AdsorbAddr": {
+        "Description": "吸附的地址",
+        "HardwareAddrCode": "1030",
+        "DataType": "Real",
+        "CurrentValue": false
+      }  
+}]
+ 

@@ -1,0 +1,623 @@
+﻿<UserControl x:Class="Resistor.WPF.Views.CNCHelper.RtcpView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:Resistor.WPF.Views.CNCHelper"
+             mc:Ignorable="d" 
+             
+   
+        xmlns:prism="http://prismlibrary.com/" 
+        xmlns:i="http://schemas.microsoft.com/xaml/behaviors" 
+        xmlns:keyboard="clr-namespace:KeyBoard.WPF.Behavior;assembly=KeyBoard.WPF" 
+        xmlns:aaa="clr-namespace:CEPCSYS.SharedKernel.DTOs.CNCHelper.RtcpModels;assembly=CEPCSYS.SharedKernel"
+        prism:ViewModelLocator.AutoWireViewModel="True"
+             >
+
+        <UserControl.Resources>
+
+            <Style TargetType="DataGridCell" >
+                <Setter Property="Padding" Value="5"/>
+                <Setter Property="Template">
+
+                    <Setter.Value>
+                        <ControlTemplate TargetType="DataGridCell">
+                            <Border BorderBrush="{TemplateBinding BorderBrush}" 
+          BorderThickness="{TemplateBinding BorderThickness}" 
+          Background="{TemplateBinding Background}" 
+          SnapsToDevicePixels="True">
+                                <ContentPresenter Content="{TemplateBinding Content}"
+                      ContentTemplate="{TemplateBinding ContentTemplate}"
+                      ContentStringFormat="{TemplateBinding ContentStringFormat}"
+                      Margin="{TemplateBinding Padding}"
+                      SnapsToDevicePixels="{TemplateBinding SnapsToDevicePixels}"
+                      VerticalAlignment="Center"/>
+                            </Border>
+                        </ControlTemplate>
+                    </Setter.Value>
+                </Setter>
+            </Style>
+
+
+
+
+            <!-- 颜色定义 -->
+            <Color x:Key="PrimaryColor">#1F3A5F</Color>
+            <Color x:Key="PrimaryLightColor">#2B4B7A</Color>
+            <Color x:Key="SecondaryColor">#4A6180</Color>
+            <Color x:Key="AccentColor">#3A6EA5</Color>
+            <Color x:Key="BackgroundColor">#F0F3F8</Color>
+            <Color x:Key="CardBackgroundColor">#FFFFFF</Color>
+            <Color x:Key="CodeBackgroundColor">#0C1A2B</Color>
+            <Color x:Key="CodeForegroundColor">#E0ECFF</Color>
+            <Color x:Key="BorderColor">#C0D0E5</Color>
+            <Color x:Key="ChipBackgroundColor">#F5F9FF</Color>
+
+            <!-- 画刷定义 -->
+            <SolidColorBrush x:Key="PrimaryBrush" Color="{StaticResource PrimaryColor}"/>
+            <SolidColorBrush x:Key="PrimaryLightBrush" Color="{StaticResource PrimaryLightColor}"/>
+            <SolidColorBrush x:Key="SecondaryBrush" Color="{StaticResource SecondaryColor}"/>
+            <SolidColorBrush x:Key="AccentBrush" Color="{StaticResource AccentColor}"/>
+            <SolidColorBrush x:Key="BackgroundBrush" Color="{StaticResource BackgroundColor}"/>
+            <SolidColorBrush x:Key="CardBackgroundBrush" Color="{StaticResource CardBackgroundColor}"/>
+            <SolidColorBrush x:Key="CodeBackgroundBrush" Color="{StaticResource CodeBackgroundColor}"/>
+            <SolidColorBrush x:Key="CodeForegroundBrush" Color="{StaticResource CodeForegroundColor}"/>
+            <SolidColorBrush x:Key="BorderBrush" Color="{StaticResource BorderColor}"/>
+            <SolidColorBrush x:Key="ChipBackgroundBrush" Color="{StaticResource ChipBackgroundColor}"/>
+
+            <!-- 标题样式 - 优化字体清晰度 -->
+            <Style x:Key="SectionTitleStyle" TargetType="TextBlock">
+                <Setter Property="FontSize" Value="18"/>
+                <Setter Property="FontWeight" Value="SemiBold"/>
+                <Setter Property="Foreground" Value="{StaticResource PrimaryBrush}"/>
+                <Setter Property="Margin" Value="0,0,0,15"/>
+                <Setter Property="TextOptions.TextRenderingMode" Value="ClearType"/>
+                <Setter Property="TextOptions.TextFormattingMode" Value="Display"/>
+                <Setter Property="FontFamily" Value="Segoe UI Semibold"/>
+            </Style>
+
+            <!-- 卡片样式 - 增加边框和阴影 -->
+            <Style x:Key="CardStyle" TargetType="Border">
+                <Setter Property="Background" Value="{StaticResource CardBackgroundBrush}"/>
+                <Setter Property="CornerRadius" Value="16"/>
+                <Setter Property="Padding" Value="20"/>
+                <Setter Property="BorderThickness" Value="1.5"/>
+                <Setter Property="BorderBrush" Value="{StaticResource BorderBrush}"/>
+                <!--<Setter Property="Effect">
+                    <Setter.Value>
+                        <DropShadowEffect BlurRadius="12" Opacity="0.08" ShadowDepth="3" Color="#2B4B7A"/>
+                    </Setter.Value>
+                </Setter>-->
+            </Style>
+
+            <!-- Chip样式 - 优化颜色对比 -->
+            <Style x:Key="ChipStyle" TargetType="Border">
+                <Setter Property="Background" Value="{StaticResource ChipBackgroundBrush}"/>
+                <Setter Property="CornerRadius" Value="30"/>
+                <Setter Property="Padding" Value="14,10,14,10"/>
+                <Setter Property="Margin" Value="0,0,12,12"/>
+                <Setter Property="BorderThickness" Value="1.2"/>
+                <Setter Property="BorderBrush" Value="{StaticResource BorderBrush}"/>
+                <!--<Setter Property="Effect">
+                    <Setter.Value>
+                        <DropShadowEffect BlurRadius="4" Opacity="0.03" ShadowDepth="1"/>
+                    </Setter.Value>
+                </Setter>-->
+            </Style>
+
+            <!-- 主按钮样式 -->
+            <Style x:Key="ButtonPrimaryStyle" TargetType="Button">
+                <Setter Property="Background" Value="{StaticResource PrimaryBrush}"/>
+                <Setter Property="Foreground" Value="White"/>
+                <Setter Property="FontWeight" Value="SemiBold"/>
+                <Setter Property="FontSize" Value="14"/>
+                <Setter Property="Padding" Value="20,12"/>
+                <Setter Property="BorderThickness" Value="0"/>
+                <Setter Property="Cursor" Value="Hand"/>
+                <!--<Setter Property="Effect">
+                    <Setter.Value>
+                        <DropShadowEffect BlurRadius="8" Opacity="0.15" ShadowDepth="2" Color="{StaticResource PrimaryColor}"/>
+                    </Setter.Value>
+                </Setter>-->
+                <Style.Triggers>
+                    <Trigger Property="IsMouseOver" Value="True">
+                        <Setter Property="Background" Value="#284E7A"/>
+                        <Setter Property="Effect">
+                            <Setter.Value>
+                                <DropShadowEffect BlurRadius="12" Opacity="0.25" ShadowDepth="3" Color="{StaticResource PrimaryColor}"/>
+                            </Setter.Value>
+                        </Setter>
+                    </Trigger>
+                    <Trigger Property="IsPressed" Value="True">
+                        <Setter Property="Background" Value="#163456"/>
+                        <Setter Property="Effect">
+                            <Setter.Value>
+                                <DropShadowEffect BlurRadius="4" Opacity="0.1" ShadowDepth="1"/>
+                            </Setter.Value>
+                        </Setter>
+                    </Trigger>
+                </Style.Triggers>
+            </Style>
+
+            <!-- 次要按钮样式 -->
+            <!-- 次要按钮样式 - 独立清晰，不继承 -->
+            <Style x:Key="ButtonSecondaryStyle" TargetType="Button">
+                <Setter Property="Background" Value="#4A6180"/>
+                <Setter Property="Foreground" Value="White"/>
+                <Setter Property="FontWeight" Value="Bold"/>
+                <Setter Property="FontSize" Value="13"/>
+                <Setter Property="FontFamily" Value="Segoe UI"/>
+                <Setter Property="Padding" Value="12,8"/>
+                <Setter Property="BorderThickness" Value="0"/>
+                <Setter Property="Cursor" Value="Hand"/>
+                <Setter Property="SnapsToDevicePixels" Value="True"/>
+                <Setter Property="UseLayoutRounding" Value="True"/>
+                <Setter Property="TextOptions.TextRenderingMode" Value="ClearType"/>
+                <Setter Property="TextOptions.TextFormattingMode" Value="Display"/>
+                <Setter Property="Template">
+                    <Setter.Value>
+                        <ControlTemplate TargetType="Button">
+                            <Border x:Name="border" 
+                        Background="{TemplateBinding Background}"
+                        CornerRadius="6"
+                        SnapsToDevicePixels="True"
+                        UseLayoutRounding="True">
+                                <ContentPresenter x:Name="contentPresenter"
+                                    HorizontalAlignment="Center"
+                                    VerticalAlignment="Center"
+                                    SnapsToDevicePixels="True"
+                                    UseLayoutRounding="True"
+                                    TextOptions.TextRenderingMode="ClearType"
+                                    TextOptions.TextFormattingMode="Display"/>
+                            </Border>
+                            <ControlTemplate.Triggers>
+                                <Trigger Property="IsMouseOver" Value="True">
+                                    <Setter TargetName="border" Property="Background" Value="#5A7394"/>
+                                </Trigger>
+                                <Trigger Property="IsPressed" Value="True">
+                                    <Setter TargetName="border" Property="Background" Value="#3D5070"/>
+                                </Trigger>
+                                <Trigger Property="IsEnabled" Value="False">
+                                    <Setter TargetName="border" Property="Background" Value="#A0A0A0"/>
+                                </Trigger>
+                            </ControlTemplate.Triggers>
+                        </ControlTemplate>
+                    </Setter.Value>
+                </Setter>
+            </Style>
+
+            <!-- 代码区域样式 - 优化字体清晰度 -->
+            <Style x:Key="CodeAreaStyle" TargetType="Border">
+                <Setter Property="Background" Value="{StaticResource CodeBackgroundBrush}"/>
+                <Setter Property="CornerRadius" Value="16"/>
+                <Setter Property="Padding" Value="20"/>
+                <Setter Property="BorderThickness" Value="1.5"/>
+                <Setter Property="BorderBrush" Value="#36537C"/>
+            </Style>
+
+            <!-- M30标签样式 -->
+            <Style x:Key="M30TagStyle" TargetType="Border">
+                <Setter Property="Background" Value="#D4E3FF"/>
+                <Setter Property="CornerRadius" Value="20"/>
+                <Setter Property="Padding" Value="10,5,10,5"/>
+                <Setter Property="BorderThickness" Value="1"/>
+                <Setter Property="BorderBrush" Value="#2B4B7A"/>
+            </Style>
+
+            <!-- 复选框样式优化 -->
+            <Style x:Key="CustomCheckBoxStyle" TargetType="CheckBox">
+                <Setter Property="FontSize" Value="14"/>
+                <Setter Property="FontWeight" Value="Medium"/>
+                <Setter Property="Foreground" Value="#1F3A5F"/>
+                <Setter Property="Margin" Value="2"/>
+                <Setter Property="VerticalContentAlignment" Value="Center"/>
+                <Setter Property="TextOptions.TextRenderingMode" Value="ClearType"/>
+                <Setter Property="TextOptions.TextFormattingMode" Value="Display"/>
+            </Style>
+
+
+
+            <Style x:Key="WorkOffsetDataGridStyle" TargetType="DataGrid">
+                <!-- 基础外观设置 -->
+                <Setter Property="Background" Value="#FFFFFF"/>
+                <Setter Property="BorderBrush" Value="#C0D0E5"/>
+                <Setter Property="BorderThickness" Value="1"/>
+                <Setter Property="RowBackground" Value="#FFFFFF"/>
+                <Setter Property="AlternatingRowBackground" Value="#F5F9FF"/>
+                <Setter Property="HorizontalGridLinesBrush" Value="#E0E8F0"/>
+                <Setter Property="VerticalGridLinesBrush" Value="#E0E8F0"/>
+
+                <Setter Property="FontFamily" Value="Segoe UI"/>
+                <Setter Property="FontSize" Value="18"/>
+
+                <!-- 列标头样式 -->
+                <Setter Property="ColumnHeaderStyle">
+                    <Setter.Value>
+                        <Style TargetType="DataGridColumnHeader">
+                            <Setter Property="Background" Value="#1F3A5F"/>
+                            <Setter Property="Foreground" Value="White"/>
+                            <Setter Property="FontWeight" Value="Bold"/>
+                            <Setter Property="FontSize" Value="16"/>
+                            <Setter Property="Height" Value="50"/>
+                            <Setter Property="HorizontalContentAlignment" Value="Center"/>
+                            <Setter Property="VerticalContentAlignment" Value="Center"/>
+                            <Setter Property="BorderBrush" Value="#2B4B7A"/>
+                            <Setter Property="BorderThickness" Value="0,0,1,0"/>
+                            <Setter Property="SnapsToDevicePixels" Value="True"/>
+                            <Setter Property="Template">
+                                <Setter.Value>
+                                    <ControlTemplate TargetType="DataGridColumnHeader">
+                                        <Grid>
+                                            <Border Background="{TemplateBinding Background}"
+                                            BorderBrush="{TemplateBinding BorderBrush}"
+                                            BorderThickness="{TemplateBinding BorderThickness}"
+                                            SnapsToDevicePixels="True">
+                                                <ContentPresenter HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
+                                                        VerticalAlignment="{TemplateBinding VerticalContentAlignment}"
+                                                        SnapsToDevicePixels="True"
+                                                        Margin="6,2"/>
+                                            </Border>
+                                            <!-- 右侧分隔线 -->
+                                            <Rectangle x:Name="VerticalSeparator" 
+                                               Width="1" 
+                                               Fill="#4A6180" 
+                                               HorizontalAlignment="Right" 
+                                               IsHitTestVisible="False"/>
+                                        </Grid>
+                                    </ControlTemplate>
+                                </Setter.Value>
+                            </Setter>
+                        </Style>
+                    </Setter.Value>
+                </Setter>
+
+                <!-- 单元格样式 - 基础样式，具体颜色通过触发器在Loaded事件中设置 -->
+                <Setter Property="CellStyle">
+                    <Setter.Value>
+                        <Style TargetType="DataGridCell">
+                            <Setter Property="Foreground" Value="#1F3A5F"/>
+                            <Setter Property="FontWeight" Value="Normal"/>
+                            <Setter Property="FontSize" Value="13"/>
+                     
+
+                        <Setter Property="HorizontalAlignment" Value="Center"/>
+                            <Setter Property="VerticalAlignment" Value="Center"/>
+                            <Setter Property="BorderBrush" Value="#E0E8F0"/>
+                            <Setter Property="BorderThickness" Value="0,0,1,1"/>
+                            <Setter Property="SnapsToDevicePixels" Value="True"/>
+                            <Setter Property="Template">
+                                <Setter.Value>
+                                    <ControlTemplate TargetType="DataGridCell">
+                                        <Border x:Name="cellBorder"
+                                        BorderBrush="{TemplateBinding BorderBrush}"
+                                        BorderThickness="{TemplateBinding BorderThickness}"
+                                        Background="{TemplateBinding Background}"
+                                        SnapsToDevicePixels="True">
+                                            <ContentPresenter x:Name="contentPresenter"
+                                                    HorizontalAlignment="{TemplateBinding HorizontalAlignment}"
+                                                    VerticalAlignment="{TemplateBinding VerticalAlignment}"
+                                                    SnapsToDevicePixels="True"
+                                                    Margin="6,2"/>
+                                        </Border>
+                                    </ControlTemplate>
+                                </Setter.Value>
+                            </Setter>
+                            <Style.Triggers>
+                                <Trigger Property="IsSelected" Value="True">
+                                    <Setter Property="Background" Value="#D4E3FF"/>
+                                    <Setter Property="Foreground" Value="#1F3A5F"/>
+                                    <Setter Property="BorderBrush" Value="#2B4B7A"/>
+                                </Trigger>
+                            </Style.Triggers>
+                        </Style>
+                    </Setter.Value>
+                </Setter>
+
+                <!-- 行标头样式 - 隐藏行标头 -->
+                <Setter Property="RowHeaderStyle">
+                    <Setter.Value>
+                        <Style TargetType="DataGridRowHeader">
+                            <Setter Property="Width" Value="0"/>
+                            <Setter Property="Visibility" Value="Collapsed"/>
+                        </Style>
+                    </Setter.Value>
+                </Setter>
+            </Style>
+            <DataTemplate DataType="{x:Type aaa:CalibrationModule}" x:Key="ToolHeadTemplate">
+                <Border Style="{StaticResource ChipStyle}">
+                    <CheckBox
+            Style="{StaticResource CustomCheckBoxStyle}"
+            IsChecked="{Binding IsSelected, Mode=TwoWay}">
+                        <CheckBox.Content>
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="{Binding Name}"></TextBlock>
+                                <TextBlock Text="·"></TextBlock>
+                                <TextBlock Text="{Binding CoordinateSystem}"></TextBlock>
+                            </StackPanel>
+                        </CheckBox.Content>
+                    </CheckBox>
+                </Border>
+            </DataTemplate>
+
+        </UserControl.Resources>
+
+
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="auto"/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+        <Border Grid.Column="0" BorderBrush="{StaticResource PrimaryBrush}" 
+            BorderThickness="2" 
+            CornerRadius="20"
+            Background="White"
+            Padding="2">
+            <Grid >
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+                <!-- 标定数据表格 -->
+                <GroupBox Header="标定数据"  FontSize="18" Grid.Row="0" Margin="5" Width="700">
+                    <DataGrid x:Name="dgCalibration" AutoGenerateColumns="True"
+                       
+                        AutoGeneratingColumn="DataGrid_AutoGeneratingColumn"
+                      Loaded="DataGrid_Loaded"
+                      ItemsSource="{Binding CalibrationTable}" 
+                       SelectionMode="Single"
+                      SelectionUnit="Cell"
+                      CanUserAddRows="False" CanUserDeleteRows="False"
+                      CellEditEnding="DataGrid_CellEditEnding"
+                      BeginningEdit="DataGrid_BeginningEdit"
+                  RowHeaderWidth="0"
+                  Style="{StaticResource WorkOffsetDataGridStyle}"
+                      Tag="Calibration"/>
+                </GroupBox>
+
+                <!-- 工件坐标表格 -->
+                <GroupBox Header="工件坐标"  FontSize="18" Grid.Row="1" Margin="5" Width="700">
+                    <DataGrid x:Name="dgWorkOffset" AutoGenerateColumns="True"
+                      Loaded="DataGrid_Loaded"
+                       AutoGeneratingColumn="DataGrid_AutoGeneratingColumn"
+                      ItemsSource="{Binding WorkOffsetTable}" 
+                      CanUserAddRows="False" CanUserDeleteRows="False"
+                      CellEditEnding="DataGrid_CellEditEnding"
+                      BeginningEdit="DataGrid_BeginningEdit"
+                      RowHeaderWidth="0"
+                      SelectionMode="Single"
+                      SelectionUnit="Cell"
+                      Style="{StaticResource WorkOffsetDataGridStyle}"
+                      Tag="WorkOffset"  >
+
+                    </DataGrid>
+                </GroupBox>
+
+                <!-- RTCP表格 -->
+                <GroupBox Header="RTCP" FontSize="18" Grid.Row="2" Margin="5" Width="700">
+                    <DataGrid x:Name="dgRtcp" AutoGenerateColumns="True"
+                      Loaded="DataGrid_Loaded"
+                       AutoGeneratingColumn="DataGrid_AutoGeneratingColumn"
+                      ItemsSource="{Binding RtcpTable}" 
+                      CanUserAddRows="False" CanUserDeleteRows="False"
+                      CellEditEnding="DataGrid_CellEditEnding"
+                      BeginningEdit="DataGrid_BeginningEdit"
+                     RowHeaderWidth="0"
+                       SelectionMode="Single"
+                      SelectionUnit="Cell"
+                      Style="{StaticResource WorkOffsetDataGridStyle}"
+                      Tag="Rtcp"/>
+                </GroupBox>
+
+                <!-- 宏变量表格 -->
+                <GroupBox Header="宏变量" FontSize="18" Grid.Row="3" Margin="5" Width="700">
+                    <DataGrid x:Name="dgMacro" AutoGenerateColumns="True"
+                      
+                      Loaded="DataGrid_Loaded"
+                       AutoGeneratingColumn="DataGrid_AutoGeneratingColumn"
+                      ItemsSource="{Binding MacroTable}" 
+                      CanUserAddRows="False" CanUserDeleteRows="False"
+                      CellEditEnding="DataGrid_CellEditEnding"
+                      BeginningEdit="DataGrid_BeginningEdit"
+                     RowHeaderWidth="0"
+                       SelectionMode="Single"
+                      SelectionUnit="Cell"
+                      Style="{StaticResource WorkOffsetDataGridStyle}"
+                      Tag="Macro"/>
+                </GroupBox>
+            </Grid>
+        </Border>
+
+        <!--Nc代码生成、查看器-->
+            <!-- 主边界容器 -->
+            <Border Grid.Column="1" BorderBrush="{StaticResource PrimaryBrush}" 
+            BorderThickness="2" 
+            CornerRadius="20"
+            Background="{StaticResource BackgroundBrush}"
+            Padding="2">
+
+                <!-- 内层内容容器 -->
+                <Border BorderBrush="{StaticResource BorderBrush}" 
+                BorderThickness="1" 
+                CornerRadius="18"
+                Background="{StaticResource BackgroundBrush}"
+                Padding="20">
+
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="*"/>
+                        </Grid.RowDefinitions>
+
+                        <!-- 头部标题 - 带下边界 -->
+                        <Border Grid.Row="0" 
+                        BorderBrush="{StaticResource BorderBrush}" 
+                        BorderThickness="0,0,0,1" 
+                        Padding="0,0,0,15" 
+                        Margin="0,0,0,15">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+
+                                <TextBlock Text="⚙️ NC代码生成器" 
+                                   FontSize="28" 
+                                   FontWeight="Bold" 
+                                   Foreground="{StaticResource PrimaryBrush}"
+                                   TextOptions.TextRenderingMode="ClearType"
+                                   TextOptions.TextFormattingMode="Display"
+                                   VerticalAlignment="Center"/>
+
+                                <TextBlock Grid.Column="1" 
+                                   Text="基于RTCP偏移 · 工位代码生成" 
+                                   FontSize="14" 
+                                   Foreground="{StaticResource SecondaryBrush}"
+                                   VerticalAlignment="Center"
+                                   HorizontalAlignment="Right"
+                                   FontStyle="Italic"/>
+                            </Grid>
+                        </Border>
+
+                        <!-- 主内容区域 -->
+                        <ScrollViewer Grid.Row="1" 
+                              VerticalScrollBarVisibility="Auto" 
+                              HorizontalScrollBarVisibility="Disabled"
+                              Margin="0,5,0,0">
+                            <StackPanel>
+
+                                <!-- 选择工位区域 - 带边界和背景 -->
+                                <Border Style="{StaticResource CardStyle}" Margin="0,0,0,20">
+                                    <StackPanel>
+                                        <TextBlock Text="📌 选择工位生成" 
+                                           Style="{StaticResource SectionTitleStyle}"/>
+
+                                        <!-- 工位选择区边界 -->
+                                        <Border BorderBrush="{StaticResource BorderBrush}" 
+                                        BorderThickness="1" 
+                                        CornerRadius="12" 
+                                        Padding="15" 
+                                        Margin="0,5,0,0"
+                                        Background="{StaticResource ChipBackgroundBrush}">
+                                            <WrapPanel>
+                                                <!-- 工位1 -->
+
+                                                <ItemsControl  
+                                            ItemsSource="{Binding ToolHeadBtns}"
+                                             ItemTemplate="{StaticResource ToolHeadTemplate}"
+                                            Tag="{Binding RelativeSource={RelativeSource AncestorType=Window}}" 
+                                          >
+                                                    <ItemsControl.ItemsPanel>
+                                                        <ItemsPanelTemplate>
+                                                            <UniformGrid Columns="{Binding ToolHeadBtns.Count }" HorizontalAlignment="Center"/>
+                                                        </ItemsPanelTemplate>
+                                                    </ItemsControl.ItemsPanel>
+                                                </ItemsControl>
+                                            </WrapPanel>
+                                        </Border>
+                                    </StackPanel>
+                                </Border>
+
+                                <!-- 操作按钮区域 - 带边界 -->
+                                <Border Style="{StaticResource CardStyle}" Margin="0,0,0,20">
+                                    <StackPanel>
+                                        <TextBlock Text="🎮 操作面板" 
+                                           Style="{StaticResource SectionTitleStyle}"/>
+
+                                        <!-- 按钮区域边界 -->
+                                        <Border BorderBrush="{StaticResource BorderBrush}" 
+                                        BorderThickness="1" 
+                                        CornerRadius="12" 
+                                        Padding="15" 
+                                        Background="{StaticResource ChipBackgroundBrush}">
+                                            <Grid>
+                                                <Grid.ColumnDefinitions>
+                                                    <ColumnDefinition Width="auto"/>
+
+                                                    <ColumnDefinition Width="auto"/>
+                                                </Grid.ColumnDefinitions>
+
+                                                <Button Content="⚡ 生成选中工位代码" 
+                                                Grid.Column="0"  
+                                                Style="{StaticResource ButtonPrimaryStyle}"
+                                                Margin="0,0,8,0"
+                                                Command="{Binding GenerateNcCodeCommand}"/>
+
+
+
+                                                <Button Content="📤 上传至CNC" 
+                                                Grid.Column="1"
+                                                Style="{StaticResource ButtonPrimaryStyle}"
+                                                Margin="8,0,0,0"
+                                                Command="{Binding SendToCncCommand}"/>
+                                            </Grid>
+                                        </Border>
+                                    </StackPanel>
+                                </Border>
+
+                                <!-- NC代码显示区域 - 带边界 -->
+                                <Border Style="{StaticResource CardStyle}">
+                                    <StackPanel>
+                                        <Grid Margin="0,0,0,10">
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="*"/>
+                                                <ColumnDefinition Width="Auto"/>
+                                            </Grid.ColumnDefinitions>
+
+                                            <TextBlock Text="📟 生成的 NC 代码" 
+                                               Style="{StaticResource SectionTitleStyle}" 
+                                               VerticalAlignment="Center"/>
+
+                                            <Border Grid.Column="1" 
+                                            Style="{StaticResource M30TagStyle}">
+                                                <TextBlock Text="M30 结尾" 
+                                                   FontSize="12" 
+                                                   FontWeight="SemiBold"
+                                                   Foreground="{StaticResource PrimaryBrush}"/>
+                                            </Border>
+                                        </Grid>
+
+                                        <!-- 代码显示框 - 增强边界 -->
+                                        <Border Style="{StaticResource CodeAreaStyle}" 
+                                        Height="320" 
+                                        Margin="0,5,0,0">
+                                            <ScrollViewer VerticalScrollBarVisibility="Auto" 
+                                                  HorizontalScrollBarVisibility="Auto"
+                                                  Background="Transparent">
+                                                <TextBlock Margin="0,10,0,0" Text="{Binding GeneratedCode}" 
+                                                   FontFamily="Consolas" 
+                                                   FontSize="20" 
+                                                   Foreground="{StaticResource CodeForegroundBrush}" 
+                                                   TextWrapping="Wrap"
+                                                   TextOptions.TextRenderingMode="ClearType"
+                                                   TextOptions.TextFormattingMode="Display"
+                                                   LineHeight="18"
+                                                   LineStackingStrategy="BlockLineHeight"/>
+                                            </ScrollViewer>
+                                        </Border>
+
+                                        <!-- 底部提示 - 带边界线 -->
+                                        <Border BorderBrush="{StaticResource BorderBrush}" 
+                                        BorderThickness="0,1,0,0" 
+                                        Margin="0,15,0,0" 
+                                        Padding="0,10,0,0">
+                                            <TextBlock Text="* 基于RTCP偏移 &amp; 坐标映射，勾选工位后生成完整块"
+                                               FontSize="11" 
+                                               Foreground="#5A6B89" 
+                                               HorizontalAlignment="Right"
+                                               FontStyle="Italic"/>
+                                        </Border>
+                                    </StackPanel>
+                                </Border>
+                            </StackPanel>
+                        </ScrollViewer>
+                    </Grid>
+                </Border>
+            </Border>
+        </Grid>
+
+
+</UserControl>

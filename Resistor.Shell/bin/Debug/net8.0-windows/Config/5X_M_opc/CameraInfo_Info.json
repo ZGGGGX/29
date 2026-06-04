@@ -1,0 +1,15 @@
+ [
+  {
+    "CameraId": "DA7022460",
+    "CameraName": "定位相机",
+    "CameraBrand": "HK",
+    "Functions": [ "CanTakePhoto", "CanRecord", "CanSetGain", "CanSetExposure", "CanSetCrossLine", "CanSetLight" ],
+    "HardwareId": "Camera_001"
+  },
+  {
+    "CameraId": "DA7022237",
+    "CameraName": "观墨相机1",
+    "CameraBrand": "HK",
+    "Functions": [ "CanTakePhoto", "CanSetGain", "CanSetExposure" ],
+    "HardwareId": "Camera_002"
+  }]

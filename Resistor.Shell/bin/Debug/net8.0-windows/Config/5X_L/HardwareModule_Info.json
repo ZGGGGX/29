@@ -1,0 +1,139 @@
+[
+  {
+    "HardwareId": "PLC_001",
+    "Name": "PLC",
+    "Type": "PLC",
+    "AttributeType": "PLC_S7",
+    "ConnectionString": "192.168.0.30",
+    "IsConnected": false
+  },
+  {
+    "HardwareId": "CNC_001",
+    "Name": "数控系统",
+    "Type": "CNC",
+    "AttributeType": "CNC_Lynuc",
+    "ConnectionString": "192.168.0.199",
+    "IsConnected": false
+  },
+  {
+    "HardwareId": "Inkjet_001",
+    "Name": "喷墨盒",
+    "Type": "Inkjet",
+    "AttributeType": "Inkjet_SIG",
+    "ConnectionString": "COM16",
+    "IsConnected": false
+  },
+  {
+    "HardwareId": "Heat_001",
+    "Name": "加热控制盒",
+    "Type": "Heat",
+    "AttributeType": "Heat_THKA",
+    "ConnectionString": "COM20",
+    "IsConnected": false
+  },
+  {
+    "HardwareId": "PiezoValve_001",
+    "Name": "压电阀",
+    "Type": "PiezoValve",
+    "AttributeType": "PiezoValve_KPS2000",
+    "ConnectionString": "COM21",
+    "IsConnected": false
+  },
+
+  {
+    "HardwareId": "UVLight_001",
+    "Name": "UV灯",
+    "Type": "UVLight",
+    "AttributeType": "UVLight_UVL",
+    "ConnectionString": "COM17",
+    "IsConnected": false
+  },
+  {
+    "HardwareId": "LedLight_001",
+    "Name": "24V光源--旁轴",
+    "Type": "Light",
+    "AttributeType": "LedLight_TSD",
+    "ConnectionString": "COM15",
+    "IsConnected": false
+  },
+  {
+    "HardwareId": "LedLight_002",
+    "Name": "5V光源--定位",
+    "Type": "Light",
+    "AttributeType": "LedLight_TSD",
+    "ConnectionString": "COM15",
+    "IsConnected": false
+  },
+  {
+    "HardwareId": "Camera_001",
+    "Name": "定位相机",
+    "Type": "Camera",
+    "AttributeType": "Camera_HK",
+    "ConnectionString": "DA8405349",
+    "IsConnected": false
+  },
+  {
+    "HardwareId": "Camera_002",
+    "Name": "观墨相机1",
+    "Type": "Camera",
+    "AttributeType": "Camera_HK",
+    "ConnectionString": "DA6774762",
+    "IsConnected": false
+  },
+  {
+    "HardwareId": "Camera_003",
+    "Name": "旁轴相机1",
+    "Type": "Camera",
+    "AttributeType": "Camera_HK",
+    "ConnectionString": "DA8405310",
+    "IsConnected": false
+  },
+  {
+    "HardwareId": "Camera_004",
+    "Name": "旁轴相机2",
+    "Type": "Camera",
+    "AttributeType": "Camera_HK",
+    "ConnectionString": "DA8405337",
+    "IsConnected": false
+  },
+  {
+    "HardwareId": "Camera_005",
+    "Name": "旁轴相机3",
+    "Type": "Camera",
+    "AttributeType": "Camera_HK",
+    "ConnectionString": "DA8405350",
+    "IsConnected": false
+  },
+  {
+    "HardwareId": "Amplifier_001",
+    "Name": "高压放大器",
+    "Type": "Amplifier",
+    "AttributeType": "ElectroFluid_ATA7030",
+    "ConnectionString": "COM19",
+    "IsConnected": false
+  },
+  {
+    "HardwareId": "Generator_001",
+    "Name": "信号发生器",
+    "Type": "Generator",
+    "AttributeType": "ElectroFluid_DG1022Z",
+    "ConnectionString": "192.168.0.37",
+    "IsConnected": false
+  },
+  {
+    "HardwareId": "GasFluidMFC_001",
+    "Name": "气体流量控制器",
+    "Type": "GasFluidMFC",
+    "AttributeType": "Aerosol_Alicat",
+    "ConnectionString": "COM23",
+    "IsConnected": false
+  },
+  {
+    "HardwareId": "PressureSensorC_001",
+    "Name": "压力传感器",
+    "Type": "PressureSensor",
+    "AttributeType": "Aerosol_Omega",
+    "ConnectionString": "COM22",
+    "IsConnected": false
+  }
+]

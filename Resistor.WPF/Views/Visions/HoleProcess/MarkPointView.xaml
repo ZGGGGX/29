@@ -1,0 +1,278 @@
+﻿<UserControl x:Class="Resistor.WPF.Views.Visions.HoleProcess.MarkPointView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:Resistor.WPF.Views.Visions.HoleProcess"
+             mc:Ignorable="d" 
+              xmlns:prism="http://prismlibrary.com/" 
+prism:ViewModelLocator.AutoWireViewModel="True"
+             >
+
+    <UserControl.Resources>
+        <LinearGradientBrush x:Key="BgBrush" StartPoint="0,0" EndPoint="1,1">
+            <GradientStop Color="#FFC8E2F0" Offset="0"/>
+            <GradientStop Color="#FFB0D0E6" Offset="1"/>
+        </LinearGradientBrush>
+        <LinearGradientBrush x:Key="CardBg" StartPoint="0,0" EndPoint="0,1">
+            <GradientStop Color="white" Offset="0"/>
+            <GradientStop Color="white" Offset="1"/>
+        </LinearGradientBrush>
+        <SolidColorBrush x:Key="HeaderBg" Color="#FFE1F0FA"/>
+        <SolidColorBrush x:Key="BorderColor" Color="#FFCAE2F2"/>
+        <SolidColorBrush x:Key="TextPrimary" Color="#FF1A5A7E"/>
+        <SolidColorBrush x:Key="TextSecondary" Color="#FF2C6B8F"/>
+        <SolidColorBrush x:Key="ButtonPrimary" Color="#FF2780A8"/>
+        <SolidColorBrush x:Key="ButtonSuccess" Color="#FF2A7F62"/>
+        <SolidColorBrush x:Key="ButtonWarning" Color="#FFD98C2B"/>
+        <SolidColorBrush x:Key="ButtonOutLine" Color="#FFEEF4FC"/>
+        <DropShadowEffect x:Key="CardShadow" BlurRadius="12" ShadowDepth="2" Opacity="0.12"/>
+
+        <Style x:Key="CardWithHeaderStyle" TargetType="HeaderedContentControl">
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="HeaderedContentControl">
+                        <Border Background="{StaticResource CardBg}"
+                                BorderBrush="{StaticResource BorderColor}"
+                                BorderThickness="1"
+                                CornerRadius="16"
+                                Effect="{StaticResource CardShadow}">
+                            <StackPanel>
+                                <Border Background="{StaticResource HeaderBg}"
+                                        Padding="12"
+                                        CornerRadius="16,16,0,0">
+                                    <ContentPresenter ContentSource="Header"
+                                                      RecognizesAccessKey="True"/>
+                                </Border>
+                                <ContentPresenter Margin="12" ContentSource="Content"/>
+                            </StackPanel>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </UserControl.Resources>
+
+    <Grid Margin="15" Cursor="Hand">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+
+        </Grid.RowDefinitions>
+
+        <!-- 标定模式 & 理论参考 -->
+        <HeaderedContentControl Grid.Row="0" Style="{StaticResource CardWithHeaderStyle}" Margin="0,0,0,15">
+            <HeaderedContentControl.Header>
+                <StackPanel Orientation="Horizontal">
+                    <TextBlock Text="标定模式 &amp; 理论参考" FontWeight="Bold" FontSize="14" Foreground="{StaticResource TextPrimary}"/>
+                </StackPanel>
+            </HeaderedContentControl.Header>
+            <StackPanel>
+                <Grid Margin="0,5">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="120"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock Text="Mark点类型" VerticalAlignment="Center" Foreground="{StaticResource TextSecondary}"/>
+                    <ComboBox Grid.Column="1" 
+                              ItemsSource="{Binding MarkTypeItems}" 
+                              SelectedValue="{Binding MarkType}" 
+                              DisplayMemberPath="Value" 
+                              SelectedValuePath="Key"
+                              Width="150" HorizontalAlignment="Left"/>
+                </Grid>
+                <Grid Margin="0,5">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="120"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock Text="理论连线方向(°)" VerticalAlignment="Center" Foreground="{StaticResource TextSecondary}"/>
+                    <TextBox Grid.Column="1" Text="{Binding RefAngle, UpdateSourceTrigger=PropertyChanged}" Width="100" HorizontalAlignment="Left"/>
+                </Grid>
+                <!-- 倍率选择（新增） -->
+                <Grid Margin="0,5">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="120"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock Text="相机倍率" VerticalAlignment="Center" Foreground="{StaticResource TextSecondary}"/>
+                    <ComboBox Grid.Column="1" ItemsSource="{Binding MagnificationOptions}" 
+                      SelectedItem="{Binding SelectedMagnification}" Width="150" HorizontalAlignment="Left"/>
+                </Grid>
+            </StackPanel>
+        </HeaderedContentControl>
+
+        <!-- 自动模式 · 双Mark点一次性识别 --><!--
+        <HeaderedContentControl Grid.Row="1" Style="{StaticResource CardWithHeaderStyle}" Margin="0,0,0,15">
+            <HeaderedContentControl.Header>
+                <TextBlock Text="自动模式 · 双Mark点一次性识别" FontWeight="Bold" FontSize="14" Foreground="{StaticResource TextPrimary}"/>
+            </HeaderedContentControl.Header>
+            <StackPanel>
+                <StackPanel Orientation="Horizontal">
+                    <TextBlock Text="相机视野同时覆盖两个Mark点:" Foreground="{StaticResource TextSecondary}" Margin="0,10,0,0"/>
+                    <Button Content="自动识别双点" Margin="20,4,0,0" Padding="12,5" 
+                            Background="{StaticResource ButtonPrimary}" Foreground="White" BorderThickness="0" Cursor="Hand"
+                            Command="{Binding AutoDetectCommand}"/>
+                    <Button x:Name="btnCalcFromAuto" Content="计算偏转角(自动点)" Margin="20,0,0,0" Padding="12,5" 
+                            Background="{StaticResource ButtonSuccess}" Foreground="White" BorderThickness="0" Cursor="Hand"
+                            Command="{Binding CalcFromAutoCommand}"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal">
+                    <Grid Margin="0,5">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="100"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Text="Mark1 机械坐标" VerticalAlignment="Center" Foreground="{StaticResource TextSecondary}"/>
+                        <StackPanel Grid.Column="1" Orientation="Horizontal">
+                            <TextBox x:Name="txtAutoX1" Width="100" Margin="0,0,5,0" IsReadOnly="True" 
+                                     Text="{Binding AutoMark1X, StringFormat=F3}" Background="#F0F0F0"/>
+                            <TextBox x:Name="txtAutoY1" Width="100" IsReadOnly="True" 
+                                     Text="{Binding AutoMark1Y, StringFormat=F3}" Background="#F0F0F0"/>
+                        </StackPanel>
+                    </Grid>
+                    <Grid Margin="20,5,0,5">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="100"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Text="Mark2 机械坐标" VerticalAlignment="Center" Foreground="{StaticResource TextSecondary}"/>
+                        <StackPanel Grid.Column="1" Orientation="Horizontal">
+                            <TextBox x:Name="txtAutoX2" Width="100" Margin="0,0,5,0" IsReadOnly="True" 
+                                     Text="{Binding AutoMark2X, StringFormat=F3}" Background="#F0F0F0"/>
+                            <TextBox x:Name="txtAutoY2" Width="100" IsReadOnly="True" 
+                                     Text="{Binding AutoMark2Y, StringFormat=F3}" Background="#F0F0F0"/>
+                        </StackPanel>
+                    </Grid>
+                </StackPanel>
+            </StackPanel>
+        </HeaderedContentControl>-->
+
+        <!-- 手动模式 · 分别记录两点 -->
+        <HeaderedContentControl Grid.Row="2" Style="{StaticResource CardWithHeaderStyle}" Margin="0,0,0,15">
+            <HeaderedContentControl.Header>
+                <TextBlock Text="手动模式 · 分别记录两点" FontWeight="Bold" FontSize="14" Foreground="{StaticResource TextPrimary}"/>
+            </HeaderedContentControl.Header>
+            <StackPanel>
+                <Grid Margin="0,5">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="100"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock Text="Mark1 机械坐标" VerticalAlignment="Center" Foreground="{StaticResource TextSecondary}"/>
+                    <StackPanel Grid.Column="1" Orientation="Horizontal">
+                        <TextBox x:Name="txtManualX1" Width="100" Margin="0,0,5,0" 
+                                 Text="{Binding ManualMark1X, UpdateSourceTrigger=PropertyChanged}"/>
+                        <TextBox x:Name="txtManualY1" Width="100" Margin="0,0,10,0" 
+                                 Text="{Binding ManualMark1Y, UpdateSourceTrigger=PropertyChanged}"/>
+                        <Button x:Name="btnSetFromCurPos1" Content="从当前机床读取" Padding="8,5" 
+                                Background="{StaticResource ButtonOutLine}" BorderBrush="{StaticResource BorderColor}" BorderThickness="1" Cursor="Hand"
+                                Command="{Binding SetFromCurrentPos1Command}"/>
+                    </StackPanel>
+                </Grid>
+                <Grid Margin="0,5">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="100"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock Text="Mark2 机械坐标" VerticalAlignment="Center" Foreground="{StaticResource TextSecondary}"/>
+                    <StackPanel Grid.Column="1" Orientation="Horizontal">
+                        <TextBox x:Name="txtManualX2" Width="100" Margin="0,0,5,0" 
+                                 Text="{Binding ManualMark2X, UpdateSourceTrigger=PropertyChanged}"/>
+                        <TextBox x:Name="txtManualY2" Width="100" Margin="0,0,10,0" 
+                                 Text="{Binding ManualMark2Y, UpdateSourceTrigger=PropertyChanged}"/>
+                        <Button x:Name="btnSetFromCurPos2" Content="从当前机床读取" Padding="8,5" 
+                                Background="{StaticResource ButtonOutLine}" BorderBrush="{StaticResource BorderColor}" BorderThickness="1" Cursor="Hand"
+                                Command="{Binding SetFromCurrentPos2Command}"/>
+                    </StackPanel>
+                </Grid>
+                <StackPanel Orientation="Horizontal">
+                    <Button x:Name="btnAutoFineAlign" Content="中心校准" Margin="0,5,0,0" Padding="12,5" 
+                            Background="{StaticResource ButtonWarning}" Foreground="White" BorderThickness="0" Cursor="Hand"
+                            Command="{Binding CenterCalibrateCommand}"/>
+                    <Button x:Name="btnCalcFromManual" Content="计算偏转角(手动)" Margin="20,5,0,0" Padding="12,5" 
+                            Background="{StaticResource ButtonSuccess}" Foreground="White" BorderThickness="0" Cursor="Hand"
+                            Command="{Binding CalcFromManualCommand}"/>
+                </StackPanel>
+            </StackPanel>
+        </HeaderedContentControl>
+
+
+        <!-- 高级图像参数调节（可折叠） --><!--
+        <HeaderedContentControl Grid.Row="3" Style="{StaticResource CardWithHeaderStyle}" Margin="0,0,0,15">
+            <HeaderedContentControl.Header>
+                <StackPanel Orientation="Horizontal">
+                    <TextBlock Text="图像预处理参数" FontWeight="Bold" FontSize="14" Foreground="{StaticResource TextPrimary}"/>
+                    <Button Content="应用并刷新预览" Command="{Binding ApplyPreviewCommand}" 
+                    Margin="20,0,0,0" Padding="8,4" />
+                </StackPanel>
+            </HeaderedContentControl.Header>
+            <StackPanel>
+                <WrapPanel Margin="0,5">
+                    <TextBlock Text="高斯模糊 Sigma" VerticalAlignment="Center" Width="100"/>
+                    <Slider Minimum="0" Maximum="5" SmallChange="0.1" LargeChange="0.5" 
+                    Value="{Binding GaussianSigma}" Width="150" TickFrequency="0.5" IsSnapToTickEnabled="True"/>
+                    <TextBlock Text="{Binding GaussianSigma, StringFormat='F1'}" Width="40" Margin="5,0"/>
+                </WrapPanel>
+                <WrapPanel Margin="0,5">
+                    <TextBlock Text="二值化方法" VerticalAlignment="Center" Width="100"/>
+                    <ComboBox ItemsSource="{Binding BinaryMethodItems}" SelectedValue="{Binding SelectedBinaryMethod}" 
+                      DisplayMemberPath="Value" SelectedValuePath="Key" Width="120"/>
+                </WrapPanel>
+                <WrapPanel Margin="0,5">
+                    <TextBlock Text="阈值 (固定法)" VerticalAlignment="Center" Width="100"/>
+                    <Slider Minimum="0" Maximum="255" SmallChange="5" Value="{Binding FixedThresholdValue}" Width="150"/>
+                    <TextBlock Text="{Binding FixedThresholdValue, StringFormat='F0'}" Width="40" Margin="5,0"/>
+                </WrapPanel>
+                <WrapPanel Margin="0,5">
+                    <TextBlock Text="自适应块大小" VerticalAlignment="Center" Width="100"/>
+                    <Slider Minimum="3" Maximum="51" SmallChange="2" LargeChange="4" 
+                    Value="{Binding AdaptiveBlockSize}" Width="150" IsSnapToTickEnabled="True" TickFrequency="2"/>
+                    <TextBlock Text="{Binding AdaptiveBlockSize, StringFormat='F0'}" Width="40" Margin="5,0"/>
+                </WrapPanel>
+                <WrapPanel Margin="0,5">
+                    <TextBlock Text="形态学闭运算核" VerticalAlignment="Center" Width="100"/>
+                    <Slider Minimum="1" Maximum="15" SmallChange="1" Value="{Binding MorphKernelSize}" Width="150" TickFrequency="1" IsSnapToTickEnabled="True"/>
+                    <TextBlock Text="{Binding MorphKernelSize, StringFormat='F0'}" Width="40" Margin="5,0"/>
+                </WrapPanel>
+                <Button Content="重置默认参数" Command="{Binding ResetImageParamsCommand}" Margin="0,5" HorizontalAlignment="Left" />
+            </StackPanel>
+        </HeaderedContentControl>-->
+        <!-- 旋转角度结果 -->
+        <HeaderedContentControl Grid.Row="4" Style="{StaticResource CardWithHeaderStyle}" Margin="0,0,0,15">
+            <HeaderedContentControl.Header>
+                <TextBlock Text="旋转角度结果" FontWeight="Bold" FontSize="12" Foreground="{StaticResource TextPrimary}"/>
+            </HeaderedContentControl.Header>
+            <StackPanel>
+                <Border Background="#FFEEF4FA" CornerRadius="16" Padding="12" Margin="0,0,0,10">
+                    <StackPanel>
+                        <TextBlock Text="工件偏转角 (逆时针为正)" TextAlignment="Center" Foreground="{StaticResource TextSecondary}"/>
+                        <TextBlock  Text="{Binding RotationAngle, StringFormat=F3}" 
+                                   FontSize="30" FontWeight="Bold" Foreground="{StaticResource TextPrimary}" TextAlignment="Center" FontFamily="Consolas"/>
+                    </StackPanel>
+                </Border>
+                <Grid Margin="0,5">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="100"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock Text="等效弧度" VerticalAlignment="Center" Foreground="{StaticResource TextSecondary}"/>
+                    <TextBlock x:Name="tbRadValue" Grid.Column="1" Text="{Binding RadValue, StringFormat=F5}" FontFamily="Consolas"/>
+                </Grid>
+                <Separator Margin="0,10"/>
+                <WrapPanel Margin="0,0,0,10">
+                    <Button x:Name="btnApplyG68" Content="应用旋转补偿 (模拟G68)" Padding="12,5" 
+                            Background="{StaticResource ButtonPrimary}" Foreground="White" BorderThickness="0" Cursor="Hand" Margin="0,0,10,0"
+                            Command="{Binding ApplyG68Command}"/>
+                    <Button x:Name="btnResetAngle" Content="重置角度" Padding="12,5" 
+                            Background="{StaticResource ButtonOutLine}" BorderBrush="{StaticResource BorderColor}" BorderThickness="1" Cursor="Hand"
+                            Command="{Binding ResetAngleCommand}"/>
+                </WrapPanel>
+            </StackPanel>
+        </HeaderedContentControl>
+    </Grid>
+
+</UserControl>

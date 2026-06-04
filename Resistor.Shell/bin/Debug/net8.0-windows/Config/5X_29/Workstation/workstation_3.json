@@ -1,0 +1,227 @@
+   {
+   "StationIndex": 3,
+  "StationName": "工位3",
+  "StationPos": {
+    "UP": {
+      "Description": "工位3UP",
+      "HardwareId": 1,
+      "HardwareAddrCode": "DB_WorkStation.StationPosition[3].StationPosition.UP",
+      "DataType": "Bool",
+      "CurrentValue": false
+    },
+   "DOWN": {
+     "Description": "工位3DOWN",
+     "HardwareId": 1,
+     "HardwareAddrCode": "DB_WorkStation.StationPosition[3].StationPosition.DOWN",
+     "DataType": "Bool",
+     "CurrentValue": false
+   }
+  },
+  "WorkHeadTypeAddr": {
+    "Description": "打印头类型",
+    "HardwareId": 1,
+    "HardwareAddrCode": "DB_WorkStation.StationPosition[].HeadType",
+    "DataType": "Int",
+    "CurrentValue": 11
+  },
+  "WorkHeadNoAddr": {
+    "Description": "工作头编号",
+    "HardwareId": 1,
+    "HardwareAddrCode": "DB_WorkStation.StationPosition[3].HeadType_number",
+    "DataType": "Int",
+    "CurrentValue": 1
+  },
+  "GasIndexAddr": {
+    "Description": "气路位置",
+    "HardwareId": 1,
+    "HardwareAddrCode": "DB_WorkStation.StationPosition[3].GasIndex",
+    "DataType": "Int",
+    "CurrentValue": 0
+  },
+  "WorkHeadName": null,
+ 
+
+  "PPressurePVAddr": {
+    "Description": "正压比例阀3当前气压",
+    "HardwareId": 1,
+    "HardwareAddrCode": "DB_PLC_PC.Positive_pressure_proportional_valve_3_Current_air_pressure",
+    "DataType": 6,
+    "CurrentValue": 0.0
+  },
+  "NPressurePVAddr": {
+    "Description": "负压比例阀3当前气压",
+    "HardwareId": 1,
+    "HardwareAddrCode": "DB_PLC_PC.Negative_pressure_proportional_valve_3_Current_air_pressure",
+    "DataType": 6,
+    "CurrentValue": 0.0
+  },
+  "StationPara": {
+    "Para1": {
+      "Description": "工位参数1",
+      "HardwareId": 1,
+      "HardwareAddrCode": "DB_WorkStation.StationPosition[3].StationParameter.Para1",
+      "DataType": "Real",
+      "CurrentValue": 0.0
+    },
+    "Para2": {
+      "Description": "工位参数2",
+      "HardwareId": 1,
+      "HardwareAddrCode": "DB_WorkStation.StationPosition[3].StationParameter.Para2",
+      "DataType": "Real",
+      "CurrentValue": 0.0
+    },
+    "Para3": {
+      "Description": "工位参数3",
+      "HardwareId": 1,
+      "HardwareAddrCode": "DB_WorkStation.StationPosition[3].StationParameter.Para3",
+      "DataType": "Real",
+      "CurrentValue": 0.0
+    },
+    "Para4": {
+      "Description": "工位参数4",
+      "HardwareId": 1,
+      "HardwareAddrCode": "DB_WorkStation.StationPosition[3].StationParameter.Para4",
+      "DataType": "Real",
+      "CurrentValue": 0.0
+    }
+  },
+  "PrintPara": {
+    "Para1": {
+      "Description": "打印参数1",
+      "HardwareId": 1,
+      "HardwareAddrCode": "DB_WorkStation.StationPosition[3].PrintParameter.Para1",
+      "DataType": "Real",
+      "CurrentValue": 0.0
+    },
+    "Para2": {
+      "Description": "打印参数2",
+      "HardwareId": 1,
+      "HardwareAddrCode": "DB_WorkStation.StationPosition[3].PrintParameter.Para2",
+      "DataType": "Real",
+      "CurrentValue": 0.0
+    },
+    "Para3": {
+      "Description": "打印参数3",
+      "HardwareId": 1,
+      "HardwareAddrCode": "DB_WorkStation.StationPosition[3].PrintParameter.Para3",
+      "DataType": "Real",
+      "CurrentValue": 0.0
+    },
+    "Para4": {
+      "Description": "打印参数4",
+      "HardwareId": 1,
+      "HardwareAddrCode": "DB_WorkStation.StationPosition[3].PrintParameter.Para4",
+      "DataType": "Real",
+      "CurrentValue": 0.0
+    }
+  },
+  "CleanPara": {
+    "Para1": {
+      "Description": "清洗参数1",
+      "HardwareId": 1,
+      "HardwareAddrCode": "DB_WorkStation.StationPosition[3].CleanParameter.Para1",
+      "DataType": "Real",
+      "CurrentValue": 0.0
+    },
+    "Para2": {
+      "Description": "清洗参数2",
+      "HardwareId": 1,
+      "HardwareAddrCode": "DB_WorkStation.StationPosition[3].CleanParameter.Para2",
+      "DataType": "Real",
+      "CurrentValue": 0.0
+    },
+    "Para3": {
+      "Description": "清洗参数3",
+      "HardwareId": 1,
+      "HardwareAddrCode": "DB_WorkStation.StationPosition[3].CleanParameter.Para3",
+      "DataType": "Real",
+      "CurrentValue": 0.0
+    },
+    "Para4": {
+      "Description": "清洗参数4",
+      "HardwareId": 1,
+      "HardwareAddrCode": "DB_WorkStation.StationPosition[3].CleanParameter.Para4",
+      "DataType": "Real",
+      "CurrentValue": 0.0
+    },
+    "Para5": {
+      "Description": "清洗参数5",
+      "HardwareId": 1,
+      "HardwareAddrCode": "DB_WorkStation.StationPosition[3].CleanParameter.Para5",
+      "DataType": "Real",
+      "CurrentValue": 0.0
+    },
+    "Para6": {
+      "Description": "清洗参数6",
+      "HardwareId": 1,
+      "HardwareAddrCode": "DB_WorkStation.StationPosition[3].CleanParameter.Para6",
+      "DataType": "Real",
+      "CurrentValue": 0.0
+    }
+  },
+  "PrintOperatePara": {
+    "OperateMode": {
+      "Description": "工位3工作模式",
+      "HardwareType": 0,
+      "HardwareAddrCode": "DB_PC_Operational.PC_OP[3].work_mode",
+      "DataType": "INT",
+      "CurrentValue": 0
+    },
+    "Para1": {
+      "Description": "工位3开关",
+      "HardwareType": 0,
+      "HardwareAddrCode": "DB_PC_Operational.PC_OP[3].OP1",
+      "DataType": "Bool",
+      "CurrentValue": false
+    },
+    "Para2": {
+      "Description": "备用",
+      "HardwareType": 0,
+      "HardwareAddrCode": "DB_PC_Operational.PC_OP[3].OP2",
+      "DataType": "Bool",
+      "CurrentValue": false
+    },
+    "Para3": {
+      "Description": "备用",
+      "HardwareType": 0,
+      "HardwareAddrCode": "DB_PC_Operational.PC_OP[3].OP3",
+      "DataType": "Bool",
+      "CurrentValue": false
+    },
+    "Para4": {
+      "Description": "备用",
+      "HardwareType": 0,
+      "HardwareAddrCode": "DB_PC_Operational.PC_OP[3].OP4",
+      "DataType": "Bool",
+      "CurrentValue": false
+    },
+    "Para5": {
+      "Description": "备用",
+      "HardwareType": 0,
+      "HardwareAddrCode": "DB_PC_Operational.PC_OP[3].OP5",
+      "DataType": "Bool",
+      "CurrentValue": false
+    },
+    "Para6": {
+      "Description": "备用",
+      "HardwareType": 0,
+      "HardwareAddrCode": "DB_PC_Operational.PC_OP[3].OP6",
+      "DataType": "Bool",
+      "CurrentValue": false
+    },
+    "Para7": {
+      "Description": "备用",
+      "HardwareType": 0,
+      "HardwareAddrCode": "DB_PC_Operational.PC_OP[3].OP7",
+      "DataType": "Bool",
+      "CurrentValue": false
+    },
+    "Para8": {
+      "Description": "备用",
+      "HardwareType": 0,
+      "HardwareAddrCode": "DB_PC_Operational.PC_OP[3].OP8",
+      "DataType": "Bool",
+      "CurrentValue": false
+    }
+  }
+}

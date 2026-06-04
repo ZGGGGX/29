@@ -1,0 +1,109 @@
+{
+  "CNCErrAddrDatas": null,
+  "PiezoErrAddrDatas": null,
+  "PlcAlarmErrAddrDatas": [
+    {
+      "Description": "Alarm_1_16",
+      "HardwareId": 1,
+      "HardwareAddrCode": "DB25.DBW0.0",
+      "DataType": "Word",
+      "CurrentValue": 0
+    },
+    {
+      "Description": "Alarm_17_32",
+      "HardwareId": 1,
+      "HardwareAddrCode": "DB25.DBW2.0",
+      "DataType": "Word",
+      "CurrentValue": 0
+    },
+    {
+      "Description": "Alarm33_48",
+      "HardwareId": 1,
+      "HardwareAddrCode": "DB25.DBW4.0",
+      "DataType": "Word",
+      "CurrentValue": 0
+    },
+    {
+      "Description": "Alarm_49_64",
+      "HardwareId": 1,
+      "HardwareAddrCode": "DB25.DBW6.0",
+      "DataType": "Word",
+      "CurrentValue": 0
+    },
+    {
+      "Description": "Alarm_65_80",
+      "HardwareId": 1,
+      "HardwareAddrCode": "DB25.DBW8.0",
+      "DataType": "Word",
+      "CurrentValue": 0
+    },
+    {
+      "Description": "Alarm_81_96",
+      "HardwareId": 1,
+      "HardwareAddrCode": "DB25.DBW10.0",
+      "DataType": "Word",
+      "CurrentValue": 0
+    },
+    {
+      "Description": "Alarm_97_112",
+      "HardwareId": 1,
+      "HardwareAddrCode": "DB25.DBW12.0",
+      "DataType": "Word",
+      "CurrentValue": 0
+    }
+  ],
+  "PlcWarningErrAddrDatas": [
+    {
+      "Description": "warning_1_16",
+      "HardwareId": 1,
+      "HardwareAddrCode": "DB27.DBW0.0",
+      "DataType": "Word",
+      "CurrentValue": 0
+    },
+    {
+      "Description": "warning_17_32",
+      "HardwareId": 1,
+      "HardwareAddrCode": "DB27.DBW2.0",
+      "DataType": "Word",
+      "CurrentValue": 0
+    },
+    {
+      "Description": "warning_33_48",
+      "HardwareId": 1,
+      "HardwareAddrCode": "DB27.DBW4.0",
+      "DataType": "Word",
+      "CurrentValue": 0
+    },
+    {
+      "Description": "warning_49_64",
+      "HardwareId": 1,
+      "HardwareAddrCode": "DB27.DBW6.0",
+      "DataType": "Word",
+      "CurrentValue": 0
+    },
+    {
+      "Description": "warning_65_80",
+      "HardwareId": 1,
+      "HardwareAddrCode": "DB27.DBW8.0",
+      "DataType": "Word",
+      "CurrentValue": 0
+    },
+    {
+      "Description": "warning_81_96",
+      "HardwareId": 1,
+      "HardwareAddrCode": "DB27.DBW10.0",
+      "DataType": "Word",
+      "CurrentValue": 0
+    },
+    {
+      "Description": "warning_97_112",
+      "HardwareId": 1,
+      "HardwareAddrCode": "DB27.DBW12.0",
+      "DataType": "Word",
+      "CurrentValue": 0
+    }
+  ]
+
+
+}
+  

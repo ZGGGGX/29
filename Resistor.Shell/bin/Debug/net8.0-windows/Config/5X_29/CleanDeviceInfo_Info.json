@@ -1,0 +1,168 @@
+ [
+    {
+      "HeadName": "直写打印头",
+      "新卷布厚度": {
+        "Description": "新卷布厚度",
+        "HardwareType": 0,
+        "HardwareAddrCode": "DB_HeadMaintain.ZXHeadClean.New_thickness",
+        "DataType": "Real",
+        "CurrentValue": 72.8
+      },
+      "步单层厚度": {
+        "Description": "步单层厚度",
+        "HardwareType": 0,
+        "HardwareAddrCode": "DB_HeadMaintain.ZXHeadClean.step_thickness",
+        "DataType": "Real",
+        "CurrentValue": 0.1
+      },
+      "设定步长": {
+        "Description": "设定步长",
+        "HardwareType": 0,
+        "HardwareAddrCode": "DB_HeadMaintain.ZXHeadClean.Set_step_size",
+        "DataType": "Real",
+        "CurrentValue": 30.0
+      },
+      "设定清洗时间": {
+        "Description": "设定清洗时间",
+        "HardwareType": 0,
+        "HardwareAddrCode": "DB_HeadMaintain.ZXHeadClean.Set_washing_time",
+        "DataType": "DInt",
+        "CurrentValue": 5
+      },
+      "清洗启动": {
+        "Description": "清洗启动",
+        "HardwareType": 0,
+        "HardwareAddrCode": "DB_HeadMaintain.ZXHeadClean.Start",
+        "DataType": "Bool",
+        "CurrentValue": false
+      },
+      "实时位置": {
+        "Description": "实时位置",
+        "HardwareType": 0,
+        "HardwareAddrCode": "DB_PLC_PC.Stepper_motor_control.Current_location",
+        "DataType": "Real",
+        "CurrentValue": 0.0
+      },
+      "实时速度": {
+        "Description": "实时速度",
+        "HardwareType": 0,
+        "HardwareAddrCode": "DB_PLC_PC.Stepper_motor_control.Current_Speed",
+        "DataType": "Real",
+        "CurrentValue": 0.0
+      },
+      "准备就绪": {
+        "Description": "准备就绪",
+        "HardwareType": 0,
+        "HardwareAddrCode": "DB_PLC_PC.Stepper_motor_control.Ready",
+        "DataType": "Bool",
+        "CurrentValue": false
+      },
+      "故障": {
+        "Description": "故障",
+        "HardwareType": 0,
+        "HardwareAddrCode": "DB_PLC_PC.Stepper_motor_control.Fault",
+        "DataType": "Bool",
+        "CurrentValue": false
+      },
+      "运行中": {
+        "Description": "运行中",
+        "HardwareType": 0,
+        "HardwareAddrCode": "DB_PLC_PC.Stepper_motor_control.Running",
+        "DataType": "Bool",
+        "CurrentValue": false
+      }
+    },
+    {
+      "HeadName": "压电阀打印头",
+      "新卷布厚度": {
+        "Description": "新卷布厚度",
+        "HardwareType": 0,
+        "HardwareAddrCode": "DB_HeadMaintain.YDFHeadClean.New_thickness",
+        "DataType": "Real",
+        "CurrentValue": 72.8
+      },
+      "步单层厚度": {
+        "Description": "步单层厚度",
+        "HardwareType": 0,
+        "HardwareAddrCode": "DB_HeadMaintain.YDFHeadClean.step_thickness",
+        "DataType": "Real",
+        "CurrentValue": 0.1
+      },
+      "设定步长": {
+        "Description": "设定步长",
+        "HardwareType": 0,
+        "HardwareAddrCode": "DB_HeadMaintain.YDFHeadClean.Set_step_size",
+        "DataType": "Real",
+        "CurrentValue": 30.0
+      },
+      "设定清洗时间": {
+        "Description": "设定清洗时间",
+        "HardwareType": 0,
+        "HardwareAddrCode": "DB_HeadMaintain.YDFHeadClean.Set_washing_time",
+        "DataType": "DInt",
+        "CurrentValue": 5
+      },
+      "清洗启动": {
+        "Description": "清洗启动",
+        "HardwareType": 0,
+        "HardwareAddrCode": "DB_HeadMaintain.YDFHeadClean.Start",
+        "DataType": "Bool",
+        "CurrentValue": false
+      },
+      "实时位置": {
+        "Description": "实时位置",
+        "HardwareType": 0,
+        "HardwareAddrCode": "DB_PLC_PC.Stepper_motor_contro2.Current_location",
+        "DataType": "Real",
+        "CurrentValue": 0.0
+      },
+      "实时速度": {
+        "Description": "实时速度",
+        "HardwareType": 0,
+        "HardwareAddrCode": "DB_PLC_PC.Stepper_motor_contro2.Current_Speed",
+        "DataType": "Real",
+        "CurrentValue": 0.0
+      },
+      "准备就绪": {
+        "Description": "准备就绪",
+        "HardwareType": 0,
+        "HardwareAddrCode": "DB_PLC_PC.Stepper_motor_contro2.Ready",
+        "DataType": "Bool",
+        "CurrentValue": false
+      },
+      "故障": {
+        "Description": "故障",
+        "HardwareType": 0,
+        "HardwareAddrCode": "DB_PLC_PC.Stepper_motor_contro2.Fault",
+        "DataType": "Bool",
+        "CurrentValue": false
+      },
+      "运行中": {
+        "Description": "运行中",
+        "HardwareType": 0,
+        "HardwareAddrCode": "DB_PLC_PC.Stepper_motor_contro2.Running",
+        "DataType": "Bool",
+        "CurrentValue": false
+      }
+    },
+    {
+      "HeadName": "喷墨打印头",
+      "新卷布厚度": null,
+      "步单层厚度": null,
+      "设定步长": null,
+      "设定清洗时间": null,
+      "清洗启动": {
+        "Description": "清洗启动",
+        "HardwareId": 0,
+        "HardwareAddrCode": "DB_HeadMaintain.PMFHeadClean",
+        "DataType": 0,
+        "CurrentValue": false
+      },
+      "实时位置": null,
+      "实时速度": null,
+      "准备就绪": null,
+      "故障": null,
+      "运行中": null
+    }
+  ]
+ 

@@ -1,0 +1,167 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    
+                    xmlns:AerosolGasFluidModel ="clr-namespace:CEPCSYS.SharedKernel.DTOs.AerosolModels;assembly=CEPCSYS.SharedKernel" 
+                    xmlns:i="http://schemas.microsoft.com/xaml/behaviors" 
+                    xmlns:keyboard="clr-namespace:KeyBoard.WPF.Behavior;assembly=KeyBoard.WPF">
+
+    <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="pack://application:,,,/Resistor.WPF;component/Resources/Styles/Core/Fonts.xaml"/>
+        <ResourceDictionary Source="pack://application:,,,/Resistor.WPF;component/Resources/Styles/Core/Converters.xaml"/>
+        <ResourceDictionary Source="pack://application:,,,/Resistor.WPF;component/Resources/Styles/Controls/ButtonStyles.xaml"/>
+        <ResourceDictionary Source="pack://application:,,,/Resistor.WPF;component/Resources/Styles/Controls/TextBoxStyles.xaml"/>
+
+    </ResourceDictionary.MergedDictionaries>
+
+    <DataTemplate DataType="{x:Type AerosolGasFluidModel:AerosolGasFluidData}" x:Key="AerosolGasFluidTemplate">
+
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="auto"/>
+                <RowDefinition Height="auto"/>
+                <RowDefinition Height="auto"/>
+                <RowDefinition Height="auto"/>
+                <RowDefinition Height="auto"/>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+
+            <StackPanel Grid.Row="0">
+                <TextBlock  Text="{Binding DeviceId}" HorizontalAlignment="Center" FontSize="20"></TextBlock>
+                <TextBlock  Text="{Binding DeviceName}" HorizontalAlignment="Center" FontSize="20"></TextBlock>
+            </StackPanel>
+            <StackPanel Grid.Row="1" Grid.Column="0" Orientation="Vertical"  Background="White"  HorizontalAlignment="Center">
+
+                <TextBlock Text="绝对压力" FontSize="20" FontWeight="Bold" Foreground="#194E78" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+
+                <Border HorizontalAlignment="Left" Background="#F0F8FF" Width="180" CornerRadius="25" Margin="0,0,0,10">
+                    <StackPanel  Orientation="Horizontal"  Margin="10,0,0,0">
+
+                        <TextBlock  Text="{Binding AbsolutePressurePSIA , StringFormat={}{0:F2}}"  Margin="10,0,0,0"
+                                                   Foreground="#BE5E40" FontFamily="{StaticResource DigitalFont}" 
+                                                  FontSize="35" Width=" 100"></TextBlock>
+                        <TextBlock Text="PSIA" FontSize="15" Margin="2,10,0,0"></TextBlock>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+            <StackPanel Grid.Row="1" Grid.Column="1" Orientation="Vertical"  Background="White"  HorizontalAlignment="Center">
+
+                <TextBlock Text="温度" FontSize="20" FontWeight="Bold" Foreground="#194E78" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+
+                <Border HorizontalAlignment="Left" Background="#F0F8FF" Width="180" CornerRadius="25" Margin="0,0,0,10">
+                    <StackPanel  Orientation="Horizontal"  Margin="10,0,0,0">
+
+                        <TextBlock  Text="{Binding TemperatureCelsius , StringFormat={}{0:F2}}"  Margin="10,0,0,0"
+                                            Foreground="#BE5E40" FontFamily="{StaticResource DigitalFont}" 
+                                           FontSize="35" Width=" 100"></TextBlock>
+                        <TextBlock Text="℃" FontSize="15" Margin="2,10,0,0"></TextBlock>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+            <StackPanel Grid.Row="1" Grid.Column="2" Orientation="Vertical"  Background="White"  HorizontalAlignment="Center">
+
+                <TextBlock Text="体积流量" FontSize="20" FontWeight="Bold" Foreground="#194E78" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+
+                <Border HorizontalAlignment="Left" Background="#F0F8FF" Width="180" CornerRadius="25" Margin="0,0,0,10">
+                    <StackPanel  Orientation="Horizontal"  Margin="10,0,0,0">
+
+                        <TextBlock  Text="{Binding VolumeFlowCCM , StringFormat={}{0:F2}}"  Margin="10,0,0,0"
+                                            Foreground="#BE5E40" FontFamily="{StaticResource DigitalFont}" 
+                                           FontSize="35" Width=" 100"></TextBlock>
+                        <TextBlock Text="CCM" FontSize="15" Margin="2,10,0,0"></TextBlock>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+            <StackPanel Grid.Row="2" Grid.Column="0" Orientation="Vertical"  Background="White"  HorizontalAlignment="Center">
+
+                <TextBlock Text="质量流量" FontSize="20" FontWeight="Bold" Foreground="#194E78" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+
+                <Border HorizontalAlignment="Left" Background="#F0F8FF" Width="180" CornerRadius="25" Margin="0,0,0,10">
+                    <StackPanel  Orientation="Horizontal"  Margin="10,0,0,0">
+
+                        <TextBlock  Text="{Binding MassFlowSCCM , StringFormat={}{0:F2}}"  Margin="10,0,0,0"
+                                            Foreground="#BE5E40" FontFamily="{StaticResource DigitalFont}" 
+                                           FontSize="35" Width=" 100"></TextBlock>
+                        <TextBlock Text="SCCM" FontSize="15" Margin="2,10,0,0"></TextBlock>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+            <StackPanel Grid.Row="2" Grid.Column="1" Orientation="Vertical"  Background="White"  HorizontalAlignment="Center">
+
+                <TextBlock Text="质量流量设定值" FontSize="20" FontWeight="Bold" Foreground="#194E78" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+
+                <Border HorizontalAlignment="Left" Background="#F0F8FF" Width="180" CornerRadius="25" Margin="0,0,0,10">
+                    <StackPanel  Orientation="Horizontal"  Margin="10,0,0,0">
+
+                        <TextBlock  Text="{Binding MassFlowSetPointSCCM , StringFormat={}{0:F2}}"  Margin="10,0,0,0"
+                                            Foreground="#BE5E40" FontFamily="{StaticResource DigitalFont}" 
+                                           FontSize="35" Width=" 100"></TextBlock>
+                        <TextBlock Text="SCCM" FontSize="15" Margin="2,10,0,0"></TextBlock>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+            <StackPanel Grid.Row="2" Grid.Column="2" Orientation="Vertical"  Background="White"  HorizontalAlignment="Center">
+
+                <TextBlock Text="当前气体" FontSize="20" FontWeight="Bold" Foreground="#194E78" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+
+                <Border HorizontalAlignment="Left" Background="#F0F8FF" Width="180" CornerRadius="25" Margin="0,0,0,10">
+                    <StackPanel  Orientation="Horizontal"  Margin="10,0,0,0">
+                        <TextBlock  Text="{Binding GasName,Converter={StaticResource EnumDescriptionConverter}}"
+                                            Foreground="#BE5E40" FontFamily="{StaticResource DigitalFont}" 
+                                           FontSize="35" Width=" 130"/>
+
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+
+
+            <!--<StackPanel Grid.Row="3" Grid.Column="0" Grid.ColumnSpan="2" Orientation="Horizontal" >
+                <TextBlock Text="气体类型：" Margin="0,10,0,0"></TextBlock>
+                <ComboBox 
+                    ItemsSource="{Binding GasTypeItems}"
+                            DisplayMemberPath="Value"
+                            SelectedValuePath="Key" 
+                            SelectedValue="{Binding GasName, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                            Width="100" Height="35" 
+                            VerticalAlignment="Center"/>
+                <Button Content="切换气体" Margin="10,0,0,0"
+                        Command="{Binding DataContext.切换气体Command, 
+                    RelativeSource={RelativeSource AncestorType=UserControl}}"
+              CommandParameter="{Binding}"></Button>
+            </StackPanel>-->
+            <StackPanel  Grid.Row="3" Grid.Column="0" Grid.ColumnSpan="3" Orientation="Horizontal" >
+                <TextBlock Text="质量流量：" FontSize="30"  Margin="0,10,0,0"></TextBlock>
+                <Border Width="100" Height="50" Margin="5" Background="#F8F9FA" CornerRadius="8" BorderBrush="Gray" BorderThickness="0.5">
+                    <TextBox Text="{Binding MassFlowSetPointSCCMSetVal}" Style="{StaticResource TextBoxStyle}"
+          Width="100" TextAlignment="Left" BorderThickness="0"  Background="Transparent"
+          FontSize="25" FontWeight="Bold" Foreground="#103A5C"  Margin="5,2">
+
+                        <i:Interaction.Behaviors>
+                            <keyboard:NumericKeyboardBehavior UCBackground="#035FAE"  />
+                        </i:Interaction.Behaviors>
+                    </TextBox>
+                </Border>
+                <Button Content="应用" Margin="10,0,0,0" FontSize="25" Height="50" Style="{StaticResource SkyBlueButtonStyle}"
+                         Command="{Binding DataContext.设置质量流量Command, RelativeSource={RelativeSource AncestorType=UserControl}}"
+              CommandParameter="{Binding}"></Button>
+                <Button Content="清零" Margin="10,0,0,0" FontSize="25" Height="50" Style="{StaticResource SkyBlueButtonStyle}"
+                           Command="{Binding DataContext.质量流量清零Command, RelativeSource={RelativeSource AncestorType=UserControl}}"
+CommandParameter="{Binding}"></Button>
+                
+            </StackPanel>
+            
+        </Grid> 
+
+    </DataTemplate>
+    
+    
+    
+    
+    
+    
+    
+</ResourceDictionary>

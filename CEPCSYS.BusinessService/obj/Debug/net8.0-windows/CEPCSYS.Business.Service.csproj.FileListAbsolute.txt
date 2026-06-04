@@ -1,0 +1,5 @@
+C:\Users\Lenovo\Desktop\历史版本\新建第四版\CEPCSYS - 副本\CEPCSYS.Business.Service\obj\Debug\net8.0-windows\CEPCSYS.Business.Service.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Desktop\历史版本\新建第四版\CEPCSYS - 副本\CEPCSYS.Business.Service\obj\Debug\net8.0-windows\CEPCSYS.Business.Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Desktop\历史版本\新建第四版\CEPCSYS - 副本\CEPCSYS.Business.Service\obj\Debug\net8.0-windows\CEPCSYS.Business.Service.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Desktop\历史版本\新建第四版\CEPCSYS - 副本\CEPCSYS.Business.Service\obj\Debug\net8.0-windows\CEPCSYS.Business.Service.AssemblyInfo.cs
+C:\Users\Lenovo\Desktop\历史版本\新建第四版\CEPCSYS - 副本\CEPCSYS.Business.Service\obj\Debug\net8.0-windows\CEPCSYS.Business.Service.csproj.CoreCompileInputs.cache

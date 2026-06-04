@@ -1,0 +1,13 @@
+*/Plugins/*/bin/
+*/Plugins/*/obj/
+*/HardwareModules/*/bin/
+*/HardwareModules/*/obj/
+**/bin/
+**/obj/
+**/*.dll
+**/*.exe
+**/*.pdb
+**/*.log
+**/*.png
+**/*.bmp
+**/*.jpg

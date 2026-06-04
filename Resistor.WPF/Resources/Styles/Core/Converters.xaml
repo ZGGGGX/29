@@ -1,0 +1,46 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" 
+                    xmlns:valueConverters="clr-namespace:Resistor.WPF.Resources.Converters.ValueConverters" 
+                    xmlns:multiValueConverters="clr-namespace:Resistor.WPF.Resources.Converters.MultiValueConverters" 
+                    xmlns:visibilityConverters="clr-namespace:Resistor.WPF.Resources.Converters.VisibilityConverters">
+      
+        <valueConverters:NavigationEqualsConverter x:Key="NavigationEqualsConverter"/>
+    <valueConverters:BoolToColorConverter x:Key="BoolToColorConverter"/>
+    <valueConverters:IntToColorConverter x:Key="IntToColorConverter"/>
+        <valueConverters:DoorIntToColorConverter x:Key="DoorIntToColorConverter"/>
+    <valueConverters:BoolToEnabledConverter x:Key="BoolToEnabledConverter"/>
+    <valueConverters:HalfConverter x:Key="HalfConverter"/>
+    <valueConverters:IntToBooleanConverter x:Key="IntToBooleanConverter"/>
+    <valueConverters:HardwareNameToIconConverter x:Key="HardwareNameToIconConverter"/>
+    <valueConverters:SmartTypeConverter x:Key="SmartTypeConverter"/>
+    <valueConverters:ModeToBoolConverter x:Key="ModeToBoolConverter"/>
+    <multiValueConverters:MultiPrintHeadConverter x:Key="MultiPrintHeadConverter"/>
+    <multiValueConverters:WorkstationToggleConverter x:Key="WorkstationToggleConverter"/>
+    <visibilityConverters:BoolToVisibilityConverter x:Key="BoolToVisibilityConverter"/>
+    <valueConverters:ButtonTypeToControlConverter x:Key="ButtonTypeToControlConverter"/>
+    <valueConverters:PercentConverter x:Key="PercentConverter"/>
+    <valueConverters:DynamicMarginConverter x:Key="DynamicMarginConverter"/>
+    <valueConverters:ToggleBtnHalfConverter x:Key="ToggleBtnHalfConverter"/>
+    <valueConverters:FontSizeConverter x:Key="FontSizeConverter"/>
+    <valueConverters:ToggleTextBindingConverter x:Key="ToggleTextBindingConverter"/>
+    <valueConverters:SliderValueConverter x:Key="SliderValueConverter"/>
+    <valueConverters:DisplayConverter x:Key="DisplayConverter"/>
+    <multiValueConverters:TupleParameterConverter x:Key="TupleParameterConverter"/>
+    <valueConverters:NullToVisibilityConverter x:Key="NullToVisibilityConverter"/>
+    <valueConverters:MathConverter x:Key="MathConverter"/>
+    <multiValueConverters:CameraImageMultiConverter x:Key="CameraImageMultiConverter"/>
+    <valueConverters:InverseBooleanToVisibilityConverter x:Key="InverseBooleanToVisibilityConverter"/>
+    <valueConverters:EnumDescriptionConverter x:Key="EnumDescriptionConverter"/>
+    <valueConverters:CoordinateTypeToDisplayNameConverter  x:Key="CoordinateTypeToDisplayNameConverter"/>
+    <valueConverters:CoordinateTypeToDescriptionConverter x:Key="CoordinateTypeToDescriptionConverter"/>
+
+    <valueConverters:CoordinateTypeToIconConverter  x:Key="CoordinateTypeToIconConverter"/>
+    <multiValueConverters:CoordinateActiveBackgroundConverter   x:Key="CoordinateActiveBackgroundConverter"/>
+    <multiValueConverters:CoordinateActiveBorderConverter   x:Key="CoordinateActiveBorderConverter"/>
+
+    <multiValueConverters:CoordinateActiveVisibilityConverter   x:Key="CoordinateActiveVisibilityConverter"/>
+
+
+
+
+</ResourceDictionary>

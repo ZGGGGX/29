@@ -1,0 +1,23 @@
+[
+    {
+      "AdsorbChannelIndex": 1,
+	"AdsorbChannelName":"吸附通道1",
+      "AdsorbAddr": {
+        "Description": "吸附的地址",
+        "HardwareId": 4,
+        "HardwareAddrCode": "1030",
+        "DataType": "Real",
+        "CurrentValue": false}  
+	},
+  {
+      "AdsorbChannelIndex": 2,
+	"AdsorbChannelName":"吸附通道2",
+      "AdsorbAddr": {
+        "Description": "吸附的地址",
+        "HardwareId": 4,
+        "HardwareAddrCode": "1030",
+        "DataType": "Real",
+        "CurrentValue": false}  
+	}
+]
+ 

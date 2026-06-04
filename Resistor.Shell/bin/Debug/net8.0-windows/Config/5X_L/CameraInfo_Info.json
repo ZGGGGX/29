@@ -1,0 +1,42 @@
+[
+  {
+    "CameraId": "DA8405349",
+    "CameraName": "定位相机",
+    "CameraBrand": "HK",
+    "Functions": [ "CanTakePhoto", "CanRecord", "CanSetGain", "CanSetExposure", "CanSetCrossLine", "CanSetLight" ],
+    "HardwareId": "Camera_001",
+    "LedLightHardwareId": "LedLight_002"
+  },
+  {
+    "CameraId": "DA6774762",
+    "CameraName": "观墨相机1",
+    "CameraBrand": "HK",
+    "Functions": [ "CanTakePhoto", "CanSetGain", "CanSetExposure" ],
+    "HardwareId": "Camera_002",
+    "LedLightHardwareId": ""
+  },
+  {
+    "CameraId": "DA8405310",
+    "CameraName": "旁轴相机1",
+    "CameraBrand": "HK",
+    "Functions": [ "CanTakePhoto", "CanSetGain", "CanSetExposure", "CanSetLight" ],
+    "HardwareId": "Camera_003",
+    "LedLightHardwareId": "LedLight_001"
+  },
+  {
+    "CameraId": "DA8405337",
+    "CameraName": "旁轴相机2",
+    "CameraBrand": "HK",
+    "Functions": [ "CanTakePhoto", "CanSetGain", "CanSetExposure", "CanSetLight" ],
+    "HardwareId": "Camera_004",
+    "LedLightHardwareId": "LedLight_001"
+  },
+  {
+    "CameraId": "DA8405350",
+    "CameraName": "旁轴相机3",
+    "CameraBrand": "HK",
+    "Functions": [ "CanTakePhoto", "CanSetGain", "CanSetExposure", "CanSetLight" ],
+    "HardwareId": "Camera_005",
+    "LedLightHardwareId": "LedLight_001"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "DoorName": "前门",
+    "解锁": {
+      "Description": "门锁(前门解锁)",
+      "HardwareAddrCode": "DB13.DBX0.1",
+      "DataType": "Bool",
+      "CurrentValue": 0
+    },
+    "门关": {
+      "Description": "门状态：关闭",
+      "HardwareAddrCode": "",
+      "DataType": 4,
+      "CurrentValue": 0
+    },
+    "门锁": {
+      "Description": "门状态：上锁",
+      "HardwareAddrCode": "",
+      "DataType": 4,
+      "CurrentValue": 0
+    }
+  }
+
+]

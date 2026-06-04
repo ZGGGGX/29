@@ -1,0 +1,203 @@
+{
+  "StationIndex": 1,
+  "StationName": "工位1",
+  "ActivePrintHead": null,
+  "WorkHeadType": 0,
+  "GasIndex": 0,
+  "WorkHeadNo": 0,
+  "StationPos": {
+    "UP": {
+      "Description": "工位1UP",
+      "HardwareAddrCode": "DB17.DBX0.0",
+      "DataType": 0,
+      "CurrentValue": true
+    },
+    "DOWN": {
+      "Description": "工位1DOWN",
+      "HardwareAddrCode": "DB17.DBX0.1",
+      "DataType": 0,
+      "CurrentValue": false
+    }
+  },
+  "WorkHeadName": null,
+  "PPressurePVAddr": {
+    "Description": "正压比例阀1当前气压",
+    "HardwareAddrCode": "DB12.DBD0.0",
+    "DataType": 6,
+    "CurrentValue": 0.0
+  },
+  "NPressurePVAddr": {
+    "Description": "负压比例阀1当前气压",
+    "HardwareAddrCode": "DB12.DBD4.0",
+    "DataType": 6,
+    "CurrentValue": 0.0
+  },
+  "WorkHeadTypeAddr": {
+    "Description": "打印头类型",
+    "HardwareAddrCode": "DB17.DBW2.0",
+    "DataType": 4,
+    "CurrentValue": 1
+  },
+  "WorkHeadNoAddr": {
+    "Description": "工作头编号",
+    "HardwareAddrCode": "DB17.DBW4.0",
+    "DataType": 4,
+    "CurrentValue": 1
+  },
+  "GasIndexAddr": {
+    "Description": "气路位置",
+    "HardwareAddrCode": "DB17.DBW6.0",
+    "DataType": 4,
+    "CurrentValue": 1
+  },
+  "PrintPara": {
+    "Para1": {
+      "Description": "打印参数1",
+      "HardwareAddrCode": "DB17.DBD24.0",
+      "DataType": 6,
+      "CurrentValue": 0.0
+    },
+    "Para2": {
+      "Description": "打印参数2",
+      "HardwareAddrCode": "DB17.DBD28.0",
+      "DataType": 6,
+      "CurrentValue": 0.0
+    },
+    "Para3": {
+      "Description": "打印参数3",
+      "HardwareAddrCode": "DB17.DBD32.0",
+      "DataType": 6,
+      "CurrentValue": 0.0
+    },
+    "Para4": {
+      "Description": "打印参数4",
+      "HardwareAddrCode": "DB17.DBD36.0",
+      "DataType": 6,
+      "CurrentValue": 0.0
+    }
+  },
+  "StationPara": {
+    "Para1": {
+      "Description": "工位参数1",
+      "HardwareAddrCode": "DB17.DBD8.0",
+      "DataType": 6,
+      "CurrentValue": 0.0
+    },
+    "Para2": {
+      "Description": "工位参数2",
+      "HardwareAddrCode": "DB17.DBD12.0",
+      "DataType": 6,
+      "CurrentValue": 0.0
+    },
+    "Para3": {
+      "Description": "工位参数3",
+      "HardwareAddrCode": "DB17.DBD16.0",
+      "DataType": 6,
+      "CurrentValue": 0.0
+    },
+    "Para4": {
+      "Description": "工位参数4",
+      "HardwareAddrCode": "DB17.DBD20.0",
+      "DataType": 6,
+      "CurrentValue": 0.0
+    }
+  },
+  "CleanPara": {
+    "Para1": {
+      "Description": "清洗参数1",
+      "HardwareAddrCode": "DB17.DBD40.0",
+      "DataType": 6,
+      "CurrentValue": 0.0
+    },
+    "Para2": {
+      "Description": "清洗参数2",
+      "HardwareAddrCode": "DB17.DBD44.0",
+      "DataType": 6,
+      "CurrentValue": 0.0
+    },
+    "Para3": {
+      "Description": "清洗参数3",
+      "HardwareAddrCode": "DB17.DBD48.0",
+      "DataType": 6,
+      "CurrentValue": 0.0
+    },
+    "Para4": {
+      "Description": "清洗参数4",
+      "HardwareAddrCode": "DB17.DBD52.0",
+      "DataType": 6,
+      "CurrentValue": 0.0
+    },
+    "Para5": {
+      "Description": "清洗参数5",
+      "HardwareAddrCode": "DB17.DBD56.0",
+      "DataType": 6,
+      "CurrentValue": 0.0
+    },
+    "Para6": {
+      "Description": "清洗参数6",
+      "HardwareAddrCode": "DB17.DBD60.0",
+      "DataType": 6,
+      "CurrentValue": 0.0
+    }
+  },
+  "PrintOperatePara": {
+    "OperateMode": {
+      "Description": "工位1工作模式",
+      "HardwareAddrCode": "DB4.DBW0.0",
+      "DataType": 4,
+      "CurrentValue": 0
+    },
+    "Para1": {
+      "Description": "工位1开关",
+      "HardwareAddrCode": "DB4.DBX2.0",
+      "DataType": 0,
+      "CurrentValue": false
+    },
+    "Para2": {
+      "Description": "备用",
+      "HardwareAddrCode": "DB4.DBX2.1",
+      "DataType": 0,
+      "CurrentValue": false
+    },
+    "Para3": {
+      "Description": "备用",
+      "HardwareAddrCode": "DB4.DBX2.2",
+      "DataType": 0,
+      "CurrentValue": false
+    },
+    "Para4": {
+      "Description": "备用",
+      "HardwareAddrCode": "DB4.DBX2.3",
+      "DataType": 0,
+      "CurrentValue": false
+    },
+    "Para5": {
+      "Description": "备用",
+      "HardwareAddrCode": "DB4.DBX2.4",
+      "DataType": 0,
+      "CurrentValue": false
+    },
+    "Para6": {
+      "Description": "备用",
+      "HardwareAddrCode": "DB4.DBX2.5",
+      "DataType": 0,
+      "CurrentValue": false
+    },
+    "Para7": {
+      "Description": "备用",
+      "HardwareAddrCode": "DB4.DBX2.6",
+      "DataType": 0,
+      "CurrentValue": false
+    },
+    "Para8": {
+      "Description": "备用",
+      "HardwareAddrCode": "DB4.DBX2.7",
+      "DataType": 0,
+      "CurrentValue": false
+    }
+  },
+  "WorkHeadTypeItems": null,
+  "GasIndexItems": null,
+  "ActionShieldAddr": null,
+  "IsActionShield": false
+}

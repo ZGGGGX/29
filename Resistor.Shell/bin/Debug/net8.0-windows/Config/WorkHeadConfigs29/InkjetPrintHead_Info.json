@@ -1,0 +1,30 @@
+{
+  "MaxSafePPressureAddr": {
+    "Description": "喷墨最大正压",
+    "HardwareType": 0,
+    "HardwareAddrCode": "DB8.DBD8.0",
+    "DataType": "Real",
+    "CurrentValue": 0.0
+  },
+  "MinSafePPressureAddr": {
+    "Description": "喷墨最小正压",
+    "HardwareType": 0,
+    "HardwareAddrCode": "DB8.DBX4.0",
+    "DataType": "Real",
+    "CurrentValue": 0.0
+  },
+  "MaxSafeNPressureAddr": {
+    "Description": "喷墨最大负压",
+    "HardwareType": 0,
+    "HardwareAddrCode": "DB8.DBD8.0",
+    "DataType": "Real",
+    "CurrentValue": 0.0
+  },
+  "MinSafeNPressureAddr": {
+    "Description": "喷墨最小负压",
+    "HardwareType": 0,
+    "HardwareAddrCode": "DB8.DBX4.0",
+    "DataType": "Real",
+    "CurrentValue": 0.0
+  }
+}

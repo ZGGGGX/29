@@ -1,0 +1,121 @@
+﻿<UserControl x:Class="Resistor.WPF.Views.Visions.HoleProcess.HoleProcessView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:Resistor.WPF.Views.Visions"
+             mc:Ignorable="d" 
+             xmlns:hc="https://handyorg.github.io/handycontrol"
+              xmlns:prism="http://prismlibrary.com/" 
+             prism:ViewModelLocator.AutoWireViewModel="True"
+            >
+
+
+    <UserControl.Resources>
+        <LinearGradientBrush x:Key="BgBrush" StartPoint="0,0" EndPoint="1,1">
+            <GradientStop Color="#FFC8E2F0" Offset="0"/>
+            <GradientStop Color="#FFB0D0E6" Offset="1"/>
+        </LinearGradientBrush>
+        <LinearGradientBrush x:Key="CardBg" StartPoint="0,0" EndPoint="0,1">
+            <GradientStop Color="white" Offset="0"/>
+            <GradientStop Color="white" Offset="1"/>
+        </LinearGradientBrush>
+        <SolidColorBrush x:Key="HeaderBg" Color="#FFE1F0FA"/>
+        <SolidColorBrush x:Key="BorderColor" Color="#FFCAE2F2"/>
+        <SolidColorBrush x:Key="TextPrimary" Color="#FF1A5A7E"/>
+        <SolidColorBrush x:Key="TextSecondary" Color="#FF2C6B8F"/>
+        <SolidColorBrush x:Key="ButtonPrimary" Color="#FF2780A8"/>
+        <SolidColorBrush x:Key="ButtonSuccess" Color="#FF2A7F62"/>
+        <SolidColorBrush x:Key="ButtonDanger" Color="#FFC16A4A"/>
+        <SolidColorBrush x:Key="ButtonOutLine" Color="#FFEEF4FC"/>
+        <DropShadowEffect x:Key="CardShadow" BlurRadius="12" ShadowDepth="2" Opacity="0.12"/>
+
+        <!--<Style x:Key="CardBorderStyle" TargetType="Border">
+            <Setter Property="Background" Value="{StaticResource CardBg}"/>
+            <Setter Property="BorderBrush" Value="{StaticResource BorderColor}"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="CornerRadius" Value="16"/>
+            <Setter Property="Effect" Value="{StaticResource CardShadow}"/>
+        </Style>-->
+
+        <!-- 带标题的卡片样式 -->
+        <Style x:Key="CardWithHeaderStyle" TargetType="HeaderedContentControl">
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="HeaderedContentControl">
+                        <Border Background="{StaticResource CardBg}" 
+                                BorderBrush="{StaticResource BorderColor}" 
+                                BorderThickness="1" 
+                                CornerRadius="16" 
+                                Effect="{StaticResource CardShadow}">
+                            <StackPanel>
+                                <!-- 头部 -->
+                                <Border Background="{StaticResource HeaderBg}" 
+                                        Padding="12" 
+                                        CornerRadius="16,16,0,0">
+                                    <ContentPresenter ContentSource="Header" 
+                                                      RecognizesAccessKey="True"/>
+                                </Border>
+                                <!-- 内容区域 -->
+                                <ContentPresenter Margin="12" ContentSource="Content"/>
+                            </StackPanel>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </UserControl.Resources>
+
+
+
+
+
+        <!-- 主内容区 -->
+        <Grid  Margin="15">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="1.2*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- 左侧列 -->
+            <Grid Grid.Column="0" Margin="0,0,15,0">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+                <!-- 1. 相机画面卡片 -->
+                <Grid Grid.Column="0">
+
+                    <ContentControl   Content="{Binding CurCameraVM}"/>
+                </Grid>
+
+            </Grid>
+
+            <TabControl  Grid.Column="1">
+                <hc:TabItem >
+                    <hc:TabItem.Header>
+                        <TextBlock Text="视觉中心" FontSize="28"/>
+                    </hc:TabItem.Header>
+                    <ContentControl prism:RegionManager.RegionName="VisionCalibrationRegion"></ContentControl>
+                </hc:TabItem>
+                <hc:TabItem >
+                    <hc:TabItem.Header>
+                        <TextBlock Text="Mark点旋转矫正" FontSize="28"/>
+                    </hc:TabItem.Header>
+                    <ContentControl prism:RegionManager.RegionName="MarkPointRegion"></ContentControl>
+                </hc:TabItem>
+                <hc:TabItem >
+                    <hc:TabItem.Header>
+                        <TextBlock Text="填孔·路径规划" FontSize="28"/>
+                    </hc:TabItem.Header>
+                    <ContentControl prism:RegionManager.RegionName="FillHoleRegion"></ContentControl>
+                </hc:TabItem>
+
+            </TabControl>
+
+         
+        </Grid>
+
+</UserControl>

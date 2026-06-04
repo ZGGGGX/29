@@ -1,0 +1,22 @@
+[
+  {
+    "DeviceId": "A",
+    "DeviceName": "(鞘气)",
+    "GasName": 0,
+    "AbsolutePressurePSIA": 0.0,
+    "TemperatureCelsius": 1,
+    "VolumeFlowCCM": 0,
+    "MassFlowSCCM": 0,
+    "MassFlowSetPointSCCM": 0
+  },
+  {
+    "DeviceId": "B",
+    "DeviceName": "(载气)",
+    "GasName": 0,
+    "AbsolutePressurePSIA": 0.0,
+    "TemperatureCelsius": 1,
+    "VolumeFlowCCM": 0,
+    "MassFlowSCCM": 0,
+    "MassFlowSetPointSCCM": 0
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "DoorName": "前门",
+    "解锁": {
+      "Description": "门锁(侧门解锁)",
+      "HardwareAddrCode": "DB13.DBX0.0",
+      "DataType": "Bool",
+      "CurrentValue": 0
+    },
+    "门关": {
+      "Description": "门状态：关闭",
+      "HardwareAddrCode": "DB13.DBX0.4",
+      "DataType": "Bool",
+      "CurrentValue": 0
+    },
+    "门锁": {
+      "Description": "门状态：上锁",
+      "HardwareAddrCode": " ",
+      "DataType": "Bool",
+      "CurrentValue": 0
+    }
+  },
+  {
+    "DoorName": "侧门",
+    "解锁": {
+      "Description": "门锁(侧门解锁)",
+      "HardwareAddrCode": "DB13.DBX0.0",
+      "DataType": "Bool",
+      "CurrentValue": 0
+    },
+    "门关": {
+      "Description": "门状态：关闭",
+      "HardwareAddrCode": "DB13.DBX1.0",
+      "DataType": "Bool",
+      "CurrentValue": 0
+    },
+    "门锁": {
+      "Description": "门状态：上锁",
+      "HardwareAddrCode": "DB13.DBX1.1",
+      "DataType": "Bool",
+      "CurrentValue": 0
+    }
+  },
+  {
+    "DoorName": "后门",
+    "解锁": {
+      "Description": "门锁(后门解锁)",
+      "HardwareAddrCode": "DB13.DBX0.2",
+      "DataType": "Bool",
+      "CurrentValue": 0
+    },
+    "门关": {
+      "Description": "门状态：关闭",
+      "HardwareAddrCode": "DB13.DBX0.6",
+      "DataType": "Bool",
+      "CurrentValue": 0
+    },
+    "门锁": {
+      "Description": "门状态：上锁",
+      "HardwareAddrCode": "DB13.DBX0.7",
+      "DataType": "Bool",
+      "CurrentValue": 0
+    }
+  }
+
+]

@@ -1,0 +1,53 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <ResourceDictionary.MergedDictionaries>
+
+        <ResourceDictionary Source="pack://application:,,,/Resistor.WPF;component/Resources/Styles/Core/Fonts.xaml"/>
+        <ResourceDictionary Source="pack://application:,,,/Resistor.WPF;component/Resources/Styles/Core/Brushes.xaml"/>
+    </ResourceDictionary.MergedDictionaries>
+    <!-- 卡片样式 -->
+    <Style x:Key="CardStyle" TargetType="Border">
+        <Setter Property="Background" Value="white"/>
+        <Setter Property="BorderBrush" Value="{StaticResource LightBlue3}"/>
+        <Setter Property="BorderThickness" Value="1"/>
+        <Setter Property="CornerRadius" Value="25"/>
+        <!--<Setter Property="Effect">
+            <Setter.Value>
+                <DropShadowEffect Color="#88AACC" BlurRadius="15" Opacity="0.3" ShadowDepth="2"/>
+            </Setter.Value>
+        </Setter>-->
+    </Style>
+  
+
+    <!-- 磨砂玻璃效果 -->
+    <DropShadowEffect x:Key="CardShadow" 
+                          Color="#156096" 
+                          BlurRadius="20" 
+                          Opacity="0.15" 
+                          ShadowDepth="4"/>
+
+    <DropShadowEffect x:Key="CardShadowHover" 
+                          Color="#1A6EB4" 
+                          BlurRadius="22" 
+                          Opacity="0.18" 
+                          ShadowDepth="6"/>
+
+    <Style x:Key="StepNumberStyle" TargetType="Border">
+        <Setter Property="Width" Value="32"/>
+        <Setter Property="Height" Value="32"/>
+        <Setter Property="CornerRadius" Value="16"/>
+        <Setter Property="Background" Value="#FFFFFFCC"/>
+        <Setter Property="BorderBrush" Value="#C5DCFF"/>
+        <Setter Property="BorderThickness" Value="1"/>
+        <Setter Property="HorizontalAlignment" Value="Left"/>
+    </Style>
+    <!-- 数字输入框样式 -->
+    <Style x:Key="NumberInputStyle" TargetType="Border">
+        <Setter Property="Background" Value="White"/>
+        <Setter Property="BorderBrush" Value="{StaticResource BorderLightBlue}"/>
+        <Setter Property="BorderThickness" Value="1"/>
+        <Setter Property="CornerRadius" Value="20"/>
+        <Setter Property="Padding" Value="10,2,2,2"/>
+    </Style>
+</ResourceDictionary>

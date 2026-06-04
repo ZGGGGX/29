@@ -1,0 +1,14 @@
+{
+  "MaxSafePPressureAddr": {
+    "Description": "压电阀最大正压",
+    "HardwareAddrCode": "DB8.DBX4.0",
+    "DataType": "Real",
+    "CurrentValue": 0.0
+  },
+  "MinSafePPressureAddr": {
+    "Description": "压电阀最小正压",
+    "HardwareAddrCode": "DB8.DBX4.0",
+    "DataType": "Real",
+    "CurrentValue": 0.0
+  }
+}
